@@ -20,6 +20,20 @@
 * [[RubyKaigi]]
 * [[RegionalRubyKaigi]] ... 地域Ruby会議
 
+## オンラインでのつながり
+
+メーリングリスト以外にもつながれるといいな、と思って用意しました。
+
+### Twitter
+
+日本Rubyの会の公式ハッシュタグは、**#rubynokai** です。
+
+### IRC
+
+IRCNetの **#ruby-no-kai** が公式チャンネルです(freenode.netではありません)。
+
+IRCNetなのでエンコーディングも '''iso-2022-jp''' です。
+
 ## リンク
 
 * [Ruby Home Page](http://www.ruby-lang.org/)
