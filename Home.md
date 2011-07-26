@@ -18,3 +18,8 @@
 * [[地域Rubyの会|RegionalRubyistMeetUp]]
 * [[RubyKaigi]]
 * [[RegionalRubyKaigi]] ... 地域Ruby会議
+
+## リンク
+*[Ruby Home Page](http://www.ruby-lang.org/)
+*[日本Ruby会議](http://rubykaigi.org/)
+*[地域Ruby会議](http://regional.rubykaigi.org/)
