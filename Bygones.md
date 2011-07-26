@@ -1,4 +1,8 @@
 # 過去のニュース
+
+* 2010-06-15 [Rubyist Magazine 第30号](http://jp.rubyist.net/magazine/?0030)を公開しました。
+* 2010-03-17 [Rubyist Magazine 第29号](http://jp.rubyist.net/magazine/?0029)を公開しました。
+* 2009-12-07 [Rubyist Magazine 第28号](http://jp.rubyist.net/magazine/?0028)を公開しました。
 * 2009-09-13 [Rubyist Magazine 第27号](http://jp.rubyist.net/magazine/?0027)を公開しました。
 * 2009-07-17から19まで [日本 Ruby 会議 2009](http://rubykaigi.org/2009)を開催しました。
 * 2009-06-30 [Rubyist Magazine 第26号](http://jp.rubyist.net/magazine/?0026)を公開しました。
