@@ -1,0 +1,131 @@
+# 地域Rubyの会
+
+お近くの地域にRubyistの集まりがあるかもしれません。地域の分類は議論の余地があると思います。
+
+## 北海道
+
+### [Ruby札幌](http://ruby-sapporo.org)
+
+Ruby勉強会＠札幌や開発集会@札幌、RubySapporoNight など、札幌にて Ruby に関する活動を行っていくコミュニティです。
+
+## 東北のほう
+
+### [Rails勉強会@東北](http://wiki.fdiary.net/rails/?RailsMeetingTohoku)
+
+東北(主に仙台)で毎月Railsを中心としたRubyについての勉強会を開催しています。
+
+### [Ruby勉強会＠青森](http://qwik.jp/rubyaomori/)
+
+青森県(と北東北)のRubyに興味がある人が集まって月1回ペース(第4土曜が基本)で開催しています。
+
+## 東のほう。首都圏かな。
+
+### [RHG読書会](http://pub.cozmixng.org/~the-rwiki/?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)
+
+Rubyソースコード完全解説 (RubyHackingGuide) をテキストにRubyの内部構造を学ぶ会、だったようですが今は周辺他言語に関する読書会となっているようです。くわしくはRWikiの[RHG読書会](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)を参照。現在のところ最後に読んでいたのは[ふつパイラ](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1%3A%3A%C5%EC%B5%FE+%A4%D5%A4%C4%A5%D1%A5%A4%A5%E9%CA%D3)でした。
+
+### [Rails勉強会@東京](http://wiki.fdiary.net/rails/?RailsMeetingTokyo)
+
+都内で毎月Railsを中心としたRubyについて勉強会を開催しています。
+
+### [akasaka.rb](http://akasakarb.org)
+
+東京都港区を中心に活動するRubyistの飲み会です。飲み会のついでに勉強会や講演を行うこともあります。
+
+### [Rubyの本読書会](http://wiki.fdiary.net/RubyBookReading/)
+
+都内で『プログラミングRuby』第2版を読んでいます。
+
+### [toRuby](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=toRuby)
+
+栃木でのRubyユーザーの集まりです。
+
+### [RHGの逆襲](http://qwik.jp/rhg-strikes-back/)
+
+都内でRuby 1.9をコードリーディングする集まりです。
+
+### [Asakusa.rb](http://qwik.jp/asakusarb/)
+
+東京の下町あたりで集まって何かをハックする地域Rubyistコミュニティです。[Seattle.rb](http://seattlerb.rubyforge.org/)がモデルです。
+
+### [Tokyu.rb](http://qwik.jp/tokyurb/)
+
+Tokyu沿線のRuby技術者がオフラインで集まって、お酒やご飯を楽しもう！というイベントとなっています。
+
+### [Mitaka.rb](http://groups.google.co.jp/group/mitakarb)
+
+「Mitaka.rb」は東京都三鷹周辺で不定期開催されているRuby/Railsの地域コミュニティです。参加者はRuby/Rails関係者、WEBサービス関係者などで毎回20-40人の参加があります。「たのしいRuby、おいしいMitaka」をコンセプトに周辺の飲食店を会場に開催し懇親会の後LT(Lightning Talk)をするのが通例です。
+
+### [guRuby](http://qwik.jp/guruby/)
+
+ぐんまRubyの勉強会
+
+### [Tokyo Rubyist Meetup](http://www.tokyorubyistmeetup.org/)
+
+Tokyo Rubyist Meetupは、日本のRubyistと世界のRubyistとをつなげるための場になることを目指して設立されました。定例会には、東京近郊に住んでいる海外出身のRubyistたちと日本人Rubyistたちが参加します。例会の公用語は英語になりますが、英語が苦手な方も、一緒に英語の練習をするくらいのつもりでお気軽にご参加ください。
+
+### [Yokohama.rb](http://groups.google.com/group/yokohamarb)
+
+Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
+
+## 東海・名古屋あたり
+
+### [Hamamatsu.rb](http://hamamatsu-rb.github.com/)
+
+Hamamatsu.rbは、うなぎのくに静岡県浜松市周辺のRuby技術者やRubyに関心がある人が集まって、Rubyに関する何か(兼飲み会)をする予定の地域コミュニティです。
+
+### [Ruby東海](http://groups.google.co.jp/group/ruby-tokai)
+
+Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語について情報交換や勉強会を行うグループです。
+将来は、Tokai.rbやNagoya.rbのようなRuby言語でハックを行う集いも予定しています。
+お気軽に参加して下さい。
+
+## 西のほう
+
+### [Ruby 関西](http://jp.rubyist.net/?RubyKansai)
+
+京都・大阪・神戸など関西圏にて Ruby に関する活動を行っているコミュニティです。
+
+[Ruby 勉強会＠関西](http://jp.rubyist.net/?KansaiWorkshop) を開催しています。
+
+### [minami.rb](http://qwik.jp/minamirb/)
+
+Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強会とかをしようというコミュニティーです。
+主にRuby on Railsの勉強をしています。月イチで勉強会を開いたり、隔週大阪ミナミ（大阪市内）で活動予定です。
+バリバリRuby/Railsを書かれる方は先生としてご参加していただけると嬉しいです。
+
+### [岡山Ruby、Ruby on Rails勉強会](https://sites.google.com/site/okayamaruby/)
+
+岡山でRuby、Ruby on Railsを楽しく学ぶために設立された勉強会です。
+参加資格はRubyやRuby on Railsに興味がある人なら誰でもOK！
+
+### [Hiroshima.rb](http://groups.google.co.jp/group/hiroshimarb)
+
+「Hiroshima.rb」はプログラミング言語Rubyの地域コミュニティです。
+広島はもちろん、地域に関係なくRubyをもっと盛り上げることを目標に、
+「ついでに情報交換やスキル向上ができたらいいなぁ。」ぐらいのゆるいコミュニティです。
+現在は月に1度勉強会を開催しています。
+
+### [Matsue.rb](http://jp.rubyist.net/?MatsueRb)
+
+島根県松江市周辺の技術者が集まって何かをハックするイベントです。[Seattle.rb](http://seattlerb.rubyforge.org/)や[Asakusa.rb](http://qwik.jp/asakusarb/) がモデルです。
+
+## 四国
+
+(2011年現在、活動しているグループがあれば教えてください)
+
+## 九州
+
+### [Rubyist九州]()
+
+福岡で行われる月例のRubyユーザ集会です。
+
+### [Rubyビジネス・コモンズ](http://rubybizcommons.jp/)
+
+Rubyを利用したビジネスのノウハウを共有することを目的とする、九州発のコミュニティです。
+
+## 地域でRubyistの集まりをはじめたら
+
+* このページへのリストの追加、削除はご自由にどうぞ
+* http://www.rubyusergroups.org/ にも追加しておくとよいかもしれません
+* あんまり活動が活発じゃなくなったコミュニティについての扱いをあんまり考えてないです
