@@ -15,6 +15,7 @@
 
 ## リソース
 
+* [Rubyist Magazine](http://jp.rubyist.net/magazine/)
 * [[地域Rubyの会|RegionalRubyistMeetUp]]
 * [[RubyKaigi]]
 * [[RegionalRubyKaigi]] ... 地域Ruby会議
