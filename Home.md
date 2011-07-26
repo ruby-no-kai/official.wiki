@@ -11,7 +11,7 @@
 * 2010-08-27から08-29のあいだ [日本Ruby会議2010](http://rubykaigi.org/2010/ja/)を開催しました。
 * 2010-07-27から08-25のあいだ [Rubyist Magazine 日本Ruby会議2010直前特集号](http://jp.rubyist.net/magazine/?preRubyKaigi2010)を毎週更新しました。
 
-([[過去のニュース|Bygones]]))
+([[過去のニュース|Bygones]])
 
 ## リソース
 
