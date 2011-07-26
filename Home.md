@@ -1,3 +1,18 @@
-日本Rubyの会 公式Wiki(の移行予定地)です。
+# 日本Rubyの会 公式Wiki(の移行予定地)
+
+## 最新情報
+
+* 2011-07-16から07-18のあいだ [日本Ruby会議2011](http://rubykaigi.org/2011/ja/)を開催しました。
+* 2011-06-16から07-18のあいだ [Rubyist Magazine 日本Ruby会議2011直前特集号](http://jp.rubyist.net/magazine/?preRubyKaigi2011)を毎週更新しました。
+* 2011-06-12 [Rubyist Magazine 第34号](http://jp.rubyist.net/magazine/?0034)を公開しました。
+* 2011-04-05 [Rubyist Magazine 第33号](http://jp.rubyist.net/magazine/?0033)を公開しました。
+* 2011-01-31 [Rubyist Magazine 第32号](http://jp.rubyist.net/magazine/?0032)を公開しました。
+* 2010-10-07 [Rubyist Magazine 第31号](http://jp.rubyist.net/magazine/?0031)を公開しました。
+* 2010-08-27から08-29のあいだ [日本Ruby会議2010](http://rubykaigi.org/2010/ja/)を開催しました。
+* 2010-07-27から08-25のあいだ [Rubyist Magazine 日本Ruby会議2010直前特集号](http://jp.rubyist.net/magazine/?preRubyKaigi2010)を毎週更新しました。
+
+([過去のニュース](Bygones))
+
+## リソース
 
 * [地域Rubyの会](RegionalRubyistMeetUp)
