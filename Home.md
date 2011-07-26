@@ -16,4 +16,4 @@
 ## リソース
 
 * [地域Rubyの会](wiki/RegionalRubyistMeetUp)
-* [wiki/RegionalRubyKaigi] ... 地域Ruby会議
+* [[RegionalRubyKaigi]] ... 地域Ruby会議
