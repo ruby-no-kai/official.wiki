@@ -35,9 +35,9 @@ http://twitter.com/rubykaigi
 
 以下は、開催規模に対する非日本人参加者のおおよその内訳です。正確な人数ではありません。RubyConf2009でのかくたにの発表資料を引用しています:
 
-http://img.skitch.com/20100421-gbu4w6g8bu2mkuuawf6jdff5kh.png
+![Attendees](http://img.skitch.com/20100421-gbu4w6g8bu2mkuuawf6jdff5kh.png)
 
-http://www.slideshare.net/kakutani/you-should-attend-rubykaigi2010/40
+http://www.slideshare.net/kakutani/you-should-attend-rubykaigi2010/40 から抜粋
 
 # よくある質問と答え
 
