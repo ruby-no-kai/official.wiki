@@ -30,9 +30,10 @@
 
 ### IRC
 
-IRCNetの **#ruby-no-kai** が公式チャンネルです(freenode.netではありません)。
-
+IRCNetの **#ruby-no-kai** が公式チャンネルです(freenode.netではありません)
 IRCNetなのでエンコーディングも '''iso-2022-jp''' です。
+
+……といいつつ、**#ruby-no-kai**@irc.freenode.net もつくりました(こちらはutf-8)。
 
 ## リンク
 
