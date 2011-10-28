@@ -126,9 +126,9 @@ Rubyを利用したビジネスのノウハウを共有することを目的と�
 
 ## 沖縄
 
-### [Okinawa.rb](http://groups.google.com/group/okinawa-rb)
+### [Okinawa.rb](http://qwik.jp/okinawarb/)
 
-.rbとなってますが、実際はRailsやHerokuを使ったウェブサービス開発関連の情報交換が多めなコミュニュティなっています。もし沖縄を訪れる機会があれば是非Okinawa.rbを訪ねて下さい！
+RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Asakusa.rb](http://qwik.jp/asakusarb/) をモデルにしています。もし沖縄を訪れる機会があれば是非 Okinawa.rb をお訪ね下さい！
 
 
 ## 地域でRubyistの集まりをはじめたら
