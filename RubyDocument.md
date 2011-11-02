@@ -3,7 +3,8 @@
 * Div, Rindaのドキュメント(草稿) 公開しました。http://www.druby.org/ilikeruby/d207.html　http://www.druby.org/ilikeruby/d208.html
 * [前田さんのところ](http://shugo.net/article/):「mod_rubyによるWebシステム構築」 http://shugo.net/article/sd200103/
 * [前田さんのところ](http://shugo.net/article/):「RubyによるWebアプリケーション構築術」 http://shugo.net/article/webdb2/
-* まつもとさんのRuby Users' Guide(ミラー。これは改訂したい) <S>http://ruby.mirror.easynet.be/ja/uguide/uguide00.html</S>
+* まつもとさんのRuby Users' Guide(ミラー。これは改訂したい) <S>
+http://www.swlab.it.okayama-u.ac.jp/man/ruby/uguide/uguide00.html</S>
 * 青木峰郎さんのLC2001 Ruby Tutorial 配布資料など(再構成版はいつ書かれるんだろう…) http://i.loveruby.net/ja/support/lc2001.html
 * 咳さんのRubyでベストプラクティスパターン http://www2a.biglobe.ne.jp/~seki/ruby/best_practice.html
 * まつもとさんによる数々の配布資料。しかし、Rubyの使い方のプレゼン資料は一個もなさそうな… http://www.rubyist.net/~matz/slides/
