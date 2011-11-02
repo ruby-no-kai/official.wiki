@@ -30,6 +30,6 @@ http://www.swlab.it.okayama-u.ac.jp/man/ruby/uguide/uguide00.html
 * tasukuさんのところ http://linux-life.net/program/ruby/
 * [MF Bliki: Simple Ruby Syntax](http://martinfowler.com/articles/simpleRuby.html)([Martin Fowler's Bliki in Japanese - SimpleRubySyntax](http://capsctrl.que.jp/kdmsnr/wiki/bliki/?SimpleRubySyntax))
 * [MF Bliki: Closure](http://martinfowler.com/bliki/Closure.html)([Martin Fowler's Bliki in Japanese - クロージャ](http://capsctrl.que.jp/kdmsnr/wiki/bliki/?Closure))
-* 西山さん訳「プログラミング入門　- Rubyを使って -」<S>http://www1.tf.chiba-u.jp/~shin/tutorial/</S>
+* 西山さん訳「プログラミング入門　- Rubyを使って -」(ミラー) http://www.ie.u-ryukyu.ac.jp/~kono/software/s04/tutorial/
 * 永井さんとこのRuby/tk講習会資料2004（テキストとサンプルソース）http://www.dumbo.ai.kyutech.ac.jp/~nagai/RubyTk-seminar-20041211.tar.gz
 * 永井さんとこのRuby/tk講習会資料2007（テキストとサンプルソース）http://www.dumbo.ai.kyutech.ac.jp/~nagai/RubyTk-seminar200709-files.zip
