@@ -2,6 +2,7 @@
 
 ## 最新情報
 
+* 2011-11-28 [Rubyist Magazine 第36号](http://jp.rubyist.net/magazine/?0036)を公開しました。
 * 2011-09-26 [Rubyist Magazine 第35号](http://jp.rubyist.net/magazine/?0035)を公開しました。
 * 2011-07-16から07-18のあいだ [日本Ruby会議2011](http://rubykaigi.org/2011/ja/)を開催しました。
 * 2011-06-16から07-18のあいだ [Rubyist Magazine 日本Ruby会議2011直前特集号](http://jp.rubyist.net/magazine/?preRubyKaigi2011)を毎週更新しました。
