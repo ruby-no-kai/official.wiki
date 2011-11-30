@@ -16,6 +16,7 @@
 * [Asakusa.rb](http://qwik.jp/asakusarb/)
 * [Rails 勉強会＠東京](http://wiki.fdiary.net/rails/?RailsMeetingTokyo)
     * 最新の開催は [更新履歴](http://wiki.fdiary.net/rails/?c=recent) で追うしかない？
+* [Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop)
 
 ## 地域の Ruby 関連イベント
 
