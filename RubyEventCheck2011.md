@@ -1,4 +1,14 @@
 # 過去のイベント
+## [関西Ruby会議04](http://regional.rubykaigi.org/kansai04)
+
+* 日時
+    * 2011年11月11日(金) 13:00～18:00
+    * 2011年11月12日(土) 10:00～18:00
+* 場所
+    * 大阪南港ATC ITM棟 9F・10F
+* 詳細
+    * 上記リンクをご覧ください。
+
 ## [TokyuRuby会議04](http://regional.rubykaigi.org/tokyu04)
 
 * 日時
