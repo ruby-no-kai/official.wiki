@@ -13,8 +13,8 @@
 
 定期的に開催されている Ruby 関連イベントです。詳しい開催予定などは各イベントのサイトを確認してください。
 
-* [Asakusa.rb](http://qwik.jp/asakusarb/)
-* [Rails 勉強会＠東京](http://wiki.fdiary.net/rails/?RailsMeetingTokyo)
+* [Asakusa.rb](http://qwik.jp/asakusarb/) 毎週火曜開催
+* [Rails 勉強会＠東京](http://wiki.fdiary.net/rails/?RailsMeetingTokyo) 毎月(だいたい)第三土曜に開催
     * 開催予告は[@railstokyo](http://twitter.com/#!/railstokyo) で確認ください
     * facebookのグループもあるよ [Rails勉強会@東京](http://www.facebook.com/groups/133320066732707/)
 * [Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop)
