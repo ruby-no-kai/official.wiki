@@ -68,6 +68,10 @@ Tokyo Rubyist Meetupは、日本のRubyistと世界のRubyistとをつなげる�
 
 Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
 
+### [Chiyoda.rb](http://chiyodarb.jp)
+
+千代田区の地域Rubyコミュニティです。Rubyに関する最新情報のシェアを目的と しています。 
+
 ## 東海・名古屋あたり
 
 ### [Hamamatsu.rb](http://hamamatsu-rb.github.com/)
