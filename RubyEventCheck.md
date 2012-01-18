@@ -1,4 +1,10 @@
 # Ruby関連イベント
+
+* 今後の Ruby 関連イベント
+* 定期的な Ruby 関連イベント
+* 地域の Ruby 関連イベント
+* 過去の Ruby 関連イベント
+
 ## 今後の Ruby 関連イベント
 ### [第52回 Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop052)
 
