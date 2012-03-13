@@ -18,6 +18,7 @@
 
 ## リソース
 
+* [一般社団法人 日本Rubyの会](http://ruby-no-kai.org/)
 * [Rubyist Magazine](http://jp.rubyist.net/magazine/)
 * [[地域Rubyの会|RegionalRubyistMeetUp]]
 * [[RubyKaigi]]
