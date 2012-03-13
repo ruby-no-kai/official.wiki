@@ -2,8 +2,10 @@
 
 ## 最新情報
 
+* 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
 * 2012-02-05 [Rubyist Magazine 第37号](http://jp.rubyist.net/magazine/?0037)を公開しました。
 * 2011-11-28 [Rubyist Magazine 第36号](http://jp.rubyist.net/magazine/?0036)を公開しました。
+* 2011-11-19 楽天テクノロジーアワード2011で[Ruby賞を受賞しました](http://tech.rakuten.co.jp/rtc2011/report_award.html)
 * 2011-09-26 [Rubyist Magazine 第35号](http://jp.rubyist.net/magazine/?0035)を公開しました。
 * 2011-07-16から07-18のあいだ [日本Ruby会議2011](http://rubykaigi.org/2011/ja/)を開催しました。
 * 2011-06-16から07-18のあいだ [Rubyist Magazine 日本Ruby会議2011直前特集号](http://jp.rubyist.net/magazine/?preRubyKaigi2011)を毎週更新しました。
