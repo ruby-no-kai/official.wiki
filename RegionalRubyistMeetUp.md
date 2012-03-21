@@ -72,6 +72,11 @@ Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関す�
 
 千代田区の地域Rubyコミュニティです。Rubyに関する最新情報のシェアを目的と しています。 
 
+### [Shibuya.rb](http://groups.google.com/group/shibuya_rb)
+
+Shibuya.rbは、渋谷近郊のRubyが好き﻿だったり、Rubyの周辺技術が気になっている人のための地域Rubyistコミュニティです。  
+最近は[facebookグループ](http://www.facebook.com/groups/shibuya.rb/)で告知等を行っています。
+
 ## 東海・名古屋あたり
 
 ### [Hamamatsu.rb](http://hamamatsu-rb.github.com/)
