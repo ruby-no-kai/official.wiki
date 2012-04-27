@@ -125,6 +125,12 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 
 島根県松江市周辺の技術者が集まって何かをハックするイベントです。[Seattle.rb](http://seattlerb.rubyforge.org/)や[Asakusa.rb](http://qwik.jp/asakusarb/) がモデルです。
 
+### 鳥取Ruby会|とっとるびー
+
+鳥取市周辺の技術者が集まって勉強会をしています。
+Rubyの名前を冠していますがRuby以外も扱います。Ruby関連のふりをしてCとかHaskellだったりもします。
+
+
 ## 四国
 
 (2011年現在、活動しているグループがあれば教えてください)
