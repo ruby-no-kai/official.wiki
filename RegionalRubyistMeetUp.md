@@ -87,6 +87,12 @@ Shinjuku.rb は新宿で行われる Ruby コミュニティです。1ヶ月に1
 LT を交えて勉強会の形をとることが多いですが、ペアプロ、コードリーディング、何でもやっていきたいと思っています。
 [Facebook Shinjuku.rb](https://www.facebook.com/groups/shinjuku.rb/)
 
+### [Sendagaya.rb](https://github.com/organizations/sendagayarb)
+
+Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関する何かをするための集まりです。
+毎週月曜日19:30〜21:30にふらっと集まりもくもく作業をします。毎回最後の15〜30分に読書会を行います。
+[Facebook Sendagaya.rb](https://www.facebook.com/groups/132324356892674/)
+
 ## 東海・名古屋あたり
 
 ### [Hamamatsu.rb](http://hamamatsu-rb.github.com/)
