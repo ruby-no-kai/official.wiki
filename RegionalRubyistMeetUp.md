@@ -91,7 +91,7 @@ LT を交えて勉強会の形をとることが多いですが、ペアプロ�
 
 Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関する何かをするための集まりです。
 毎週月曜日19:30〜21:30にふらっと集まりもくもく作業をします。毎回最後の15〜30分に読書会を行います。
-[Facebook Sendagaya.rb](https://www.facebook.com/groups/132324356892674/)
+[Sendagaya.rbとは？](http://sendagayarb.github.com/)
 
 ## 東海・名古屋あたり
 
