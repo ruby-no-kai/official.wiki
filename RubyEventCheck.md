@@ -6,35 +6,24 @@
 * 過去の Ruby 関連イベント
 
 ## 今後の Ruby 関連イベント
-### [第52回 Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop052)
+### [みなとRuby会議01](http://regional.rubykaigi.org/minato01)
 
 * 日時
-    * 2011年12月3日(土) 13:30～17:00
+    * 2012/06/02（土）12:30 ～ 17:30（開場12:00）
 * 場所
-    * ドーンセンター
+    * 神奈川県立公文書館（神奈川県横浜市旭区中尾1-6-1）
 * 内容
-    * Heroku deployment for beginners by ストヤンさん
-    * RubyistのためのjQuery入門 by サイロス誠さん
-    * minami.rb Railsハッカソン生中継 by よしだあつしさん
-    * Ruby初級者向けレッスン 第41回 by ひがきさん
-* 定員
-    * 50名
+    * yokohama.rbとminami.rbのおいしい関係: つじたさとみさん(@satomicchy)
+    * ごきげんRails: 大場寧子さん(@nay3)
+    * 怠惰なRubyistへの道: Enumerator::Lazy の使いかた: 近永智之さん(@nagachika)
+
 * 参加費
     * 実費 (会場費、講師の交通費、配布物の印刷代等) の人数割をご負担ください。
-        * 一般: ￥1,000-
-        * 女性: ￥500-
-        * 学生: ￥500-
+        * 前売り券：800円
+        * 当日券：1000円
 * 参加方法
     * 案内ページの指示に従ってエントリください。
 
-### [とちぎRuby会議04](http://regional.rubykaigi.org/tochigi04)
-
-* 日時
-    * 2011/12/3(土) 13:00 ～ 17:00
-* 場所
-    * 東那須野公民館
-* 詳細
-    * 上記リンクをご覧ください。
 
 ## 定期的な Ruby 関連イベント
 
