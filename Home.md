@@ -7,7 +7,7 @@
 * 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
 * 2012-02-05 [Rubyist Magazine 第37号](http://jp.rubyist.net/magazine/?0037)を公開しました。
 
-([[過去のニュース|Bygones]])
+([[過去のニュース|Bygones]], [[Olds]])
 
 ## 受賞など
 
