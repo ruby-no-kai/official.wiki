@@ -7,21 +7,25 @@
 * 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
 * 2012-02-05 [Rubyist Magazine 第37号](http://jp.rubyist.net/magazine/?0037)を公開しました。
 
-([[過去のニュース|Bygones]], [[Olds]])
+([[過去のニュース|Olds]])
 
 ## 受賞など
 
 * 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
 * 2011-11-19 楽天テクノロジーアワード2011で[Ruby賞を受賞しました](http://tech.rakuten.co.jp/rtc2011/report_award.html)
 
+## プロジェクト
+
+* [[RubyKaja]]
+* [[RegionalRubyKaigi]] ... 地域Ruby会議
+* [Rubyリファレンスマニュアル刷新計画(通称るりま)](http://bugs.ruby-lang.org/projects/rurema/wiki])
+* [[RubyKaigi]]
+* [Rubyist Magazine](http://jp.rubyist.net/magazine/)
 
 ## リソース
 
 * [一般社団法人 日本Rubyの会](http://ruby-no-kai.org/)
-* [Rubyist Magazine](http://jp.rubyist.net/magazine/)
 * [[地域Rubyの会|RegionalRubyistMeetUp]]
-* [[RubyKaigi]]
-* [[RegionalRubyKaigi]] ... 地域Ruby会議
 
 ## オンラインでのつながり
 
@@ -43,3 +47,4 @@ IRCNetなのでエンコーディングも '''iso-2022-jp''' です。
 * [Ruby Home Page](http://www.ruby-lang.org/)
 * [日本Ruby会議](http://rubykaigi.org/)
 * [地域Ruby会議](http://regional.rubykaigi.org/)
+* [るりま](http://doc.ruby-lang.org/)
