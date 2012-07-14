@@ -55,16 +55,8 @@ Rubyは以下のような特長を持っています。
 
 ## どこで手に入りますか
 
-Rubyの最新版は<ftp://ftp.ruby-lang.org/pub/ruby/>で手に入ります。
-
-ミラーサイトは次のとおりです。
-
-* <ftp://ftp.TokyoNet.AD.JP/pub/misc/ruby/>
-* <ftp://ftp.iij.ad.jp/pub/lang/ruby/>
-* <ftp://blade.nagaokaut.ac.jp/pub/lang/ruby/>
-* <ftp://ftp.krnet.ne.jp/pub/ruby/>
-* <ftp://mirror.nucba.ac.jp/mirror/ruby/>
-* <http://mirror.nucba.ac.jp/mirror/ruby/>
+Ruby公式サイトの[ダウンロード](http://www.ruby-lang.org/ja/downloads/)のページを参考にして下さい。
+Rubyのリリース版のアーカイブは<ftp://ftp.ruby-lang.org/pub/ruby/>になります。
 
 Windows向けには、[RubyInstaller](http://rubyinstaller.org/)と[Ruby MSI Packages](http://www.artonx.org/data/asr/)があります。
 
