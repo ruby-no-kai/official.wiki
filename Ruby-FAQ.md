@@ -1,6 +1,6 @@
 # RubyFAQ 新版（編集中）
 
-「Ruby FAQ」のうち、構文や機能以外の、Rubyをとりまく一般的なFAQとして再構築中です。
+旧リファレンス・マニュアルにあった[「Ruby FAQ」](http://www.ruby-lang.org/ja/old-man/html/Ruby_FAQ.html)がしばらくメンテナンスされていなかったので、構文や機能以外の、Rubyをとりまく一般的なFAQとして再構築中です。
 
 ## Rubyとは何ですか
 
