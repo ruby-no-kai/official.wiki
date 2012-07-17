@@ -1,4 +1,4 @@
-# RubyConf2012参加支援企画趣意書
+## RubyConf2012参加支援企画趣意書
 
 Ruby Conference(通称RubyConf)は、
 年に1回アメリカで開催されるRubyに関する国際的なカンファレンスです。
