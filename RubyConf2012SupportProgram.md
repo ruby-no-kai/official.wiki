@@ -23,3 +23,8 @@ Ruby Conference(通称RubyConf)は、年に1回アメリカで開催されるRub
 ## 応募フォーム
 
 (現在準備中・近日公開予定)
+
+## あわせて読みたい
+
+* [RubyConf 2012 発表応募フォーム](https://rubyconf2012.busyconf.com/proposals/new)(締切: 2012/08/10(タイムゾーンが明示されていないので応募はお早めに))
+* [[ANN]RubyConf 2012 情報交換ML開設のお知らせ(ruby-list:48833)](http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-list/48833)
