@@ -2,6 +2,7 @@
 
 ## 最新情報
 
+* 2012-07-17 [[RubyConf2012SupportProgram]]を開始しました。
 * 2012-05-22 [Rubyist Magazine 第38号](http://jp.rubyist.net/magazine/?0038)を公開しました。
 * 2012-04-28 [超エンジニアミーティング in ニコニコ超会議](http://info.nicovideo.jp/conference/cho-engineer-meeting/)に参加します。
 * 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
