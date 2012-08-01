@@ -95,13 +95,13 @@ Developers Summitに公式コミュニティとして参加した。
 rubykaigi.org等のインフラ費用の精算
 
 予算: 5万円
-支出: (未精算)
+支出: 約2万6千円
 
 
 ## やらなかったもの
 
 * Ruby関連合宿・ハッカソン等開催支援
 * 講習会的なもの(Rubyist/Social Coder養成)
-* グッズ販売:
+* グッズ販売
 * 総会準備(来期に開催)
 * www.ruby-lang.orgコンテンツ運用
