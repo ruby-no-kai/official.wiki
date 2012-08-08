@@ -1,4 +1,4 @@
-日本Rubyの会の公式Wikiです。
+[一般社団法人日本Rubyの会](http://ruby-no-kai.org/)の公式Wikiです。
 
 ## 最新情報
 
