@@ -93,6 +93,12 @@ Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関す�
 毎週月曜日19:30〜21:30にふらっと集まりもくもく作業をします。毎回最後の15〜30分に読書会を行います。
 [Sendagaya.rbとは？](http://sendagayarb.github.com/)
 
+## 北陸あたり
+
+### [Kanazawa.rb](http://kanazawarb.github.com/)
+
+金沢市および周辺地域在住あるいはRubyやビールに興味のあるすべての人を対象にした小さな地域Rubyコミュニティです。
+
 ## 東海・名古屋あたり
 
 ### [Hamamatsu.rb](http://hamamatsu-rb.github.com/)
