@@ -20,11 +20,22 @@ Ruby Conference(通称RubyConf)は、年に1回アメリカで開催されるRub
 * 海外への渡航となり、個人行動等もあることが予想されるため、未成年の方はご遠慮ください。
 * この企画に応募し、参加支援が決定しても、発表できるとは限りません（恐らくLT程度の時間枠では発表できると思いますが、保証はされません）。採択された人は発表できなくても参加支援されます。
 
-## 応募フォーム
+## <del>応募フォーム</del>
 
-下記フォームよりお申し込みください。
+ <del>下記フォームよりお申し込みください。</del>
 
-https://docs.google.com/spreadsheet/viewform?formkey=dHJQQW0wYTRETUVwd0UyY3BpZUkzRmc6MQ
+ <del>https://docs.google.com/spreadsheet/viewform?formkey=dHJQQW0wYTRETUVwd0UyY3BpZUkzRmc6MQ</del>
+
+## RubyConf2012参加支援企画 採択者の発表
+
+沢山のご応募をいただきありがとうございました。選考の結果、
+以下の3名の方を採択させていただきました(応募が早かった順)
+
+- @hsbt さん
+- @makoto_inoue さん
+- @m_seki さん
+
+おめでとうございます。
 
 ## あわせて読みたい
 
