@@ -6,23 +6,17 @@
 * 過去の Ruby 関連イベント
 
 ## 今後の Ruby 関連イベント
-### [みなとRuby会議01](http://regional.rubykaigi.org/minato01)
+### [東京Ruby会議10](http://tokyo10.rubykaigi.info/)
 
 * 日時
-    * 2012/06/02（土）12:30 ～ 17:30（開場12:00）
+    * 2013/01/13(日)～14(祝・月）
 * 場所
-    * 神奈川県立公文書館（神奈川県横浜市旭区中尾1-6-1）
+    * [千葉市美浜文化ホール](https://maps.google.co.jp/maps?q=%E5%8D%83%E8%91%89%E5%B8%82%E7%BE%8E%E6%B5%9C%E3%83%9B%E3%83%BC%E3%83%AB&hl=ja&ie=UTF8&ll=35.636093,140.107269&spn=0.782392,0.896759&sll=35.637232,140.046896&sspn=0.097799,0.112095&brcurrent=3,0x60229b5fd61b9511:0x1cb677dbffe07bbe,0&hq=%E5%8D%83%E8%91%89%E5%B8%82%E7%BE%8E%E6%B5%9C%E3%83%9B%E3%83%BC%E3%83%AB&t=m&z=10) メインホール 2F,会議室 4F, リハーサル室 4F
 * 内容
-    * yokohama.rbとminami.rbのおいしい関係: つじたさとみさん(@satomicchy)
-    * ごきげんRails: 大場寧子さん(@nay3)
-    * 怠惰なRubyistへの道: Enumerator::Lazy の使いかた: 近永智之さん(@nagachika)
+    * [発表者募集中](http://kokucheese.com/event/index/43342/)のため後日公開
 
 * 参加費
-    * 実費 (会場費、講師の交通費、配布物の印刷代等) の人数割をご負担ください。
-        * 前売り券：800円
-        * 当日券：1000円
-* 参加方法
-    * 案内ページの指示に従ってエントリください。
+    * 検討中
 
 
 ## 定期的な Ruby 関連イベント
