@@ -125,6 +125,11 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 主にRuby on Railsの勉強をしています。月イチで勉強会を開いたり、隔週大阪ミナミ（大阪市内）で活動予定です。
 バリバリRuby/Railsを書かれる方は先生としてご参加していただけると嬉しいです。
 
+### [Kyoto.rb](http://qwik.jp/kyotorb/)
+
+京都で Ruby が好きな人たちがコミュニケーションをする場を提供することが目的のコミュニティーです。
+会場にバーカウンターがありアルコールが完備されているのが特徴です。何をするかは模索中。
+
 ### [岡山Ruby、Ruby on Rails勉強会](https://sites.google.com/site/okayamaruby/)
 
 岡山でRuby、Ruby on Railsを楽しく学ぶために設立された勉強会です。
