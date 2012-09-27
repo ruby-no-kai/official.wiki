@@ -68,7 +68,7 @@ Tokyu沿線のRuby技術者がオフラインで集まって、お酒やご飯�
 
 Tokyo Rubyist Meetupは、日本のRubyistと世界のRubyistとをつなげるための場になることを目指して設立されました。定例会には、東京近郊に住んでいる海外出身のRubyistたちと日本人Rubyistたちが参加します。例会の公用語は英語になりますが、英語が苦手な方も、一緒に英語の練習をするくらいのつもりでお気軽にご参加ください。
 
-### [Yokohama.rb](http://groups.google.com/group/yokohamarb)
+### [Yokohama.rb](http://bukt.org/groups/3)
 
 Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
 
