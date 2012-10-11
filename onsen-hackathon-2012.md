@@ -1,6 +1,6 @@
 ## Ruby温泉ハッカソン2012のご提案
 
-RubyWorld Conference2012が開催される週の週末に、松江でハッカソンしたいと思います。
+RubyWorld Conference2012( http://www.rubyworld-conf.org/ja/ )が開催される週の週末に、松江でハッカソンしたいと思います。
 
 ### 日程
 
