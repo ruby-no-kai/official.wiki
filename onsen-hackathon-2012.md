@@ -33,3 +33,44 @@ RubyWorld Conference2012( http://www.rubyworld-conf.org/ja/ )が開催される�
 高橋 (E-mail: takahashim [at] ruby-no-kai.org)
 
 場所や費用等、正式な告知は改めて行う予定ですが、まずは宿の予約を先行して行うので、興味のある方は高橋 takahashim [at] ruby-no-kai.org まで「温泉希望」という件名でメールください。よろしくお願いいたします。
+
+
+---
+
+## English
+
+## Proposal of Ruby Onsen Hackathon 2012
+
+I will take place a hackathon Matsue on the weekend after RubyWorld Conference 2012 (http://www.rubyworld-conf.org/en/).
+
+### Schedule
+
+* Nov 10th Daytime: Haking at Matsue Open Source Lab（Not yet determined）
+* Nov 10th Night: Hacking overnight at Tamatsukuri Onsen(?)（Not yet determined the place）
+* Nov 11th Morning: Break up there
+
+(RubyWorld Conference2012 will be held on Nov 8th, 9th）
+
+### What to do
+
+* Writing a code in Ruby
+* Writing a document in Ruby
+* Talking about Ruby with others
+
+I have not decided what to do, so welcome any proposal.
+
+### Participation fees
+
+20,000-yen(?)
+
+### Limit of attendees
+
+10(?)
+
+### Contact
+
+Takahashi (E-mail: takahashim [at] ruby-no-kai.org)
+
+I will announce the place and participation fees, but I'd like to book a Hotel, so if you have interesting, please write "温泉希望" on the title of a e-mail and send it to takahashim [at] ruby-no-kai.org.
+
+Thanks.
