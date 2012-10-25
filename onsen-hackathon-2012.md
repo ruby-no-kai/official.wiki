@@ -1,11 +1,11 @@
-## Ruby温泉ハッカソン2012のご提案
+## Ruby温泉ハッカソン2012のご案内
 
-RubyWorld Conference2012( http://www.rubyworld-conf.org/ja/ )が開催される週の週末に、松江でハッカソンしたいと思います。
+RubyWorld Conference2012( http://www.rubyworld-conf.org/ja/ )が開催される週の週末に、松江でハッカソンします。
 
 ### 日程
 
-* 11月10日（土）昼: 松江駅前のオープンソースラボにお邪魔してハック（予定）
-* 11月10日（土）夜: 玉造温泉かどこか？で宿泊してハック（場所未定）
+* 11月10日（土）10時〜17時: 松江駅前のオープンソースラボにお邪魔してハック
+* 11月10日（土）夜: 玉造温泉の佳翠苑皆美(http://www.kasuien-minami.jp/ )で食事・宿泊してハック
 * 11月11日（日）朝: 解散
 
 （11月8日（木）・9日（金）がRubyWorld Conference2012です）
@@ -20,19 +20,17 @@ RubyWorld Conference2012( http://www.rubyworld-conf.org/ja/ )が開催される�
 
 ### 参加費
 
-宿代が高そうなので、2万円くらいになるかもです（場合によってはあんまり温泉じゃない宿でもうちょっと安くなるかも）。あと松江駅前までの交通費は各自負担です。
+**※夜の部は締め切りました。**
 
-(昼の部にお邪魔するだけなら人数次第で実費参加可能だとは思いますが、その辺りはどうとでもなると思うので、とりあえず宿泊の人数を把握したいです。)
+夜の部に参加する方の宿泊代は2万円の予定です。なお、松江駅前までの交通費は各自負担です。
 
-### 最少催行人数
-
-5人くらい？　（多くても10人くらいではないかと予想）
+昼の部にはどなたでも無料で参加できます。こちらは飛び入り歓迎です。
 
 ### お問い合わせ
 
 高橋 (E-mail: takahashim [at] ruby-no-kai.org)
 
-場所や費用等、正式な告知は改めて行う予定ですが、まずは宿の予約を先行して行うので、興味のある方は高橋 takahashim [at] ruby-no-kai.org まで「温泉希望」という件名でメールください。よろしくお願いいたします。
+興味のある方は高橋 takahashim [at] ruby-no-kai.org まで「ハッカソン希望」という件名でメールください。よろしくお願いいたします。
 
 
 ---
@@ -45,8 +43,8 @@ I will take place a hackathon Matsue on the weekend after RubyWorld Conference 2
 
 ### Schedule
 
-* Nov 10th Daytime: Haking at Matsue Open Source Lab（Not yet determined）
-* Nov 10th Night: Hacking overnight at Tamatsukuri Onsen(?)（Not yet determined the place）
+* Nov 10th Daytime: Haking at Matsue Open Source Lab
+* Nov 10th Night: Hacking overnight at Tamatsukuri Onsen
 * Nov 11th Morning: Break up there
 
 (RubyWorld Conference2012 will be held on Nov 8th, 9th）
@@ -61,11 +59,11 @@ I have not decided what to do, so welcome any proposal.
 
 ### Participation fees
 
-20,000-yen(?)
+20,000yen
 
 ### Limit of attendees
 
-10(?)
+You can join in Daytime part without any reservation (Night part is closed).
 
 ### Contact
 
