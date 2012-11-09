@@ -1,3 +1,5 @@
+English follows.
+
 ## Ruby温泉ハッカソン2012のご案内
 
 RubyWorld Conference2012( http://www.rubyworld-conf.org/ja/ )が開催される週の週末に、松江でハッカソンします。
