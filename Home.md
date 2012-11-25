@@ -2,13 +2,12 @@
 
 ## 最新情報
 
+* 2012-11-25 [Rubyist Magazine 第40号](http://jp.rubyist.net/magazine/?0040)を公開しました。
 * 2012-09-07 [RailsGirls Tokyo](http://railsgirls.com/tokyo)の開催を支援しました。
 * 2012-09-05 [Rubyist Magazine 第39号](http://jp.rubyist.net/magazine/?0039)を公開しました。
 * 2012-09-01 9/7-8に開催される[Rails Girls Tokyo](http://railsgirls.com/tokyo)に協賛しました。
 * 2012-07-17 [[RubyConf2012SupportProgram]]を開始しました。
 * 2012-05-22 [Rubyist Magazine 第38号](http://jp.rubyist.net/magazine/?0038)を公開しました。
-* 2012-04-28 [超エンジニアミーティング in ニコニコ超会議](http://info.nicovideo.jp/conference/cho-engineer-meeting/)に参加します。
-* 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
 
 ([[過去のニュース|Olds]])
 
