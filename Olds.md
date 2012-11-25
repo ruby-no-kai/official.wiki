@@ -1,5 +1,7 @@
 # 過去のニュース
 
+* 2012-04-28 [超エンジニアミーティング in ニコニコ超会議](http://info.nicovideo.jp/conference/cho-engineer-meeting/)に参加します。
+* 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
 * 2012-02-05 [Rubyist Magazine 第37号](http://jp.rubyist.net/magazine/?0037)を公開しました。
 * 2011-11-28 [Rubyist Magazine 第36号](http://jp.rubyist.net/magazine/?0036)を公開しました。
 * 2011-11-19 楽天テクノロジーアワード2011で[Ruby賞を受賞しました](http://tech.rakuten.co.jp/rtc2011/report_award.html)
