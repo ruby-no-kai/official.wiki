@@ -113,11 +113,11 @@ Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語につ�
 
 ## 西のほう
 
-### [Ruby 関西](http://jp.rubyist.net/?RubyKansai)
+### [Ruby 関西](http://github.com/rubykansai/workshops/wiki)
 
 京都・大阪・神戸など関西圏にて Ruby に関する活動を行っているコミュニティです。
 
-[Ruby 勉強会＠関西](http://jp.rubyist.net/?KansaiWorkshop) を開催しています。
+[Ruby/Rails 勉強会＠関西](http://github.com/rubykansai/workshops/wiki/KansaiWorkshop) を開催しています。
 
 ### [minami.rb](http://qwik.jp/minamirb/)
 
