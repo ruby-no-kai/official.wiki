@@ -7,6 +7,15 @@
 
 ## 今後の Ruby 関連イベント
 
+### [ぐんまRuby会議01](http://regional.rubykaigi.org/gunma01)
+
+* 日時
+    * 2013/03/09(土)
+* 場所
+    * 高崎市総合福祉センター( http://takafukushi.ec-net.jp )
+* 備考
+    * 参加者募集の枠は満席
+
 ### [福岡Ruby会議01](http://fukuokarb.doorkeeper.jp/events/2049)
 
 * 日時
