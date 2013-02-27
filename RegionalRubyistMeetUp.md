@@ -166,6 +166,10 @@ Rubyの名前を冠していますがRuby以外も扱います。Ruby関連の�
 
 Rubyを利用したビジネスのノウハウを共有することを目的とする、九州発のコミュニティです。
 
+### [Fukuoka.rb](https://www.facebook.com/groups/fukuokarb/)
+
+福岡のRubyist地域コミュニティです。だいたい週に1度(木曜日)集まってRuby関連書籍の読書会などを行なっています。
+
 ## 沖縄
 
 ### [Okinawa.rb](http://qwik.jp/okinawarb/)
