@@ -87,7 +87,7 @@ meetup情報の告知、Webでのコミュニケーションは[facebookグル�
 ### [Shinjuku.rb](http://groups.google.com/forum/?fromgroups&hl=ja#!forum/shinjukurb)
 
 Shinjuku.rb は新宿で行われる Ruby コミュニティです。1ヶ月に1回のペースで開催されています。
-LT を交えて勉強会の形をとることが多いですが、ペアプロ、コードリーディング、何でもやっていきたいと思っています。
+Extreme Fish Bowl という公開ペアプログラミングやRailsレシピブック読書会などを主に行なっています！
 [Facebook Shinjuku.rb](https://www.facebook.com/groups/shinjuku.rb/)
 
 ### [Sendagaya.rb](https://github.com/organizations/sendagayarb)
