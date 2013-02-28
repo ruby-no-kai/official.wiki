@@ -79,7 +79,8 @@ Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関す�
 ### [Shibuya.rb](http://groups.google.com/group/shibuya_rb)
 
 Shibuya.rbは、渋谷近郊のRubyが好き﻿だったり、Rubyの周辺技術が気になっている人のための地域Rubyistコミュニティです。  
-最近は[facebookグループ](http://www.facebook.com/groups/shibuya.rb/)で告知等を行っています。
+meetupは毎月第三水曜日に定期開催して互いにコミュニケーションしています。
+meetup情報の告知、Webでのコミュニケーションは[facebookグループ](http://www.facebook.com/groups/shibuya.rb/)を使っていますので是非ご参加ください。
 
 ### [Shinjuku.rb](http://groups.google.com/forum/?fromgroups&hl=ja#!forum/shinjukurb)
 
