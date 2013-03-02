@@ -22,31 +22,11 @@ Ruby勉強会＠札幌や開発集会@札幌、RubySapporoNight など、札幌�
 
 仙台で毎週水曜日の朝に1時間だけRuby関係の朝活をしています。黙々と作業する会です。公式サイトはないので、xibbarのブログをウォッチしてください。
 
-## 東のほう。首都圏かな。
-
-### [RHG読書会](http://pub.cozmixng.org/~the-rwiki/?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)
-
-Rubyソースコード完全解説 (RubyHackingGuide) をテキストにRubyの内部構造を学ぶ会、だったようですが今は周辺他言語に関する読書会となっているようです。くわしくはRWikiの[RHG読書会](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)を参照。現在のところ最後に読んでいたのは[ふつパイラ](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1%3A%3A%C5%EC%B5%FE+%A4%D5%A4%C4%A5%D1%A5%A4%A5%E9%CA%D3)でした。
+## 東京都内
 
 ### [Rails勉強会@東京](http://wiki.fdiary.net/rails/?RailsMeetingTokyo)
 
 都内で毎月Railsを中心としたRubyについて勉強会を開催しています。
-
-### [akasaka.rb](http://akasakarb.org)
-
-東京都港区を中心に活動するRubyistの飲み会です。飲み会のついでに勉強会や講演を行うこともあります。
-
-### [Rubyの本読書会](http://wiki.fdiary.net/RubyBookReading/)
-
-都内で『プログラミングRuby』第2版を読んでいます。
-
-### [toRuby](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=toRuby)
-
-栃木でのRubyユーザーの集まりです。
-
-### [RHGの逆襲](http://qwik.jp/rhg-strikes-back/)
-
-都内でRuby 1.9をコードリーディングする集まりです。
 
 ### [Asakusa.rb](http://qwik.jp/asakusarb/)
 
@@ -60,17 +40,9 @@ Tokyu沿線のRuby技術者がオフラインで集まって、お酒やご飯�
 
 「Mitaka.rb」は東京都三鷹周辺で不定期開催されているRuby/Railsの地域コミュニティです。参加者はRuby/Rails関係者、WEBサービス関係者などで毎回20-40人の参加があります。「たのしいRuby、おいしいMitaka」をコンセプトに周辺の飲食店を会場に開催し懇親会の後LT(Lightning Talk)をするのが通例です。
 
-### [guRuby](http://qwik.jp/guruby/)
-
-ぐんまRubyの勉強会
-
 ### [Tokyo Rubyist Meetup](http://www.tokyorubyistmeetup.org/)
 
 Tokyo Rubyist Meetupは、日本のRubyistと世界のRubyistとをつなげるための場になることを目指して設立されました。定例会には、東京近郊に住んでいる海外出身のRubyistたちと日本人Rubyistたちが参加します。例会の公用語は英語になりますが、英語が苦手な方も、一緒に英語の練習をするくらいのつもりでお気軽にご参加ください。
-
-### [Yokohama.rb](http://bukt.org/groups/3)
-
-Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
 
 ### [Chiyoda.rb](http://chiyodarb.jp)
 
@@ -95,6 +67,38 @@ Extreme Fish Bowl という公開ペアプログラミングやRailsレシピブ
 Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関する何かをするための集まりです。
 毎週月曜日19:30〜21:30にふらっと集まりもくもく作業をします。毎回最後の15〜30分に読書会を行います。
 [Sendagaya.rbとは？](http://sendagayarb.github.com/)
+
+## 東のほう。首都圏かな。
+
+### [toRuby](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=toRuby)
+
+栃木でのRubyユーザーの集まりです。
+
+### [guRuby](http://qwik.jp/guruby/)
+
+ぐんまRubyの勉強会
+
+### [Yokohama.rb](http://bukt.org/groups/3)
+
+Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
+
+## 2013年時点であまり活動されていないようにみえるところ
+
+### [akasaka.rb](http://akasakarb.org)
+
+東京都港区を中心に活動するRubyistの飲み会です。飲み会のついでに勉強会や講演を行うこともあります。
+
+### [RHG読書会](http://pub.cozmixng.org/~the-rwiki/?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)
+
+Rubyソースコード完全解説 (RubyHackingGuide) をテキストにRubyの内部構造を学ぶ会、だったようですが今は周辺他言語に関する読書会となっているようです。くわしくはRWikiの[RHG読書会](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)を参照。現在のところ最後に読んでいたのは[ふつパイラ](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1%3A%3A%C5%EC%B5%FE+%A4%D5%A4%C4%A5%D1%A5%A4%A5%E9%CA%D3)でした。
+
+### [Rubyの本読書会](http://wiki.fdiary.net/RubyBookReading/)
+
+都内で『プログラミングRuby』第2版を読んでいます。
+
+### [RHGの逆襲](http://qwik.jp/rhg-strikes-back/)
+
+都内でRuby 1.9をコードリーディングする集まりです。
 
 ## 北陸あたり
 
