@@ -141,6 +141,10 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 
 神戸市東灘区の地域Rubyコミュニティです。月一回 西脇.rbと合同でもくもく会を開催しています。
 
+### [Nishiwaki.rb](http://nishiwaki-higashinadarb.doorkeeper.jp/)
+
+兵庫県西脇市の地域Rubyコミュニティです。月一回 東灘.rbと合同でもくもく会を開催しています。
+
 ### [岡山Ruby、Ruby on Rails勉強会](https://sites.google.com/site/okayamaruby/)
 
 岡山でRuby、Ruby on Railsを楽しく学ぶために設立された勉強会です。
