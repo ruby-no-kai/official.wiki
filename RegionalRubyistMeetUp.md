@@ -137,6 +137,10 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 京都で Ruby が好きな人たちがコミュニケーションをする場を提供することが目的のコミュニティーです。
 会場にバーカウンターがありアルコールが完備されているのが特徴です。何をするかは模索中。
 
+### [Higashinada.rb](http://nishiwaki-higashinadarb.doorkeeper.jp/)
+
+神戸市東灘区の地域Rubyコミュニティです。月一回 西脇.rbと合同でもくもく会を開催しています。
+
 ### [岡山Ruby、Ruby on Rails勉強会](https://sites.google.com/site/okayamaruby/)
 
 岡山でRuby、Ruby on Railsを楽しく学ぶために設立された勉強会です。
