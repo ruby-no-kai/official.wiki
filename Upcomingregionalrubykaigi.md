@@ -3,7 +3,6 @@
 http://regional.rubykaigi.org には「ここらへんでやるかも」みたいなのは載せづらいので、
 ひとまずはここに。(本来はregional.rubykaigi.orgでこれに対応できたほうがよい)
 
-* 2013/04/14 九州Ruby会議02 [Confirmed]
 * 2013/05/30 - 06/01 RubyKaigi 2013 [Confirmed]
 * 2013/06/29 TokyuRubyKaigi06 [Confirmed]
 * 2013/07/06 岡山Ruby会議02 [Confirmed]
