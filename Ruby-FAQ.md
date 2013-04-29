@@ -144,7 +144,7 @@ Ruby の標準規格といったようなものは長らく存在していませ
 
 ## Rubyの資格試験はありますか？
 
- (未回答)
+Rubyアソシエーションによる「Ruby技術者認定試験制度」があります。詳細はそちらのウェブページ（ http://www.ruby.or.jp/ja/certification/examination/ ）を参照してください。
 
 ## Rubyを開発しているのは誰ですか？
 
