@@ -34,7 +34,7 @@ Rubyは以下のような特長を持っています。
 
 ## Rubyの歴史を教えてください
 
-まつもとさんの[ruby-talk:00382](http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-talk/382)(June 4, 1999)での紹介の翻訳です。 Rubyの誕生日は[ruby-list:15997](http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-list/15997)により修正されました。
+まつもとさんの[ruby-talk:00382](http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-talk/382)(June 4, 1999)での紹介の翻訳です。 Rubyの誕生日は[ruby-list:15977](http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-list/15977)により修正されました。
 
 > Rubyは1993年2月24日に生まれました。その日同僚とオブジェクト指向 言語の可能性について話していました。Perl(Perl4で、Perl5ではありません。) は知っていましたが、おもちゃのにおいがして(今もありますが)好きになれませんでした。オブジェクト指向スクリプト言語は期待が持てました。
 
