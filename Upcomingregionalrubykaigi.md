@@ -12,7 +12,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 * 2013/8/31 or 9/7 関西Ruby会議05 [Tentative]
 * 2013/09/14 or 21 とちぎRuby会議04 [Tentative]
 * 2013/11/08 - 11/10 RubyConf 2013 [参考]
-* 2013/11/21-22 RubyWorldConference 2012 [参考]
+* 2013/11/21-22 RubyWorldConference 2013 [参考]
 
 ### 2014年
 
