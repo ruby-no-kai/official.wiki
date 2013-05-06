@@ -14,7 +14,7 @@
 
 ## レポートの提出方法
 
-[rubima リポジトリ](/rubima/rubima) を fork して、articles/draft/regional_rubykaigi_report の下に tokyorubykaigi01.md のような形でレポートを追加し、Pull request を送ってください。画像などの添付ファイルがある場合は、articles/draft/regional_rubykaigi_report/tokyorubykaigi01/ のようなディレクトリを作って、その下にファイルを追加してください。
+[rubima リポジトリ](/rubima/rubima) を fork して、articles/draft/regional_rubykaigi_report の下に tokyorubykaigi01.hiki のような形でレポートを追加し、Pull request を送ってください。画像などの添付ファイルがある場合は、articles/draft/regional_rubykaigi_report/tokyorubykaigi01/ のようなディレクトリを作って、その下にファイルを追加してください。
 
 ## 権利許諾など
 
