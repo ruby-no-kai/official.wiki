@@ -6,12 +6,6 @@
 * 2013-03-02 3/1-2に開催された[RailsGirls Tokyo](http://railsgirls.com/tokyo)を支援しました。
 * 2013-02-24 [Rubyist Magazine 第41号](http://jp.rubyist.net/magazine/?0041)を公開しました。
 * 2013-02-23 [Ruby20周年記念パーティ](http://www.ruby.or.jp/ja/news/20121221.html)をRubyアソシエーションと共催で開催します。
-* 2012-11-25 [Rubyist Magazine 第40号](http://jp.rubyist.net/magazine/?0040)を公開しました。
-* 2012-09-07 [RailsGirls Tokyo](http://railsgirls.com/tokyo)の開催を支援しました。
-* 2012-09-05 [Rubyist Magazine 第39号](http://jp.rubyist.net/magazine/?0039)を公開しました。
-* 2012-09-01 9/7-8に開催される[Rails Girls Tokyo](http://railsgirls.com/tokyo)に協賛しました。
-* 2012-07-17 [[RubyConf2012SupportProgram]]を開始しました。
-* 2012-05-22 [Rubyist Magazine 第38号](http://jp.rubyist.net/magazine/?0038)を公開しました。
 
 ([[過去のニュース|Olds]])
 
