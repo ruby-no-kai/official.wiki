@@ -9,11 +9,6 @@
 
 ([[過去のニュース|Olds]])
 
-## 受賞など
-
-* 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
-* 2011-11-19 楽天テクノロジーアワード2011で[銀賞を受賞しました](http://tech.rakuten.co.jp/rtc2011/report_award.html)
-
 ## プロジェクト
 
 * [RubyKaja](http://kaja.rubyist.net/)
@@ -42,6 +37,11 @@ IRCNetの **#ruby-no-kai** が公式チャンネルです(freenode.netではあ�
 IRCNetなのでエンコーディングも '''iso-2022-jp''' です。
 
 ……といいつつ、**#ruby-no-kai**@irc.freenode.net もつくりました(こちらはutf-8)。
+
+## 受賞など
+
+* 2012-03-13 第3回(?)日本OSS奨励賞(団体)を[受賞しました](http://ossforum.jp/ossaward7th2)
+* 2011-11-19 楽天テクノロジーアワード2011で[銀賞を受賞しました](http://tech.rakuten.co.jp/rtc2011/report_award.html)
 
 ## リンク
 
