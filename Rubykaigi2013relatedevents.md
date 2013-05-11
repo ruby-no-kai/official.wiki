@@ -9,16 +9,16 @@ Feel free to add items if you know but doen't listed.
 
 http://connpass.com/event/2095/
 
-### [May 30], RubyKaigi 2013(days).first
+### [May 30] RubyKaigi(days).first
 
 
 
-### [May 31], RubyKaigi 2013(days)[1]
+### [May 31] RubyKaigi(days)[1]
 
 
 
 
-### [Jun 1], RubyKaigi 2013(days).last
+### [Jun 1] RubyKaigi(days).last
 
 
 ### [Jun 2]
