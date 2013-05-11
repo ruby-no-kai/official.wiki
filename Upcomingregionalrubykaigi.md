@@ -3,14 +3,13 @@
 http://regional.rubykaigi.org には「ここらへんでやるかも」みたいなのは載せづらいので、
 ひとまずはここに。(本来はregional.rubykaigi.orgでこれに対応できたほうがよい)
 
-* 2013/04/29 - 05/02: RailsConf 2013 [参考]
 * 2013/05/30 - 06/01: RubyKaigi 2013 [Confirmed]
 * 2013/06/07 - 06/08: RedDotRubyConf 2012 [参考]
 * 2013/06/28 - 06/29: EuRuKo 2013 [参考]
 * 2013/06/29 TokyuRubyKaigi06 [Confirmed]
 * 2013/07/06 岡山Ruby会議02 [Confirmed]
 * 2013/8/31 or 9/7 関西Ruby会議05 [Tentative]
-* 2013/09/14 or 21 とちぎRuby会議05 [Tentative] (21らしい?)
+* 2013/09/21 とちぎRuby会議05 [Confirmed]
 * 2013/11/08 - 11/10 RubyConf 2013 [参考]
 * 2013/11/21-22 RubyWorldConference 2013 [参考]
 
