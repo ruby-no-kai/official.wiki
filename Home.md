@@ -16,6 +16,7 @@
     * [[UpcomingRegionalRubyKaigi]] ... これから開催される地域Ruby会議
 * [Rubyリファレンスマニュアル刷新計画(通称るりま)](http://bugs.ruby-lang.org/projects/rurema/wiki)
 * [[RubyKaigi]]
+    * [[RubyKaigi2013RelatedEvents]]
 * [Rubyist Magazine](http://jp.rubyist.net/magazine/)
 
 ## リソース
