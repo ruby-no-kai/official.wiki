@@ -30,7 +30,7 @@ http://rubyhiroba.org/2013
 #### Workshops in RubyHiroba 2013
 
 * dRuby Hiroba, http://atnd.org/events/39626
-
+* RailsGirls, More! extended.
 
 
 
