@@ -33,9 +33,10 @@ Feel free to add items if you know but doen't listed.
 
 ## [Jun 3]
 
+* 19:30? Paid DCI Meetup w/ Jim Gay (To Be Announced) organizer: [@kakutani](http://twitter.com/kakutani)
 
 ## [Jun 4]
 
-* [Asakusa.rb meetup](http://qwik.jp/asakusarb)(TBA)
+* [Asakusa.rb meetup](http://qwik.jp/asakusarb)(To Be Announced)
 
 
