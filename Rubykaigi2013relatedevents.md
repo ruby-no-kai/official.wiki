@@ -13,7 +13,7 @@ Feel free to add items if you know but doen't listed.
 
 ## [May 30] RubyKaigi(days).first
 
-(Any drinkup?)
+* [unagi.rb #2](https://sites.google.com/site/unagirb/home/unagirb-2) (To Be Announced)
 
 ## [May 31] RubyKaigi(days)[1]
 
