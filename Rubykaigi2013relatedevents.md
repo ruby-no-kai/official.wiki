@@ -33,10 +33,16 @@ Feel free to add items if you know but doen't listed.
 
 ## [Jun 3]
 
-* 19:30? Paid DCI Meetup w/ Jim Gay (To Be Announced) organizer: [@kakutani](http://twitter.com/kakutani)
+### [Paid DCI Meetup w/ Jim Gay](http://kakutani.doorkeeper.jp/events/4073) -- organizer: [@kakutani](http://twitter.com/kakutani)
+
+At 7:30pm, Engine Yard KK (Ebisu, Tokyo). Jim Gay says:
+> ["explore OO, DCI and Ruby after #rubykaigi at #dcimeetup and get $22 off clean-ruby.com"](https://twitter.com/saturnflyer/status/337283049014317056)
+
+It's special discount! don't miss this valuable opportunity!
+
+    
 
 ## [Jun 4]
 
 * [Asakusa.rb meetup](http://qwik.jp/asakusarb)(To Be Announced)
-
 
