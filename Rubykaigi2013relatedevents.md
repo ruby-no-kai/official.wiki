@@ -14,6 +14,7 @@ Feel free to add items if you know but doen't listed.
 ## [May 30] RubyKaigi(days).first
 
 * [unagi.rb #2](https://sites.google.com/site/unagirb/home/unagirb-2)
+* [Sikachu Meetup #1](http://sikachu.doorkeeper.jp/events/4108)
 
 ## [May 31] RubyKaigi(days)[1]
 
@@ -45,4 +46,3 @@ It's special discount! don't miss this valuable opportunity!
 ## [Jun 4]
 
 * [Asakusa.rb meetup](http://qwik.jp/asakusarb)(To Be Announced)
-
