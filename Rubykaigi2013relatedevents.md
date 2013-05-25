@@ -13,7 +13,7 @@ Feel free to add items if you know but doen't listed.
 
 ## [May 30] RubyKaigi(days).first
 
-* [unagi.rb #2](https://sites.google.com/site/unagirb/home/unagirb-2) (To Be Announced)
+* [unagi.rb #2](https://sites.google.com/site/unagirb/home/unagirb-2)
 
 ## [May 31] RubyKaigi(days)[1]
 
