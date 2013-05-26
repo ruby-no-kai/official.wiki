@@ -22,7 +22,7 @@ Feel free to add items if you know but doen't listed.
 
 ## [Jun 1] RubyKaigi(days).last
 
-(Any drinkup?)
+* [Tokyu.rb](http://tokyurb.doorkeeper.jp/events/4104)
 
 ## [Jun 2]
 
