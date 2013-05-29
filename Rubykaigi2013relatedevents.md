@@ -45,4 +45,4 @@ It's special discount! don't miss this valuable opportunity!
 
 ## [Jun 4]
 
-* [Asakusa.rb meetup](http://qwik.jp/asakusarb)(To Be Announced)
+* [Asakusa.rb meetup after RubyKaigi 2013](https://github.com/ruby-no-kai/official/wiki/Rubykaigi2013relatedevents)
