@@ -1,5 +1,6 @@
 # 過去のニュース
 
+* 2013-02-23 [Ruby20周年記念パーティ](http://www.ruby.or.jp/ja/news/20121221.html)をRubyアソシエーションと共催で開催します。
 * 2012-11-25 [Rubyist Magazine 第40号](http://jp.rubyist.net/magazine/?0040)を公開しました。
 * 2012-09-07 [RailsGirls Tokyo](http://railsgirls.com/tokyo)の開催を支援しました。
 * 2012-09-05 [Rubyist Magazine 第39号](http://jp.rubyist.net/magazine/?0039)を公開しました。
