@@ -2,10 +2,10 @@
 
 ## 最新情報
 
+* 2013-05-29 [Rubyist Magazine 第42号](http://magazine.rubyist.net/?0042)を公開しました。
 * 2013-03-12 [RubyKaigi 2013](http://rubykaigi.org/2013)のSuper Early Birdチケットの販売を開始しました
 * 2013-03-02 3/1-2に開催された[RailsGirls Tokyo](http://railsgirls.com/tokyo)を支援しました。
 * 2013-02-24 [Rubyist Magazine 第41号](http://jp.rubyist.net/magazine/?0041)を公開しました。
-* 2013-02-23 [Ruby20周年記念パーティ](http://www.ruby.or.jp/ja/news/20121221.html)をRubyアソシエーションと共催で開催します。
 
 ([[過去のニュース|Olds]])
 
