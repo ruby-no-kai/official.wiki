@@ -14,7 +14,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 * 2013/11/21-22 RubyWorldConference 2013 [参考]
 
 ### 2014年
-
+* 2014/1/18 沖縄Ruby会議01 [Tentative]
 * 2014/04? 大江戸Ruby会議04 [Tentative]
 
 ### 次の東京Ruby会議
