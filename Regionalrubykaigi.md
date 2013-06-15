@@ -50,7 +50,7 @@ http://qwik.jp/RegionalRubyKaigi/32.html (MLに参加しないと読めません
 実行委員長(と、実行委員長が必要とする人物)に、regional.rubykaigi.org の管理者権限をさしあげます(サイトコンテンツを更新するため)。これにあたり:
 
 * OpenIDのidentity URLと、希望するアカウント名(ASCII文字でおねがいします)を教えてください
- * Googleアカウントを利用する場合、[OpenIDを使ったログインフォーム](http://regional.rubykaigi.org/session?openid_identifier=https%3A%2F%2Fwww.google.com%2Faccounts%2Fo8%2Fid) に http://www.google.com/profiles/＜Googleアカウント名＞  を入力後、Couldn't log you in as 'https://www.google.com/accounts/o8/id?id=xxxxx みたいなメッセージが表示されます。このメッセージ中のURL部分を教えてください。
+ * Googleアカウントを利用する場合、[OpenIDを使ったログインフォーム](http://regional.rubykaigi.org/login?openid_identifier=https%3A%2F%2Fwww.google.com%2Faccounts%2Fo8%2Fid) に http://www.google.com/profiles/＜Googleアカウント名＞  を入力後、Couldn't log you in as 'https://www.google.com/accounts/o8/id?id=xxxxx みたいなメッセージが表示されます。このメッセージ中のURL部分を教えてください。
 * RubyKaigi日記を更新してさまざまな告知ができるように、更新アカウントの情報をお伝えします。教えてもらっていなければ、連絡用MLで悲鳴をあげてください
 * るびまのレポート記事用の issue を[るびまの編集リポジトリ](/rubima/rubima/issues)へ新規作成してください。
   * 件名は「○○ Ruby 会議 0x レポート」としてください。タグや担当、マイルストーンはあとで編集が設定しますので不要です。
