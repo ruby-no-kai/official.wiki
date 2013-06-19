@@ -68,6 +68,11 @@ Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関す�
 毎週月曜日19:30〜21:30にふらっと集まりもくもく作業をします。毎回最後の15〜30分に読書会を行います。
 [Sendagaya.rbとは？](http://sendagayarb.github.com/)
 
+### [Ginza.rb](http://ginzarb.github.io/)
+
+Ginza.rbは、銀座周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
+当面はrails4のソースコードリーディングを行います。
+
 ## 東のほう。首都圏かな。
 
 ### [toRuby](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=toRuby)
