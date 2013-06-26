@@ -192,9 +192,9 @@ Rubyを利用したビジネスのノウハウを共有することを目的と�
 
 ## 沖縄
 
-### [Okinawa.rb](http://qwik.jp/okinawarb/)
+### [Okinawa.rb](https://www.facebook.com/groups/okinawarb/)
 
-RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Asakusa.rb](http://qwik.jp/asakusarb/) をモデルにしています。もし沖縄を訪れる機会があれば是非 Okinawa.rb をお訪ね下さい！
+RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://qwik.jp/asakusarb/) に倣って、毎週水曜日の夜に[ギークハウス沖縄](https://speakerdeck.com/yasulab/na-ba-kong-gang-karagikuhausuchong-nawa-madefalsexing-kifang)で Weekly Meetup を開催しています。もし沖縄を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
 
 
 ## 地域でRubyistの集まりをはじめたら
