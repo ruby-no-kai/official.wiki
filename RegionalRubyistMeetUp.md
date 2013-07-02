@@ -197,6 +197,10 @@ Rubyを利用したビジネスのノウハウを共有することを目的と�
 RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://qwik.jp/asakusarb/) に倣って、毎週水曜日の夜に[ギークハウス沖縄](https://speakerdeck.com/yasulab/na-ba-kong-gang-karagikuhausuchong-nawa-madefalsexing-kifang)で Weekly Meetup を開催しています。もし沖縄を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
 
 
+### [Ryukyu.rb](https://www.facebook.com/groups/ruby.okinawa/)
+
+「プログラミングを覚えたい」という初心者の方々と集まって毎週月曜日に浦添市の[株式会社wEVA](https://www.facebook.com/wEVA.official)で勉強会をおこなっているグループです。RubyだけでなくRails、Sinatra等...いろいろと勉強して「プログラミングの楽しさ」を誰でも実感できる場にしていきたいと考えています。
+
 ## 地域でRubyistの集まりをはじめたら
 
 * このページへのリストの追加、削除はご自由にどうぞ
