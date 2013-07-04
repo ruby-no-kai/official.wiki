@@ -201,6 +201,15 @@ RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換
 
 「プログラミングを覚えたい」という初心者の方々と集まって毎週月曜日に浦添市の[株式会社wEVA](https://www.facebook.com/wEVA.official)で勉強会をおこなっているグループです。RubyだけでなくRails、Sinatra等...いろいろと勉強して「プログラミングの楽しさ」を誰でも実感できる場にしていきたいと考えています。
 
+
+
+### [ryudai.rb](http://lingr.com/room/ryudairb/)
+
+琉球大学内で毎週木曜日夜に開催されているRubyの勉強会です。
+学生が主体となって活動していますが、学外からの参加も歓迎しています。
+興味のある方は[Lingr](http://lingr.com/room/ryudairb/)まで！
+
+
 ## 地域でRubyistの集まりをはじめたら
 
 * このページへのリストの追加、削除はご自由にどうぞ
