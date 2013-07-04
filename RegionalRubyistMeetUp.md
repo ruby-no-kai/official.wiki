@@ -194,7 +194,7 @@ Rubyを利用したビジネスのノウハウを共有することを目的と�
 
 ### [Okinawa.rb](https://www.facebook.com/groups/okinawarb/)
 
-RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://qwik.jp/asakusarb/) に倣って、毎週水曜日の夜に[ギークハウス沖縄](https://speakerdeck.com/yasulab/na-ba-kong-gang-karagikuhausuchong-nawa-madefalsexing-kifang)で Weekly Meetup を開催しています。もし沖縄を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
+RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://qwik.jp/asakusarb/) に倣って、毎週水曜日の夜に[ギークハウス沖縄](https://speakerdeck.com/yasulab/na-ba-kong-gang-karagikuhausuchong-nawa-madefalsexing-kifang)で Weekly Meetup を開催しています。もし沖縄の那覇付近を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
 
 
 ### [Ryukyu.rb](https://www.facebook.com/groups/ruby.okinawa/)
