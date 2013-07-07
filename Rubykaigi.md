@@ -33,6 +33,8 @@ http://twitter.com/rubykaigi
 * RubyKaigi 2010: 747名(うち非日本人参加者: 約70名)
 * RubyKaigi 2011: 997名(うち非日本人参加者: 約70名??)
 
+* RubyKaigi 2013: 563名(うち非日本人参加者: 約120名)
+
 以下は、開催規模に対する非日本人参加者のおおよその内訳です。正確な人数ではありません。RubyConf2009でのかくたにの発表資料を引用しています:
 
 ![Attendees](http://img.skitch.com/20100421-gbu4w6g8bu2mkuuawf6jdff5kh.png)
