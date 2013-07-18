@@ -19,6 +19,10 @@
     * [[RubyKaigi2013RelatedEvents]]
 * [Rubyist Magazine](http://jp.rubyist.net/magazine/)
 
+### RubyConfに行こう
+
+* [[RubyConf2012SupportProgram]]
+
 ## リソース
 
 * [一般社団法人 日本Rubyの会](http://ruby-no-kai.org/)
