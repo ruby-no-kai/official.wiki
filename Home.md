@@ -21,7 +21,9 @@
 
 ### RubyConfに行こう
 
+* [[RubyConf2013SupportProgram]] (準備中)
 * [[RubyConf2012SupportProgram]]
+
 
 ## リソース
 
