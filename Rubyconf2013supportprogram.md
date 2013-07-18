@@ -1,0 +1,1 @@
+準備中。最新情報: http://github.com/ruby-no-kai/official/issues/125
