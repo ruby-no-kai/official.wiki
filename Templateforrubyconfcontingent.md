@@ -1,4 +1,6 @@
-(original by @ayumin)
+## RubyConf に参加する人たちの情報交換用ML向けのテンプレ
+
+RubyConf20xxContingentのMLのログに参加する人向けのTipsが蓄積されているので、まとめておきたい……。
 
 ## RubyConfチケット
 スピーカーと高橋さん以外の方はRubyConfのチケットをあらかじめ印刷していくか、
@@ -33,3 +35,6 @@ RubyConfの中でお金が必要になることはないので、カンファレ
 
 だいたい昼食はRubyConfの会場で用意されます。夕食はここ数年は提供されていません。
 
+## CREDITS
+
+- thanks to @ayumin 
