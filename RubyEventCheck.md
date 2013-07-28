@@ -14,7 +14,7 @@
 * 場所
     * Loews Miami Beach Hotel( http://rubyconf.org/location )
 * 備考
-    * 渡航支援プログラムがあります( https://github.com/ruby-no-kai/official/wiki/RubyConf2013SupportProgram )
+    * [渡航支援プログラム](RubyConf2013SupportProgram) があります
 
 ### [とちぎRuby会議05](http://regional.rubykaigi.org/tochigi05)
 
