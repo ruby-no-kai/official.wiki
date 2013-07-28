@@ -57,7 +57,9 @@
 
 ## 地域の Ruby 関連イベント
 
-各地域でも不定期に Ruby 関連イベントが開催されています。[地域 Ruby 会議のサイト](http://regional.rubykaigi.org/) で告知されます。
+各地域でも不定期に Ruby 関連イベントが開催されています。[地域 Ruby 会議のサイト](http://regional.rubykaigi.org/) で告知されます。また各[地域 Ruby の会](RegionalRubyistMeetUp) のサイトにも告知があるかもしれません。
+
+海外の Ruby 関連イベントを調べるには [Lanyrd の Ruby conferences and events](http://lanyrd.com/topics/ruby/) が便利です。また海外の Ruby コミュニティを見つけるには [Ruby User Groups](http://rubyusergroups.org/) を参照されると良いでしょう。
 
 ## 過去の Ruby 関連イベント
 
