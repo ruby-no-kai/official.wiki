@@ -21,6 +21,15 @@
 * 場所
     * 東那須野公民館( http://www.city.nasushiobara.lg.jp/35/116/001888.html )
 
+### [RubyShift 2013](http://rubyshift.org/)
+
+* 日時
+    * 2013/09/27(金)～28(土)
+* 場所
+    * ウクライナの首都キエフ( http://rubyshift.org/#location )
+* 備考
+    * Asakusa.rb の松田明さんが発表されます( http://rubyshift.org/#speakers )
+
 ### [RubyConf 2013](http://rubyconf.org/)
 
 * 日時
