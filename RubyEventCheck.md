@@ -7,12 +7,19 @@
 
 ## 今後の Ruby 関連イベント
 
-### [RubyWorld Conference 2013](http://www.rubyworld-conf.org/ja/)
+### [関西Ruby会議05](http://regional.rubykaigi.org/kansai05)
 
 * 日時
-    * 2013/11/21(木)～22(金)
+    * 2013/08/31(土)
 * 場所
-    * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
+    * TIS大阪本社( http://www.tis.co.jp/company/information/network/osaka.html )
+
+### [とちぎRuby会議05](http://regional.rubykaigi.org/tochigi05)
+
+* 日時
+    * 2013/09/21(土)
+* 場所
+    * 東那須野公民館( http://www.city.nasushiobara.lg.jp/35/116/001888.html )
 
 ### [RubyConf 2013](http://rubyconf.org/)
 
@@ -23,19 +30,12 @@
 * 備考
     * [渡航支援プログラム](RubyConf2013SupportProgram) があります
 
-### [とちぎRuby会議05](http://regional.rubykaigi.org/tochigi05)
+### [RubyWorld Conference 2013](http://www.rubyworld-conf.org/ja/)
 
 * 日時
-    * 2013/09/21(土)
+    * 2013/11/21(木)～22(金)
 * 場所
-    * 東那須野公民館( http://www.city.nasushiobara.lg.jp/35/116/001888.html )
-
-### [関西Ruby会議05](http://regional.rubykaigi.org/kansai05)
-
-* 日時
-    * 2013/08/31(土)
-* 場所
-    * TIS大阪本社( http://www.tis.co.jp/company/information/network/osaka.html )
+    * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
 
 ## 定期的な Ruby 関連イベント
 
