@@ -63,6 +63,7 @@
 
 ## 過去の Ruby 関連イベント
 
+* 2013年のRuby関連イベント：[[RubyEventCheck2013]]
 * 2012年のRuby関連イベント：[[RubyEventCheck2012]]
 * 2011年のRuby関連イベント：[[RubyEventCheck2011]]
 * 2010年のRuby関連イベント：[RubyEventCheck2010](http://jp.rubyist.net/?RubyEventCheck2010)
