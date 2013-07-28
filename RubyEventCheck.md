@@ -7,6 +7,15 @@
 
 ## 今後の Ruby 関連イベント
 
+### [RubyConf 2013](http://rubyconf.org/)
+
+* 日時
+    * 2013/11/08(金)～10(日)
+* 場所
+    * Loews Miami Beach Hotel( http://rubyconf.org/location )
+* 備考
+    * 渡航支援プログラムがあります( https://github.com/ruby-no-kai/official/wiki/RubyConf2013SupportProgram )
+
 ### [とちぎRuby会議05](http://regional.rubykaigi.org/tochigi05)
 
 * 日時
