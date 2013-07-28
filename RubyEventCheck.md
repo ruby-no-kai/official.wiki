@@ -35,7 +35,7 @@
 * 日時
     * 2013/11/08(金)～10(日)
 * 場所
-    * Loews Miami Beach Hotel( http://rubyconf.org/location )
+    * アメリカ合衆国フロリダ州マイアミ Loews Miami Beach Hotel( http://rubyconf.org/location )
 * 備考
     * [渡航支援プログラム](RubyConf2013SupportProgram) があります
 
