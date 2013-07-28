@@ -7,6 +7,13 @@
 
 ## 今後の Ruby 関連イベント
 
+### [とちぎRuby会議05](http://regional.rubykaigi.org/tochigi05)
+
+* 日時
+    * 2013/09/21(土)
+* 場所
+    * 東那須野公民館( http://www.city.nasushiobara.lg.jp/35/116/001888.html )
+
 ### [ぐんまRuby会議01](http://regional.rubykaigi.org/gunma01)
 
 * 日時
