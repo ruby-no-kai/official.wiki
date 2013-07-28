@@ -7,6 +7,13 @@
 
 ## 今後の Ruby 関連イベント
 
+### [RubyWorld Conference 2013](http://www.rubyworld-conf.org/ja/)
+
+* 日時
+    * 2013/11/21(木)～22(金)
+* 場所
+    * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
+
 ### [RubyConf 2013](http://rubyconf.org/)
 
 * 日時
