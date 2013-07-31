@@ -1,11 +1,11 @@
 [一般社団法人日本Rubyの会](http://ruby-no-kai.org/)の公式Wikiです。
 
 ## 最新情報
+* 2013-07-31 [Rubyist Magazine 第43号](http://magazine.rubyist.net/?0043)を公開しました。
 * 2013-07-01 [RubyKaigi 2013](http://rubykaigi.org/2013)の全日程を終了しました。
 * 2013-05-29 [Rubyist Magazine 第42号](http://magazine.rubyist.net/?0042)を公開しました。
 * 2013-03-12 [RubyKaigi 2013](http://rubykaigi.org/2013)のSuper Early Birdチケットの販売を開始しました
 * 2013-03-02 3/1-2に開催された[RailsGirls Tokyo](http://railsgirls.com/tokyo)を支援しました。
-* 2013-02-24 [Rubyist Magazine 第41号](http://jp.rubyist.net/magazine/?0041)を公開しました。
 
 ([[過去のニュース|Olds]])
 
