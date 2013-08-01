@@ -140,7 +140,7 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 ### [Kyoto.rb](http://qwik.jp/kyotorb/)
 
 京都で Ruby が好きな人たちがコミュニケーションをする場を提供することが目的のコミュニティーです。
-会場にバーカウンターがありアルコールが完備されているのが特徴です。何をするかは模索中。
+運が良ければバーカウンターがありアルコールが完備されている会場で開催されます。何をするかは模索中。
 
 ### [Higashinada.rb](http://nishiwaki-higashinadarb.doorkeeper.jp/)
 
