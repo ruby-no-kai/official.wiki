@@ -24,7 +24,7 @@ Ruby Conference(通称RubyConf)は、年に1回アメリカで開催されるRub
 
 下記フォームよりお申し込みください。
 
-(準備中)
+https://docs.google.com/forms/d/1DVzdBEi3FsmDlA3hbuRm-5CrqvjzxYmgWHFjJbj20RA/viewform
 
 ## 最新情報
 
