@@ -13,6 +13,10 @@ Ruby Conference(通称RubyConf)は、年に1回アメリカで開催されるRub
 世界中のRubyistが集まるRubyConfは、Rubyにとっては特別な場でもあり、これまで参加した方からも「Rubyistなら一度は参加してみるべき」という声も聞かれます。
 海外のRubyistに会ってみたい、世界のRubyistの前で発表してみたい、そんな意欲のある方の応募を心よりお待ち申し上げます。
 
+## RubyConf 2013 への発表応募
+
+CFPの締切は、** 11:59PM EDT on August 31st.** とサイトには書かれているのですが、それに続いて「届いたものから順番にレビューしてフィードバックして、順次決定していくから」みたいなことが書かれているので、お早めにお申し込みください。 http://rubyconf.org/program
+
 ## RubyConf2013参加支援企画要項
 
 * RubyConfに参加し、何かしら発表したい方を対象とします。
@@ -29,3 +33,7 @@ https://docs.google.com/forms/d/1DVzdBEi3FsmDlA3hbuRm-5CrqvjzxYmgWHFjJbj20RA/vie
 ## 最新情報
 
 http://github.com/ruby-no-kai/official/issues/125
+
+## お問い合わせ
+
+info at ruby-no-kai dot org までメールでお問い合わせください
