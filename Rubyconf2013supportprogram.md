@@ -30,10 +30,14 @@ CFPの締切は、 **11:59PM EDT on August 31st** とサイトには書かれて
 
 https://docs.google.com/forms/d/1DVzdBEi3FsmDlA3hbuRm-5CrqvjzxYmgWHFjJbj20RA/viewform
 
-## 最新情報
+## あわせて読みたい
 
-http://github.com/ruby-no-kai/official/issues/125
+* [RubyConf 2013 情報交換ML開設のお知らせ(ruby-list:49499)](http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-list/49499)
+* [[Rubyconf2012supportprogram]] ...RubyConf2012参加支援プログラム
 
-## お問い合わせ
 
-info at ruby-no-kai dot org までメールでお問い合わせください
+
+
+## 最新情報とお問い合わせ
+
+該当する[github issue](http://github.com/ruby-no-kai/official/issues/125)または info at ruby-no-kai dot org までメールでお問い合わせください
