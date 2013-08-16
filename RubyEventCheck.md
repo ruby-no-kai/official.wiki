@@ -46,6 +46,17 @@
 * 場所
     * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
 
+### [Rails Girls Matsue](http://railsgirls.com/matsue)
+
+* 日時
+    * 2013/11/22(金)～23(土)
+* 場所
+    * 2013/11/22(金): [松江オープンソースラボ](https://maps.google.co.jp/maps?hl=ja&q=%E6%9D%BE%E6%B1%9F%E5%B8%82%E6%9C%9D%E6%97%A5%E7%94%BA%EF%BC%94%EF%BC%97%EF%BC%98%E7%95%AA%E5%9C%B0%EF%BC%91%EF%BC%98&lr=&ie=UTF8&split=0&gl=jp&ei=DDamStWXHceJkQXBs92LCQ&z=16&iwloc=A)
+    * 2013/11/23(土): [松江テルサ 4F 大会議室](http://www.sanbg.com/terrsa/access/index.html)
+* 備考
+    * 11/22(金)は RWC の終了後に開始(19:00 - 21:00)
+
+
 ## 定期的な Ruby 関連イベント
 
 定期的に開催されている Ruby 関連イベントです。詳しい開催予定などは各イベントのサイトを確認してください。
