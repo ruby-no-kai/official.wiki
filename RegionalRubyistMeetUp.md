@@ -87,6 +87,12 @@ Ginza.rbは、銀座周辺のRuby技術者たちが集まってRubyに関する�
 
 Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
 
+### [Kawasaki.rb](https://sites.google.com/site/kawasakirb/)
+
+Kawasaki.rbは川崎周辺のRuby技術者たちが集まり、Rubyに関する何かをする地域Rubyistコミュニティです。
+毎月第4金曜日に、隔月で勉強会と居酒屋LTを交互に開催しています。
+
+
 ## 2013年時点であまり活動されていないようにみえるところ
 
 ### [akasaka.rb](http://akasakarb.org)
