@@ -22,7 +22,7 @@
 
 ### RubyConfに行こう
 
-* [[RubyConf2013SupportProgram]] (準備中)
+* [[RubyConf2013SupportProgram]] 
 * [[RubyConf2012SupportProgram]]
 
 * [[TemplateForRubyConfContingent]] ...RubyConf情報交換ML開設用のテンプレ
