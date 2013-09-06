@@ -168,7 +168,7 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 「ついでに情報交換やスキル向上ができたらいいなぁ。」ぐらいのゆるいコミュニティです。
 現在は月に1度勉強会を開催しています。
 
-### [Matsue.rb](http://jp.rubyist.net/?MatsueRb)
+### [Matsue.rb](http://matsue.rubyist.net/)
 
 島根県松江市周辺の技術者が集まって何かをハックするイベントです。[Seattle.rb](http://seattlerb.rubyforge.org/)や[Asakusa.rb](http://qwik.jp/asakusarb/) がモデルです。
 
