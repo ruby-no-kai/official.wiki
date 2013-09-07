@@ -161,7 +161,7 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 岡山でRuby、Ruby on Railsを楽しく学ぶために設立された勉強会です。
 参加資格はRubyやRuby on Railsに興味がある人なら誰でもOK！
 
-### [Hiroshima.rb](http://groups.google.co.jp/group/hiroshimarb)
+### [Hiroshima.rb](https://github.com/hiroshimarb/hiroshimarb.github.com/wiki)
 
 「Hiroshima.rb」はプログラミング言語Rubyの地域コミュニティです。
 広島はもちろん、地域に関係なくRubyをもっと盛り上げることを目標に、
