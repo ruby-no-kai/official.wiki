@@ -7,20 +7,6 @@
 
 ## 今後の Ruby 関連イベント
 
-### [関西Ruby会議05](http://regional.rubykaigi.org/kansai05)
-
-* 日時
-    * 2013/08/31(土)
-* 場所
-    * TIS大阪本社( http://www.tis.co.jp/company/information/network/osaka.html )
-
-### [とちぎRuby会議05](http://regional.rubykaigi.org/tochigi05)
-
-* 日時
-    * 2013/09/21(土)
-* 場所
-    * 東那須野公民館( http://www.city.nasushiobara.lg.jp/35/116/001888.html )
-
 ### [RubyShift 2013](http://rubyshift.org/)
 
 * 日時
