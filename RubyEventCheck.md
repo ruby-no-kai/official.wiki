@@ -7,15 +7,6 @@
 
 ## 今後の Ruby 関連イベント
 
-### [RubyShift 2013](http://rubyshift.org/)
-
-* 日時
-    * 2013/09/27(金)～28(土)
-* 場所
-    * ウクライナの首都キエフ( http://rubyshift.org/#location )
-* 備考
-    * Asakusa.rb の松田明さんが発表されます( http://rubyshift.org/#speakers )
-
 ### [RubyConf 2013](http://rubyconf.org/)
 
 * 日時
