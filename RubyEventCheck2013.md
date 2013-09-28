@@ -1,10 +1,12 @@
 # 過去のイベント
-### [関西Ruby会議05](http://regional.rubykaigi.org/kansai05)
+### [RubyShift 2013](http://rubyshift.org/)
 
 * 日時
-    * 2013/08/31(土)
+    * 2013/09/27(金)～28(土)
 * 場所
-    * TIS大阪本社( http://www.tis.co.jp/company/information/network/osaka.html )
+    * ウクライナの首都キエフ( http://rubyshift.org/#location )
+* 備考
+    * Asakusa.rb の松田明さんが発表されます( http://rubyshift.org/#speakers )
 
 ### [とちぎRuby会議05](http://regional.rubykaigi.org/tochigi05)
 
@@ -12,6 +14,13 @@
     * 2013/09/21(土)
 * 場所
     * 東那須野公民館( http://www.city.nasushiobara.lg.jp/35/116/001888.html )
+
+### [関西Ruby会議05](http://regional.rubykaigi.org/kansai05)
+
+* 日時
+    * 2013/08/31(土)
+* 場所
+    * TIS大阪本社( http://www.tis.co.jp/company/information/network/osaka.html )
 
 ### [ぐんまRuby会議01](http://regional.rubykaigi.org/gunma01)
 
