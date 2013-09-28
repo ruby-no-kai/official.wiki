@@ -16,6 +16,15 @@
 * 備考
     * スピーカーに Dave Thomas 氏、まつもとゆきひろ氏ほか ( http://tech.rakuten.co.jp/speakers.html )
 
+### [KOF2013：関西オープンフォーラム2013](https://k-of.jp/2013/)
+
+* 日時
+    * 2013/11/08(金)～09(土)
+* 場所
+    * 大阪南港 ATC ITM 棟 10 F ( https://k-of.jp/2013/access.html )
+* 備考
+    * Ruby関西から出展予定 ( https://k-of.jp/2013/session/436 )
+
 ### [RubyConf 2013](http://rubyconf.org/)
 
 * 日時
