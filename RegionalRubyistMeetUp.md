@@ -161,6 +161,10 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 岡山でRuby、Ruby on Railsを楽しく学ぶために設立された勉強会です。
 参加資格はRubyやRuby on Railsに興味がある人なら誰でもOK！
 
+### [Okayama.rb](http://www.circleaf.com/groups/15)
+
+岡山辺りのRubyに興味のある人で集まって何かをしようというグループです。
+
 ### [Hiroshima.rb](https://github.com/hiroshimarb/hiroshimarb.github.com/wiki)
 
 「Hiroshima.rb」はプログラミング言語Rubyの地域コミュニティです。
