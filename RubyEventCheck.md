@@ -65,6 +65,7 @@
 * [Hiroshima.rb](http://hiroshimarb.github.com/) 毎月第一土曜日 (1月と5月は除く)
 * [Matsue.rb](http://matsue.rubyist.net/) 毎月1回 主に土曜
 * [Okayama.rb](http://www.circleaf.com/groups/15) 毎週木曜 19:00〜
+* [Kanazawa.rb](http://kanazawarb.github.io/meetup/) だいたい毎月第3土曜 13:00〜
 
 ## 地域の Ruby 関連イベント
 
