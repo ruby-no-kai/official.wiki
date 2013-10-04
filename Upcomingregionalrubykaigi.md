@@ -10,7 +10,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 ### 2014年
 * 2014/01/18 沖縄Ruby会議01 [Tentative]
 * 2014/02/08 札幌市中央区Ruby会議01 [Tentative]
-* 2014/02/20 - 21 RubyConf.au [参考]
+* 2014/02/19 - 21 RubyConf.au [参考]
 * 2014/03/29 TokyuRubyKaigi07 [Confirmed]
 * 2014/04/19 大江戸Ruby会議04 [Tentative]
 * 2014/04/25 - 26 RubyConf Taiwan 2014 [参考]
