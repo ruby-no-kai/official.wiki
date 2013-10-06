@@ -24,7 +24,7 @@ Ruby勉強会＠札幌や開発集会@札幌、RubySapporoNight など、札幌�
 
 ## 東京都内
 
-### [Rails勉強会@東京](http://wiki.fdiary.net/rails/?RailsMeetingTokyo)
+### [Rails勉強会@東京](http://railsmeetingtokyo.doorkeeper.jp)
 
 都内で毎月Railsを中心としたRubyについて勉強会を開催しています。
 
@@ -62,7 +62,7 @@ Shinjuku.rb は新宿で行われる Ruby コミュニティです。1ヶ月に1
 Extreme Fish Bowl という公開ペアプログラミングやRailsレシピブック読書会などを主に行なっています！
 [Facebook Shinjuku.rb](https://www.facebook.com/groups/shinjuku.rb/)
 
-### [Sendagaya.rb](https://github.com/organizations/sendagayarb)
+### [Sendagaya.rb](http://www.circleaf.com/groups/1)
 
 Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関する何かをするための集まりです。
 毎週月曜日19:30〜21:30にふらっと集まりもくもく作業をします。毎回最後の15〜30分に読書会を行います。
@@ -83,7 +83,7 @@ Ginza.rbは、銀座周辺のRuby技術者たちが集まってRubyに関する�
 
 ぐんまRubyの勉強会
 
-### [Yokohama.rb](http://bukt.org/groups/3)
+### [Yokohama.rb](http://yokohamarb.doorkeeper.jp)
 
 Yokohama.rbは、横浜周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
 
