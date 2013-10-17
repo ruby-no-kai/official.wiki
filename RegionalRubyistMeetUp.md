@@ -2,6 +2,12 @@
 
 お近くの地域にRubyistの集まりがあるかもしれません。地域の分類は議論の余地があると思います。
 
+## 地域でRubyistの集まりをはじめたら
+
+* このページへのリストの追加、削除はご自由にどうぞ
+* http://www.rubyusergroups.org/ にも追加しておくとよいかもしれません
+* あんまり活動が活発じゃなくなったコミュニティについての扱いをあんまり考えてないです
+
 ## 北海道
 
 ### [Ruby札幌](http://ruby-sapporo.org)
@@ -93,24 +99,6 @@ Kawasaki.rbは川崎周辺のRuby技術者たちが集まり、Rubyに関する�
 毎月第4金曜日に、隔月で勉強会と居酒屋LTを交互に開催しています。
 
 
-## 2013年時点であまり活動されていないようにみえるところ
-
-### [akasaka.rb](http://akasakarb.org)
-
-東京都港区を中心に活動するRubyistの飲み会です。飲み会のついでに勉強会や講演を行うこともあります。
-
-### [RHG読書会](http://pub.cozmixng.org/~the-rwiki/?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)
-
-Rubyソースコード完全解説 (RubyHackingGuide) をテキストにRubyの内部構造を学ぶ会、だったようですが今は周辺他言語に関する読書会となっているようです。くわしくはRWikiの[RHG読書会](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)を参照。現在のところ最後に読んでいたのは[ふつパイラ](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1%3A%3A%C5%EC%B5%FE+%A4%D5%A4%C4%A5%D1%A5%A4%A5%E9%CA%D3)でした。
-
-### [Rubyの本読書会](http://wiki.fdiary.net/RubyBookReading/)
-
-都内で『プログラミングRuby』第2版を読んでいます。
-
-### [RHGの逆襲](http://qwik.jp/rhg-strikes-back/)
-
-都内でRuby 1.9をコードリーディングする集まりです。
-
 ## 北陸あたり
 
 ### [Kanazawa.rb](http://kanazawarb.github.com/)
@@ -129,7 +117,7 @@ Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語につ�
 将来は、Tokai.rbやNagoya.rbのようなRuby言語でハックを行う集いも予定しています。
 お気軽に参加して下さい。
 
-## 西のほう
+## 近畿
 
 ### [Ruby 関西](http://github.com/rubykansai/workshops/wiki)
 
@@ -156,6 +144,13 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 
 兵庫県西脇市の地域Rubyコミュニティです。月一回 東灘.rbと合同でもくもく会を開催しています。
 
+### [Wakayama.rb](http://wakayamarb.doorkeeper.jp/)
+
+和歌山でRubyやRailsに興味のある方を対象に勉強会を行うコミュニティです。
+RubyやRailsに興味があるけれど「大阪まではちょっと遠くてなかなか出て行けないよ」という思いを持っている方が多いのではないでしょうか。「それじゃ和歌山でRubyの勉強会を始めましょう」というノリで作りました。Wakayama.rbではRubyとmrubyの両方を勉強していきたいと思っています。
+
+## 中国地方
+
 ### [岡山Ruby、Ruby on Rails勉強会](https://sites.google.com/site/okayamaruby/)
 
 岡山でRuby、Ruby on Railsを楽しく学ぶために設立された勉強会です。
@@ -180,11 +175,6 @@ Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強�
 
 鳥取市周辺の技術者が集まって勉強会をしています。
 Rubyの名前を冠していますがRuby以外も扱います。Ruby関連のふりをしてCとかHaskellだったりもします。
-
-### [Wakayama.rb](http://wakayamarb.doorkeeper.jp/)
-
-和歌山でRubyやRailsに興味のある方を対象に勉強会を行うコミュニティです。
-RubyやRailsに興味があるけれど「大阪まではちょっと遠くてなかなか出て行けないよ」という思いを持っている方が多いのではないでしょうか。「それじゃ和歌山でRubyの勉強会を始めましょう」というノリで作りました。Wakayama.rbではRubyとmrubyの両方を勉強していきたいと思っています。
 
 ## 四国
 
@@ -224,8 +214,20 @@ RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換
 興味のある方は[Lingr](http://lingr.com/room/ryudairb/)まで！
 
 
-## 地域でRubyistの集まりをはじめたら
+## 2013年時点であまり活動されていないようにみえるところ
 
-* このページへのリストの追加、削除はご自由にどうぞ
-* http://www.rubyusergroups.org/ にも追加しておくとよいかもしれません
-* あんまり活動が活発じゃなくなったコミュニティについての扱いをあんまり考えてないです
+### [akasaka.rb](http://akasakarb.org)
+
+東京都港区を中心に活動するRubyistの飲み会です。飲み会のついでに勉強会や講演を行うこともあります。
+
+### [RHG読書会](http://pub.cozmixng.org/~the-rwiki/?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)
+
+Rubyソースコード完全解説 (RubyHackingGuide) をテキストにRubyの内部構造を学ぶ会、だったようですが今は周辺他言語に関する読書会となっているようです。くわしくはRWikiの[RHG読書会](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1)を参照。現在のところ最後に読んでいたのは[ふつパイラ](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=RHG%C6%C9%BD%F1%B2%F1%3A%3A%C5%EC%B5%FE+%A4%D5%A4%C4%A5%D1%A5%A4%A5%E9%CA%D3)でした。
+
+### [Rubyの本読書会](http://wiki.fdiary.net/RubyBookReading/)
+
+都内で『プログラミングRuby』第2版を読んでいます。
+
+### [RHGの逆襲](http://qwik.jp/rhg-strikes-back/)
+
+都内でRuby 1.9をコードリーディングする集まりです。
