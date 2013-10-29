@@ -1,4 +1,13 @@
 # 過去のイベント
+### [Rakuten Technology Conference 2013](http://tech.rakuten.co.jp/)
+
+* 日時
+    * 2013/10/26(土)
+* 場所
+    * 品川シーサイド楽天タワー ( http://corp.rakuten.co.jp/about/map/ )
+* 備考
+    * スピーカーに Dave Thomas 氏、まつもとゆきひろ氏ほか ( http://tech.rakuten.co.jp/speakers.html )
+
 ### [RubyShift 2013](http://rubyshift.org/)
 
 * 日時
