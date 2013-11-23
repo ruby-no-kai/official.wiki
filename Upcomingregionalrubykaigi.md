@@ -3,10 +3,6 @@
 http://regional.rubykaigi.org には「ここらへんでやるかも」みたいなのは載せづらいので、
 ひとまずはここに。(本来はregional.rubykaigi.orgでこれに対応できたほうがよい)
 
-* 2013/10/26 - 10/27 RubyConf China [参考]
-* 2013/11/08 - 11/10 RubyConf 2013 [参考]
-* 2013/11/21-22 RubyWorldConference 2013 [参考]
-
 ### 2014年
 
 * 2014/02/08 札幌市中央区Ruby会議01 [Tentative]
