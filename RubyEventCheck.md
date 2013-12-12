@@ -38,6 +38,12 @@
 * 場所
     * [株式会社エイチーム 会議室](http://www.lucent-tower.jp/access/images/map_01.gif)
 
+### [RubyConf Taiwan 2014](http://lanyrd.com/2014/rubyconftw/)
+
+* 日時
+    * 2014/04/25(金)-26(土)
+* 場所
+    * [国立陽明大学 / National Yang-Ming University](http://lanyrd.com/venues/20070568/vdcrg/)
 
 ## 定期的な Ruby 関連イベント
 
