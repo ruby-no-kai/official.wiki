@@ -7,40 +7,26 @@
 
 ## 今後の Ruby 関連イベント
 
-### [KOF2013：関西オープンフォーラム2013](https://k-of.jp/2013/)
+### [札幌市中央区Ruby会議01](http://regional.rubykaigi.org/chuork01/)
 
 * 日時
-    * 2013/11/08(金)～09(土)
+    * 2014/02/08(土)
 * 場所
-    * 大阪南港 ATC ITM 棟 10 F ( https://k-of.jp/2013/access.html )
-* 備考
-    * Ruby関西から出展予定 ( https://k-of.jp/2013/session/436 )
+    *  かでる2・7 ( http://homepage.kaderu27.or.jp/ )
 
-### [RubyConf 2013](http://rubyconf.org/)
+### [沖縄Ruby会議01](http://regional.rubykaigi.org/okrk01/)
 
 * 日時
-    * 2013/11/08(金)～10(日)
+    * 2014/03/01(土)
 * 場所
-    * アメリカ合衆国フロリダ州マイアミ Loews Miami Beach Hotel( http://rubyconf.org/location )
-* 備考
-    * [渡航支援プログラム](RubyConf2013SupportProgram) があります
+    * 琉球大学 大教室 322 (講演用) & 321 (作業用) ( http://www.u-ryukyu.ac.jp/univ_info/general/access/ )
 
-### [RubyWorld Conference 2013](http://www.rubyworld-conf.org/ja/)
+### [Rails Girls Nagoya](http://railsgirls.com/nagoya)
 
 * 日時
-    * 2013/11/21(木)～22(金)
+    * 2014/03/07(金)～08(土)
 * 場所
-    * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
-
-### [Rails Girls Matsue](http://railsgirls.com/matsue)
-
-* 日時
-    * 2013/11/22(金)～23(土)
-* 場所
-    * 2013/11/22(金): [松江オープンソースラボ](https://maps.google.co.jp/maps?hl=ja&q=%E6%9D%BE%E6%B1%9F%E5%B8%82%E6%9C%9D%E6%97%A5%E7%94%BA%EF%BC%94%EF%BC%97%EF%BC%98%E7%95%AA%E5%9C%B0%EF%BC%91%EF%BC%98&lr=&ie=UTF8&split=0&gl=jp&ei=DDamStWXHceJkQXBs92LCQ&z=16&iwloc=A)
-    * 2013/11/23(土): [松江テルサ 4F 大会議室](http://www.sanbg.com/terrsa/access/index.html)
-* 備考
-    * 11/22(金)は RWC の終了後に開始(19:00 - 21:00)
+    * [株式会社エイチーム 会議室](http://www.lucent-tower.jp/access/images/map_01.gif)
 
 
 ## 定期的な Ruby 関連イベント
