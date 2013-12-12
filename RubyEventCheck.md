@@ -20,7 +20,6 @@
     * 2019/02/19(金)～21(日)
 * 場所
     * Luna Park Crystal Palace, 1 Olympic Drive, Milsons Point, New South Wales 2061, Australia. ( http://www.lunaparksydney.com/ )
-1 Olympic Drive, Milsons Point, New South Wales, Australia 2061
 * 参考
     * https://www.ruby-lang.org/ja/news/2013/10/04/rubyconf-au-2014/
     * http://gihyo.jp/news/info/2013/10/1701
