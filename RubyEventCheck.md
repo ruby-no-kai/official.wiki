@@ -14,6 +14,16 @@
 * 場所
     *  かでる2・7 ( http://homepage.kaderu27.or.jp/ )
 
+### [RubyConf Australia 2014](http://www.rubyconf.org.au/)
+
+* 日時
+    * 2019/02/19(金)～21(日)
+* 場所
+    * Luna Park Crystal Palace, 1 Olympic Drive, Milsons Point, 2061, Australia( http://www.lunaparksydney.com/ )
+* 参考
+    * https://www.ruby-lang.org/ja/news/2013/10/04/rubyconf-au-2014/
+    * http://gihyo.jp/news/info/2013/10/1701
+
 ### [沖縄Ruby会議01](http://regional.rubykaigi.org/okrk01/)
 
 * 日時
