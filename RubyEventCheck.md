@@ -38,6 +38,13 @@
 * 場所
     * [株式会社エイチーム 会議室](http://www.lucent-tower.jp/access/images/map_01.gif)
 
+### [RubyConf India 2014](http://rubyconfindia.org/2014/)
+
+* 日時
+    * 2014/03/22(土)-23(日)
+* 場所
+    * [The LaLiT Golf](https://maps.google.com/maps?t=h&ll=14.990314199999993%2C74.03949559999998&q=The+LaLiT+Golf+&spn=0.008316568352890082%2C0.011479444217558936&output=classic)
+
 ### [RubyConf Taiwan 2014](http://lanyrd.com/2014/rubyconftw/)
 
 * 日時
