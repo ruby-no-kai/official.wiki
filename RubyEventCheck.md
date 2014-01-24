@@ -43,7 +43,7 @@
 * 日時
     * 2014/03/15(土)
 * 場所
-    * 松江オープンソースラボ (松江テルサ別館 2 階) ( http://www.u-ryukyu.ac.jp/univ_info/general/access/ )
+    * 松江オープンソースラボ (松江テルサ別館 2 階) ( http://www1.city.matsue.shimane.jp/sangyoushinkou/ruby/rubycity/rabo/open.html )
 
 ### [RubyConf India 2014](http://rubyconfindia.org/2014/)
 
