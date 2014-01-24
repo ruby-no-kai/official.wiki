@@ -38,6 +38,13 @@
 * 場所
     * [株式会社エイチーム 会議室](http://www.lucent-tower.jp/access/images/map_01.gif)
 
+### [松江Ruby会議05](http://matsue.rubyist.net/matrk05/)
+
+* 日時
+    * 2014/03/15(土)
+* 場所
+    * 松江オープンソースラボ (松江テルサ別館 2 階) ( http://www.u-ryukyu.ac.jp/univ_info/general/access/ )
+
 ### [RubyConf India 2014](http://rubyconfindia.org/2014/)
 
 * 日時
