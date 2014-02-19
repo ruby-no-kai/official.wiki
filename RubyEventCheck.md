@@ -52,6 +52,13 @@
 * 場所
     * [The LaLiT Golf](https://maps.google.com/maps?t=h&ll=14.990314199999993%2C74.03949559999998&q=The+LaLiT+Golf+&spn=0.008316568352890082%2C0.011479444217558936&output=classic)
 
+### [RubyConf Philippines 2014](http://rubyconf.ph/)
+
+* 日時
+    * 2014/03/28(金)-29(土)
+* 場所
+    * [SMX TAGUIG, Manila](https://maps.google.com/maps?f=q&source=embed&hl=en&geocode=&q=SM+Aura+Premier,+McKinley+Parkway,+Taguig+City,+Metro+Manila,+Philippines&sll=14.546118,121.053758&sspn=0.01402,0.01914&ie=UTF8&hq=SM+Aura+Premier,+McKinley+Parkway,&hnear=Taguig,+Metro+Manila,+Philippines&t=m&ll=14.545862,121.053755&spn=0.062136,0.006359)
+
 ### [RubyConf Taiwan 2014](http://lanyrd.com/2014/rubyconftw/)
 
 * 日時
