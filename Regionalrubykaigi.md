@@ -124,9 +124,16 @@ regionalrubykaigi _at_ qwik.jp ではありません。後者だと予期せぬ�
 
 必要に応じて、地域で連絡用メーリングリストを用意するとよいでしょう。
 
+### Facebook Group
+
+Regional RubyKaigi Organizersのグループがあります:
+https://www.facebook.com/groups/228604847319429/
+
 ## IRC
 
  IRCNet の #regional-rubykaigi 
+
+(アクティブじゃないですね)
 
 ## Webサイトと関連リソース
 
@@ -138,9 +145,3 @@ Railsでつくってます。各地の開催の告知や参加登録の管理に
 http://github.com/ruby-no-kai/regional_rubykaigi/tree/master
 
 (kakutaniのアカウントから移動させました。現在はruby-no-kaiが公式リポジトリです。
-
-サイトのメンテナンスにはPivotal Trackerを使っています(使う予定です):
-
-http://www.pivotaltracker.com/projects/66874
-
-Lighthouseは使いこなせませんでした。
