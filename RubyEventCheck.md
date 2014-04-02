@@ -7,6 +7,13 @@
 
 ## 今後の Ruby 関連イベント
 
+### [大江戸 Ruby 会議 04](http://regional.rubykaigi.org/oedo04/)
+
+* 日時
+    * 2014/04/19(土)
+* 場所
+    * 江戸東京博物館 ( http://www.edo-tokyo-museum.or.jp/access/guide/index.html )
+
 ### [RubyConf Taiwan 2014](http://lanyrd.com/2014/rubyconftw/)
 
 * 日時
