@@ -12,7 +12,7 @@
 * 日時
     * 2014/04/19(土)
 * 場所
-    * 江戸東京博物館 ( http://www.edo-tokyo-museum.or.jp/access/guide/index.html )
+    * [江戸東京博物館](http://www.edo-tokyo-museum.or.jp/access/guide/index.html)
 
 ### [RubyConf Taiwan 2014](http://lanyrd.com/2014/rubyconftw/)
 
