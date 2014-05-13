@@ -11,6 +11,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 * 2014/04/19 大江戸Ruby会議04 [Confirmed]
 * 2014/04/25 - 26 RubyConf Taiwan 2014 [参考]
 * 2014/09/18 - 20 RubyKaigi 2014 [参考]
+* 2014/11/29 - TokyuRubyKaigi08 [参考]
 
 ### 次の東京Ruby会議
 
