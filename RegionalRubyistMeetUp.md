@@ -105,6 +105,10 @@ Kawasaki.rbは川崎周辺のRuby技術者たちが集まり、Rubyに関する�
 
 金沢市および周辺地域在住あるいはRubyやビールに興味のあるすべての人を対象にした小さな地域Rubyコミュニティです。
 
+### [Niigata.rb](http://niigata-rb.github.io)
+
+新潟周辺のRuby技術者による地域Rubyistコミュニティです。
+
 ## 東海・名古屋あたり
 
 ### [Hamamatsu.rb](http://hamamatsu-rb.github.com/)
