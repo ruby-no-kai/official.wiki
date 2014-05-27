@@ -5,13 +5,18 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 ### 2014年
 
-* 2014/02/19 - 21 RubyConf.au [参考]
-* 2014/03/01 沖縄Ruby会議01 [Cofirmed]
-* 2014/03/29 TokyuRubyKaigi07 [Confirmed]
-* 2014/04/19 大江戸Ruby会議04 [Confirmed]
-* 2014/04/25 - 26 RubyConf Taiwan 2014 [参考]
-* 2014/09/18 - 20 RubyKaigi 2014 [参考]
-* 2014/11/29 - TokyuRubyKaigi08 [参考]
+* 2014/09/18 - 20, RubyKaigi 2014
+* 2014/11/01, 渋谷Ruby会議01
+* 2014/11/13 - 14, RubyWorld Conference 2014
+* 2014/11/17 - 19, RubyConf 2014
+* 2014/11/29, TokyuRubyKaigi08
+
+* 浜松で2014年度末に?(ということは3月?)
+
+### 2015年
+
+* 2015/04/09 - 11 RubyKaigi 2015
+ 
 
 ### 次の東京Ruby会議
 
