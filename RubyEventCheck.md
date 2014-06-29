@@ -7,6 +7,13 @@
 
 ## 今後の Ruby 関連イベント
 
+### [RubyKaigi 2014](http://rubykaigi.org/2014)
+
+* 日時
+    * 2014/09/18(木)～20(土)
+* 場所
+    * タワーホール船堀( http://www.towerhall.jp/ )
+
 ### [RubyWorld Conference 2014](http://www.rubyworld-conf.org/ja/)
 
 * 日時
