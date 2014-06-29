@@ -51,3 +51,17 @@
     * 2014/03/28(金)-29(土)
 * 場所
     * [SMX TAGUIG, Manila](https://maps.google.com/maps?f=q&source=embed&hl=en&geocode=&q=SM+Aura+Premier,+McKinley+Parkway,+Taguig+City,+Metro+Manila,+Philippines&sll=14.546118,121.053758&sspn=0.01402,0.01914&ie=UTF8&hq=SM+Aura+Premier,+McKinley+Parkway,&hnear=Taguig,+Metro+Manila,+Philippines&t=m&ll=14.545862,121.053755&spn=0.062136,0.006359)
+
+### [大江戸 Ruby 会議 04](http://regional.rubykaigi.org/oedo04/)
+
+* 日時
+    * 2014/04/19(土)
+* 場所
+    * [江戸東京博物館](http://www.edo-tokyo-museum.or.jp/access/guide/index.html)
+
+### [RubyConf Taiwan 2014](http://lanyrd.com/2014/rubyconftw/)
+
+* 日時
+    * 2014/04/25(金)-26(土)
+* 場所
+    * [国立陽明大学 / National Yang-Ming University](http://lanyrd.com/venues/20070568/vdcrg/)
