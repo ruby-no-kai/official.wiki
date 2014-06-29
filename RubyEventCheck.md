@@ -7,19 +7,21 @@
 
 ## 今後の Ruby 関連イベント
 
-### [大江戸 Ruby 会議 04](http://regional.rubykaigi.org/oedo04/)
+### [RubyWorld Conference 2014](http://www.rubyworld-conf.org/ja/)
 
 * 日時
-    * 2014/04/19(土)
+    * 2014/11/13(木)～14(金)
 * 場所
-    * [江戸東京博物館](http://www.edo-tokyo-museum.or.jp/access/guide/index.html)
+    * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
 
-### [RubyConf Taiwan 2014](http://lanyrd.com/2014/rubyconftw/)
+### [RubyConf 2014](http://rubyconf.org/)
 
 * 日時
-    * 2014/04/25(金)-26(土)
+    * 2013/11/17(月)～19(水)
 * 場所
-    * [国立陽明大学 / National Yang-Ming University](http://lanyrd.com/venues/20070568/vdcrg/)
+    * アメリカ合衆国カリフォルニア州サンディエゴ San Diego Convention Center( http://www.sdccc.org/ )
+* 備考
+    * 今年も[渡航支援プログラム](RubyConf2014SupportProgram) がある、かも
 
 ## 定期的な Ruby 関連イベント
 
