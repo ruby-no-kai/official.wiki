@@ -54,7 +54,7 @@ Tokyo Rubyist Meetupは、日本のRubyistと世界のRubyistとをつなげる�
 
 千代田区の地域Rubyコミュニティです。Rubyに関する最新情報のシェアを目的と しています。 
 
-### [Shibuya.rb](http://groups.google.com/group/shibuya_rb)
+### [Shibuya.rb](http://shibuyarb.doorkeeper.jp/)
 
 Shibuya.rbは、渋谷近郊のRubyが好き﻿だったり、Rubyの周辺技術が気になっている人のための地域Rubyistコミュニティです。  
 
