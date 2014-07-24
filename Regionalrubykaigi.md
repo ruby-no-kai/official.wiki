@@ -12,7 +12,7 @@ http://regional.rubykaigi.org/
 
 ### 開催を決定するよりも前に、連絡用メーリングリストに加入してください。
 
-メーリングリストへの参加方法は後述します。
+メーリングリストへの参加方法は[連絡用メーリングリスト](https://github.com/ruby-no-kai/official/wiki/Regionalrubykaigi#%E9%80%A3%E7%B5%A1%E7%94%A8%E3%83%A1%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AA%E3%82%B9%E3%83%88)を参照してください。
 
 ### 必要な役割を担う人を決める
 
@@ -113,6 +113,7 @@ http://qwik.jp/RegionalRubyKaigi/32.html (MLに参加しないと読めません
 ## 連絡用メーリングリスト
 
 RegionalRubyKaigi全体での情報共有を目的としたメーリングリストです。qwik.jpをお借りしています。
+以下の方法でメールを送信していただくと、メーリングリストに参加したことになります。
 
     To: RegionalRubyKaigi _at_ qwik.jp
     cc: shintaro _dot_ kakutani _at_ gmail _dot_ com
