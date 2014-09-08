@@ -5,10 +5,10 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 ### 2014年
 
-* 2014/09/18 - 20, RubyKaigi 2014
+* 2014/09/18 - 20, RubyKaigi 2014 (参考)
 * 2014/11/01, 渋谷Ruby会議01
-* 2014/11/13 - 14, RubyWorld Conference 2014
-* 2014/11/17 - 19, RubyConf 2014
+* 2014/11/13 - 14, RubyWorld Conference 2014 (参考)
+* 2014/11/17 - 19, RubyConf 2014 (参考)
 * 2014/11/29, TokyuRubyKaigi08
 
 ### 2015年
