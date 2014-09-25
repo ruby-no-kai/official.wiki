@@ -10,6 +10,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 * 2014/11/13 - 14, RubyWorld Conference 2014 (参考)
 * 2014/11/17 - 19, RubyConf 2014 (参考)
 * 2014/11/29, TokyuRubyKaigi08
+* 2014/12/20, 松江Ruby会議06 ([matsuerb情報](https://github.com/matsuerb/matrk06)。確定なのかな?)
 
 ### 2015年
 
