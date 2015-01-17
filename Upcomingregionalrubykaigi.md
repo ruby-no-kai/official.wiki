@@ -3,14 +3,6 @@
 http://regional.rubykaigi.org には「ここらへんでやるかも」みたいなのは載せづらいので、
 ひとまずはここに。(本来はregional.rubykaigi.orgでこれに対応できたほうがよい)
 
-### 2014年
-
-* 2014/11/01, 渋谷Ruby会議01
-* 2014/11/13 - 14, RubyWorld Conference 2014 (参考)
-* 2014/11/17 - 19, RubyConf 2014 (参考)
-* 2014/11/29, TokyuRubyKaigi08
-* 2014/12/20, 松江Ruby会議06
-
 ### 2015年
 
 * 2015/01/17 - 神奈川Ruby会議01
