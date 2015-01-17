@@ -197,7 +197,9 @@ Rubyの名前を冠していますがRuby以外も扱います。Ruby関連の�
 
 ## 四国
 
-(2011年現在、活動しているグループがあれば教えてください)
+### [tokushima.rb](http://tokushimarb.github.io) ([Facebook Page](https://www.facebook.com/groups/tokushima.rb))
+
+徳島のRuby技術者が集まって勉強会・もくもく会をしています．その他OSSとの関連もあります．
 
 ## 九州
 
