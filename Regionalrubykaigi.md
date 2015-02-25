@@ -130,6 +130,7 @@ regionalrubykaigi _at_ qwik.jp ではありません。後者だと予期せぬ�
 ### idobata
 
 Regional RubyKaigi Organizersの room があります:
+
 https://idobata.io/organizations/ruby-no-kai/rooms/regional-rubykaigi-orgz/join_request/8eefccbb-3d4c-4a3b-b0a5-61ba4071df7f
 
 ### Facebook Group
