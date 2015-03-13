@@ -217,7 +217,7 @@ Rubyを利用したビジネスのノウハウを共有することを目的と�
 
 ## 沖縄
 
-### [Okinawa.rb](https://www.facebook.com/groups/okinawarb/)
+### [Okinawa.rb](http://www.okinawarb.org/)
 
 RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://qwik.jp/asakusarb/) に倣って、毎週水曜日の夜に[ギークハウス沖縄](https://speakerdeck.com/yasulab/na-ba-kong-gang-karagikuhausuchong-nawa-madefalsexing-kifang)で Weekly Meetup を開催しています。もし沖縄の那覇付近を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
 
@@ -228,7 +228,7 @@ RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換
 
 
 
-### [ryudai.rb](http://lingr.com/room/ryudairb/)
+### [Ryudai.rb](http://lingr.com/room/ryudairb/)
 
 琉球大学内で毎週木曜日夜に開催されているRubyの勉強会です。
 学生が主体となって活動していますが、学外からの参加も歓迎しています。
