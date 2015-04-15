@@ -217,7 +217,7 @@ Rubyを利用したビジネスのノウハウを共有することを目的と�
 
 ## 沖縄
 
-### [Okinawa.rb](http://ruby.okinawar/)
+### [Okinawa.rb](http://ruby.okinawa/)
 
 RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://qwik.jp/asakusarb/) に倣って、水曜日の夜に定期的に那覇付近の会場で Meetup を開催しています (なお、会場にはレーザーカッターや3Dプリンタなども常備されています)。もし沖縄の那覇付近を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
 
