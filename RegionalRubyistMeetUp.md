@@ -152,9 +152,9 @@ Ruby に限らず、コンピュータサイエンス、プログラミング関
 神戸の地域Rubyコミュニティです。隔週で集まってRuby,Railsについて情報交換したり、日々困ったことを相談しあったりしてます。初級者〜上級者まで各自が勝手にいろんなことやってます。
 2014年7月、東灘.rb => 神戸.rb に名称変更リファクタリングしました。
 
-また、月一回 西脇.rbと合同でもくもく会を開催したりもしてます。[西脇.rb & 神戸.rb](http://nishiwaki-higashinadarb.doorkeeper.jp/) (ドメイン名は移行中)
+また、月一回 西脇.rbと合同でもくもく会を開催したりもしてます。[西脇.rb & 神戸.rb](https://nishiwaki-koberb.doorkeeper.jp/)
 
-### [Nishiwaki.rb](http://nishiwaki-higashinadarb.doorkeeper.jp/)
+### [Nishiwaki.rb](https://nishiwaki-koberb.doorkeeper.jp/)
 
 兵庫県西脇市の地域Rubyコミュニティです。月一回 神戸.rbと合同でもくもく会を開催しています。
 
