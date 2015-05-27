@@ -62,12 +62,6 @@ meetupは毎月第三水曜日に定期開催して互いにコミュニケー�
 
 meetup情報の告知、Webでのコミュニケーションは[facebookグループ](http://www.facebook.com/groups/shibuya.rb/)を使っていますので是非ご参加ください。
 
-### [Shinjuku.rb](http://groups.google.com/forum/?fromgroups&hl=ja#!forum/shinjukurb)
-
-Shinjuku.rb は新宿で行われる Ruby コミュニティです。1ヶ月に1回のペースで開催されています。
-Extreme Fish Bowl という公開ペアプログラミングやRailsレシピブック読書会などを主に行なっています！
-[Facebook Shinjuku.rb](https://www.facebook.com/groups/shinjuku.rb/)
-
 ### [Sendagaya.rb](http://www.circleaf.com/groups/1)
 
 Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関する何かをするための集まりです。
