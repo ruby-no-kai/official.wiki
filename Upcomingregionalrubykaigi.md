@@ -5,8 +5,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 ### 2015年
 
-* 2015/03/28- [浜松Ruby会議01](http://regional.rubykaigi.org/hamamatsu01)
-* RubyKaigi 2015
+* RubyKaigi 2015, Dec 11..13
  
 
 ### 次の東京Ruby会議
