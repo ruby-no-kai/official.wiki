@@ -6,7 +6,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 ### 2015年
 
 * 08/29: TokyuRubyKaigi09
-* 12/11 - 13: RubyKaigi 2015
+* 12/11 - 12/13: RubyKaigi 2015
 
 ### 2016年
 
