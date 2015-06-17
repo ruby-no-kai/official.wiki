@@ -1,12 +1,16 @@
-## これから開催される地域Ruby会議
+## これから開催される予定の地域Ruby会議
 
 http://regional.rubykaigi.org には「ここらへんでやるかも」みたいなのは載せづらいので、
 ひとまずはここに。(本来はregional.rubykaigi.orgでこれに対応できたほうがよい)
 
 ### 2015年
 
-* RubyKaigi 2015, Dec 11..13
- 
+* 08/29: TokyuRubyKaigi09
+* 12/11 - 13: RubyKaigi 2015
+
+### 2016年
+
+* (empty)
 
 ### 次の東京Ruby会議
 
