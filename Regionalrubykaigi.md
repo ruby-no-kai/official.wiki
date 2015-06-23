@@ -122,6 +122,8 @@ http://regional.rubykaigi.org/
 * 領収証の原本を日本Rubyの会宛に送付してください(送付先はメーリングリストで訊いてください)
 * 領収証をスキャンした電子データを送ると、原本到着前に処理可能になるので、ご協力ください。
 
+## コミュニケーションチャンネル
+
 ### idobata
 
 Regional RubyKaigi Organizersの room があります:
@@ -133,7 +135,7 @@ https://idobata.io/organizations/ruby-no-kai/rooms/regional-rubykaigi-orgz/join_
 Regional RubyKaigi Organizersのグループがあります:
 https://www.facebook.com/groups/228604847319429/
 
-## IRC
+### IRC
 
  IRCNet の #regional-rubykaigi 
 
