@@ -32,7 +32,7 @@ http://regional.rubykaigi.org/
 
 ### 開催日時、会場、開催規模を教えてください
 
-メーリングリストで早めに情報を共有してもらえると、告知に協力できると思うのでご協力をお願いします。
+地域Ruby会議オーガナイザーの[各種コミュニケーションチャンネル](https://github.com/ruby-no-kai/official/wiki/Regionalrubykaigi#%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)で早めに情報を共有してもらえると、告知に協力できると思うのでご協力をお願いします。
 
 ### 一般社団法人日本Rubyの会からの補助について
 
@@ -50,7 +50,11 @@ http://regional.rubykaigi.org/
 
 ## 開催が決定したら
 
-* regional.rubykaigi.org に開催情報を掲載してください。
+* 個別のイベントページを作成してください。
+ * regional.rubykaigi.org に直接ページを作成する場合は、[ruby-no-kai/regional.rubykaigi.org](https://github.com/ruby-no-kai/regional.rubykaigi.org)にPRをください。
+ * 自前でサイトを用意する場合には、プロキシする必要がありますので、[ruby-no-kai/rko-router](https://github.com/ruby-no-kai/rko-router) の [nginx.conf](https://github.com/ruby-no-kai/rko-router/blob/master/config/nginx.conf.erb) を変更してPRしてください。 
+
+* regional.rubykaigi.org のトップページに開催情報を掲載してください。
  * 具体的には [ruby-no-kai/regional.rubykaigi.org](https://github.com/ruby-no-kai/regional.rubykaigi.org) へ[events.yml](https://github.com/ruby-no-kai/regional.rubykaigi.org/blob/gh-pages/_data/events.yml)を編集したPRをください。以下のような感じのデータを追加してもらえれば大丈夫です。
 
 ```
@@ -60,9 +64,6 @@ http://regional.rubykaigi.org/
   end_on: 2008-10-25
 ```
 
-* 個別のイベントページを作成してください。
- * regional.rubykaigi.org に直接ページを作成する場合は、[ruby-no-kai/regional.rubykaigi.org](https://github.com/ruby-no-kai/regional.rubykaigi.org)にPRをください。
- * 自前でサイトを用意する場合には、プロキシする必要がありますので、[ruby-no-kai/rko-router](https://github.com/ruby-no-kai/rko-router) の [nginx.conf](https://github.com/ruby-no-kai/rko-router/blob/master/config/nginx.conf.erb) を変更してPRしてください。 
 * RubyKaigi日記を更新してさまざまな告知ができるように、更新アカウントの情報をお伝えします。教えてもらっていなければ、idobata等で悲鳴をあげてください。
 * るびまのレポート記事用の issue を[るびまの編集リポジトリ](/rubima/rubima/issues)へ新規作成してください。
   * 件名は「○○ Ruby 会議 0x レポート」としてください。タグや担当、マイルストーンはあとで編集が設定しますので不要です。
