@@ -12,9 +12,12 @@ http://regional.rubykaigi.org/
 
 (あとでもっと補足する)
 
-### 開催を決定するよりも前に、連絡用メーリングリストに加入してください。
+### 開催を決定するよりも前に、他の地域Ruby会議オーガナイザーや日本Rubyの会とつながってください。
 
-メーリングリストへの参加方法は[連絡用メーリングリスト](https://github.com/ruby-no-kai/official/wiki/Regionalrubykaigi#%E9%80%A3%E7%B5%A1%E7%94%A8%E3%83%A1%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AA%E3%82%B9%E3%83%88)を参照してください。
+他の地域Ruby会議オーガナイザーとつながって、開催までに必要なことなどを適宜ご相談ください。
+他の地域Ruby会議オーガナイザーは idobata の [Regional RubyKaigi Organizersの room](https://idobata.io/organizations/ruby-no-kai/rooms/regional-rubykaigi-orgz/join_request/8eefccbb-3d4c-4a3b-b0a5-61ba4071df7f) や facebook の[Regional RubyKaigi Organizersのグループ](https://www.facebook.com/groups/228604847319429/) に生息していますので、参加して気軽に話しかけてみてください :-)
+
+あるいは、日本Rubyの会にご相談いただいても大丈夫です。その場合は /ruby-no-kai/official/issues に「XXRuby会議開催したい！」みたいな感じで issue を立ててご相談ください。
 
 ### 必要な役割を担う人を決める
 
@@ -118,21 +121,6 @@ http://regional.rubykaigi.org/
 
 * 領収証の原本を日本Rubyの会宛に送付してください(送付先はメーリングリストで訊いてください)
 * 領収証をスキャンした電子データを送ると、原本到着前に処理可能になるので、ご協力ください。
-
-## 連絡用メーリングリスト
-
-RegionalRubyKaigi全体での情報共有を目的としたメーリングリストです。qwik.jpをお借りしています。
-以下の方法でメールを送信していただくと、メーリングリストに参加したことになります。
-
-    To: RegionalRubyKaigi _at_ qwik.jp
-    cc: shintaro _dot_ kakutani _at_ gmail _dot_ com
-    Subject: Regional RubyKaigi やりたい!
-    本文: 何か書いてください
-
-たいへん紛らわしくて恐縮なのですが、qwik.jp は **名前の大文字小文字を区別する** ので、メールの宛先は RegionalRubyKaigi _at_ qwik.jp です。
-regionalrubykaigi _at_ qwik.jp ではありません。後者だと予期せぬ挙動をするかもしれません。ご理解とご協力をよろしくお願いします。
-
-必要に応じて、地域で連絡用メーリングリストを用意するとよいでしょう。
 
 ### idobata
 
