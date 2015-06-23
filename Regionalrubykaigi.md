@@ -31,11 +31,9 @@ http://regional.rubykaigi.org/
 
 メーリングリストで早めに情報を共有してもらえると、告知に協力できると思うのでご協力をお願いします。
 
-### 過去のRubyKaigiの余剰金からの補助について
+### 一般社団法人日本Rubyの会からの補助について
 
-過去のRubyKaigiの余剰金から、講演者の交通費などの補助を出せるかもしれません。事前にメーリングリストで相談してください。詳しくは下記を参照してください。
-
-http://qwik.jp/RegionalRubyKaigi/32.html (MLに参加しないと読めません)
+一般社団法人日本Rubyの会から、講演者の交通費や会場費などの補助を出せるかもしれません。事前に[Rubyの会のissue](https://github.com/ruby-no-kai/official/issues)で相談してください。
 
 ## RegionalRubyKaigiの命名規約
 
