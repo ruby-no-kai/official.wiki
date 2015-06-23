@@ -5,10 +5,11 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 ### 2015年
 
-* 08/29: TokyuRubyKaigi09(confirmed)
-* 10/11: みなとRuby会議02(confirmed)
-* (参考) 11/12 - 11/13: RubyWorld Conference 2015
-* (参考) 12/11 - 12/13: RubyKaigi 2015
+* 08/29(土): TokyuRubyKaigi09(confirmed)
+* 09/26(土): 松江Ruby会議07 (confirmed)
+* 10/11(日): みなとRuby会議02(confirmed)
+* (参考) 11/12(木) - 11/13(金): RubyWorld Conference 2015
+* (参考) 12/11(金) - 12/13(日): RubyKaigi 2015
 
 ### 2016年
 
