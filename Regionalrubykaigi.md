@@ -47,11 +47,20 @@ http://regional.rubykaigi.org/
 
 ## 開催が決定したら
 
-実行委員長(と、実行委員長が必要とする人物)に、regional.rubykaigi.org の管理者権限をさしあげます(サイトコンテンツを更新するため)。これにあたり:
+* regional.rubykaigi.org に開催情報を掲載してください。
+ * 具体的には [ruby-no-kai/regional.rubykaigi.org](https://github.com/ruby-no-kai/regional.rubykaigi.org) へ[events.yml](https://github.com/ruby-no-kai/regional.rubykaigi.org/blob/gh-pages/_data/events.yml)を編集したPRをください。以下のような感じのデータを追加してもらえれば大丈夫です。
 
-* OpenIDのidentity URLと、希望するアカウント名(ASCII文字でおねがいします)を教えてください
- * Googleアカウントを利用する場合、[OpenIDを使ったログインフォーム](http://regional.rubykaigi.org/login?openid_identifier=https%3A%2F%2Fwww.google.com%2Faccounts%2Fo8%2Fid) に http://www.google.com/profiles/＜Googleアカウント名＞  を入力後、Couldn't log you in as 'https://www.google.com/accounts/o8/id?id=xxxxx みたいなメッセージが表示されます。このメッセージ中のURL部分を教えてください。
-* RubyKaigi日記を更新してさまざまな告知ができるように、更新アカウントの情報をお伝えします。教えてもらっていなければ、連絡用MLで悲鳴をあげてください
+```
+- name: sapporo01
+  title: "札幌Ruby会議01"
+  start_on: 2008-10-25
+  end_on: 2008-10-25
+```
+
+* 個別のイベントページを作成してください。
+ * regional.rubykaigi.org に直接ページを作成する場合は、[ruby-no-kai/regional.rubykaigi.org](https://github.com/ruby-no-kai/regional.rubykaigi.org)にPRをください。
+ * 自前でサイトを用意する場合には、プロキシする必要がありますので、[ruby-no-kai/rko-router](https://github.com/ruby-no-kai/rko-router) の [nginx.conf](https://github.com/ruby-no-kai/rko-router/blob/master/config/nginx.conf.erb) を変更してPRしてください。 
+* RubyKaigi日記を更新してさまざまな告知ができるように、更新アカウントの情報をお伝えします。教えてもらっていなければ、idobata等で悲鳴をあげてください。
 * るびまのレポート記事用の issue を[るびまの編集リポジトリ](/rubima/rubima/issues)へ新規作成してください。
   * 件名は「○○ Ruby 会議 0x レポート」としてください。タグや担当、マイルストーンはあとで編集が設定しますので不要です。
   * 本文の例。「○○ Ruby 会議の開催が決まったので、レポート作成 issue を起こします。レポート担当は @ xxx です。」
@@ -71,7 +80,7 @@ http://regional.rubykaigi.org/
 
 ## 開催が終わったら
 
-### るびまのレポートを書く!!!!!!!(がんばって!!!)
+### るびまのレポートを書く(がんばらずに!!!)
 
 [[RegionalrubykaigiRubimaReport]] 参照
 
@@ -146,9 +155,6 @@ https://www.facebook.com/groups/228604847319429/
 
 http://regional.rubykaigi.org/
 
-Railsでつくってます。各地の開催の告知や参加登録の管理に使えるといいなと思ってます。
 ソースコードはgithubに置いてます:
 
-http://github.com/ruby-no-kai/regional_rubykaigi/tree/master
-
-(kakutaniのアカウントから移動させました。現在はruby-no-kaiが公式リポジトリです。
+https://github.com/ruby-no-kai/regional.rubykaigi.org
