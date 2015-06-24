@@ -17,7 +17,7 @@ http://regional.rubykaigi.org/
 他の地域Ruby会議オーガナイザーとつながって、開催までに必要なことなどを適宜ご相談ください。
 他の地域Ruby会議オーガナイザーは idobata の [Regional RubyKaigi Organizersの room](https://idobata.io/organizations/ruby-no-kai/rooms/regional-rubykaigi-orgz/join_request/8eefccbb-3d4c-4a3b-b0a5-61ba4071df7f) や facebook の[Regional RubyKaigi Organizersのグループ](https://www.facebook.com/groups/228604847319429/) に生息していますので、参加して気軽に話しかけてみてください :-)
 
-あるいは、日本Rubyの会にご相談いただいても大丈夫です。その場合は /ruby-no-kai/official/issues に「XXRuby会議開催したい！」みたいな感じで issue を立ててご相談ください。
+また、日本Rubyの会にもご一報ください（特にはじめて開催したい場合）。具体的には /ruby-no-kai/official/issues に「XX Ruby会議開催したい！」みたいな感じで issue を立ててご連絡ください。
 
 ### 必要な役割を担う人を決める
 
