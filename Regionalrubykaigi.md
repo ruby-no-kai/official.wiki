@@ -66,7 +66,6 @@ http://regional.rubykaigi.org/
   end_on: 2008-10-25
 ```
 
-* RubyKaigi日記を更新してさまざまな告知ができるように、更新アカウントの情報をお伝えします。教えてもらっていなければ、idobata等で悲鳴をあげてください。
 * るびまのレポート記事用の issue を[るびまの編集リポジトリ](/rubima/rubima/issues)へ新規作成してください。
   * 件名は「○○ Ruby 会議 0x レポート」としてください。タグや担当、マイルストーンはあとで編集が設定しますので不要です。
   * 本文の例。「○○ Ruby 会議の開催が決まったので、レポート作成 issue を起こします。レポート担当は @ xxx です。」
@@ -80,9 +79,9 @@ http://regional.rubykaigi.org/
 
 ## 参加申し込みを開始したら
 
-* ruby-list, 日本Rubyの会MLにアナウンスしましょう
-* RubyKaigi日記でアナウンスしよう
-* ruby-lang.orgのnewsに載せよう ← 最近あんまりやれてない……(というかやっぱりやらなくてもいいのかも)
+* ruby-listにアナウンスしましょう
+* [ruby-lang.org](https://www.ruby-lang.org/ja/)のnewsに載せよう
+ - /ruby/www.ruby-lang.org/ から PR を送れば news に載せることができます 
 
 ## 開催が終わったら
 
@@ -106,7 +105,7 @@ http://regional.rubykaigi.org/
 
 ### 最初にやること
 
-* まず、メーリングリストで財政支援の使途とその理由、目的を表明してください
+* まず、Rubyの会のissueで財政支援の使途とその理由、目的を表明してください
 * 日本Rubyの会の代表理事なり理事なりが支援範囲をお伝えします
 * 支払については、立て替えてもらって、後日振込にて精算です
 
@@ -137,12 +136,6 @@ https://idobata.io/organizations/ruby-no-kai/rooms/regional-rubykaigi-orgz/join_
 
 Regional RubyKaigi Organizersのグループがあります:
 https://www.facebook.com/groups/228604847319429/
-
-### IRC
-
- IRCNet の #regional-rubykaigi 
-
-(アクティブじゃないですね)
 
 ## Webサイトと関連リソース
 
