@@ -10,7 +10,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 ### 2016年
 
-* 5/29(土): TokyuRuby会議10 
+* 5/29(日): TokyuRuby会議10 
 
 ### 次の東京Ruby会議
 
