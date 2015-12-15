@@ -3,14 +3,9 @@
 http://regional.rubykaigi.org には「ここらへんでやるかも」みたいなのは載せづらいので、
 ひとまずはここに。(本来はregional.rubykaigi.orgでこれに対応できたほうがよい)
 
-### 2015年
-
-* (参考) 11/12(木) - 11/13(金): RubyWorld Conference 2015
-* (参考) 12/11(金) - 12/13(日): RubyKaigi 2015
-
 ### 2016年
 
-* 5/28(土): 地域Ruby会議（東京）（仮）
+* 5/28(土): 東京Ruby会議10
 * 5/29(日): TokyuRuby会議10 
  
 ### 次の東京Ruby会議
