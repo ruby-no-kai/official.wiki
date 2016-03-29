@@ -7,6 +7,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 * 5/28(土): 東京Ruby会議11
 * 5/29(日): TokyuRuby会議10 
+* 8/20(土): 川崎Ruby会議01
  
 ### 次の東京Ruby会議
 
