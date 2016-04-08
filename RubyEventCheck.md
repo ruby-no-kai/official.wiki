@@ -7,28 +7,26 @@
 
 ## 今後の Ruby 関連イベント
 
-### [RubyKaigi 2014](http://rubykaigi.org/2014)
+### [RubyKaigi 2016](http://rubykaigi.org/2016)
 
 * 日時
-    * 2014/09/18(木)～20(土)
+    * 2016/09/8(木)～10(土)
 * 場所
-    * タワーホール船堀( http://www.towerhall.jp/ )
+    * 国立京都国際会館
 
-### [RubyWorld Conference 2014](http://www.rubyworld-conf.org/ja/)
+### [RubyWorld Conference 2016](http://www.rubyworld-conf.org/ja/)
 
 * 日時
-    * 2014/11/13(木)～14(金)
+    * 2016/11/3(木)～4(金)
 * 場所
     * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
 
-### [RubyConf 2014](http://rubyconf.org/)
+### [RubyConf 2016](http://rubyconf.org/)
 
 * 日時
-    * 2013/11/17(月)～19(水)
+    * 2016/11/10(木)～12(土)
 * 場所
-    * アメリカ合衆国カリフォルニア州サンディエゴ San Diego Convention Center( http://www.sdccc.org/ )
-* 備考
-    * 今年も[渡航支援プログラム](RubyConf2014SupportProgram) がある、かも
+    * アメリカ合衆国オハイオ州シンシナティ
 
 ## 定期的な Ruby 関連イベント
 
