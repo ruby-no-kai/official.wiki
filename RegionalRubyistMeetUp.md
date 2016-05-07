@@ -164,6 +164,12 @@ RubyやRailsに興味があるけれど「大阪まではちょっと遠くて�
 阪神地区やその周辺の初心者Rubyistが中心に集まる勉強会です。  
 勉強会の内容は主にもくもく会中心になります。
 
+### [Cherry.rb](http://cherryrb.doorkeeper.jp)
+
+大阪、堺筋本町を中心に活動するRubyコミュニティーです。
+大体、週に１度（連休期間などを除く）開催予定です。
+これからRubyを始めたい人、Railsを仕事で使うことになりそうな人などご参加下さい。
+
 ## 中国地方
 
 ### [岡山Ruby、Ruby on Rails勉強会](https://sites.google.com/site/okayamaruby/)
