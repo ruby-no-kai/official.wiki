@@ -205,17 +205,13 @@ Rubyの名前を冠していますがRuby以外も扱います。Ruby関連の�
 
 ## 九州
 
-### [Rubyist九州]()
-
-福岡で行われる月例のRubyユーザ集会です。
-
-### [Rubyビジネス・コモンズ](http://rubybizcommons.jp/)
-
-Rubyを利用したビジネスのノウハウを共有することを目的とする、九州発のコミュニティです。
-
-### [Fukuoka.rb](https://www.facebook.com/groups/fukuokarb/)
+### [Fukuoka.rb](https://fukuokarb.doorkeeper.jp/)
 
 福岡のRubyist地域コミュニティです。だいたい週に1度(木曜日)集まってRuby関連書籍の読書会などを行なっています。
+
+### [e-ZUKA Ruby on Rails Group](http://www.meetup.com/ja-JP/ezuka_rails/)
+
+福岡県のほぼ中央に位置する飯塚市及びその近郊にお住まいの方で、Ruby On Railsを使ってWebアプリケーションの開発ができるようになりたい、Railsについてディスカッションしたいといった方のためのグループです。
 
 ## 沖縄
 
@@ -253,3 +249,11 @@ Rubyソースコード完全解説 (RubyHackingGuide) をテキストにRubyの�
 ### [RHGの逆襲](http://qwik.jp/rhg-strikes-back/)
 
 都内でRuby 1.9をコードリーディングする集まりです。
+
+### [Rubyist九州]()
+
+福岡で行われる月例のRubyユーザ集会です。
+
+### [Rubyビジネス・コモンズ](http://rubybizcommons.jp/)
+
+Rubyを利用したビジネスのノウハウを共有することを目的とする、九州発のコミュニティです。
