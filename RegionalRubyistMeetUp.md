@@ -146,13 +146,11 @@ Ruby に限らず、コンピュータサイエンス、プログラミング関
 神戸やその周辺のRubyistが集まる会です。もちろん他地域からの交流も大歓迎です。隔週平日開催しています。
 Ruby, Railsなどで困ってる事を相談しあったりしたい人。他のRubyistと情報交換したい人。Ruby初級者で勉強したい人などなど。Rubyであればなんでもどうぞ。ぜひこの場を活用してください。
 
-2014年7月、東灘.rb => 神戸.rb に名称変更リファクタリングしました。
-
-また、月一回 西脇.rbと合同でもくもく会を開催したりもしてます。[西脇.rb & 神戸.rb](https://nishiwaki-koberb.doorkeeper.jp/)
+また、2〜3ヶ月に1回 西脇.rbと合同イベントを開催してます。[西脇.rb & 神戸.rb](https://nishiwaki-koberb.doorkeeper.jp/)
 
 ### [Nishiwaki.rb](https://nishiwaki-koberb.doorkeeper.jp/)
 
-兵庫県西脇市の地域Rubyコミュニティです。月一回 神戸.rbと合同でもくもく会を開催しています。
+兵庫県西脇市の地域Rubyコミュニティです。2〜3ヶ月に1回 神戸.rbと合同イベントを開催しています。
 
 ### [Wakayama.rb](http://wakayamarb.doorkeeper.jp/)
 
