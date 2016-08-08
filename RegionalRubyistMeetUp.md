@@ -62,7 +62,7 @@ meetupは毎月第三水曜日に定期開催して互いにコミュニケー�
 
 meetup情報の告知、Webでのコミュニケーションは[facebookグループ](http://www.facebook.com/groups/shibuya.rb/)を使っていますので是非ご参加ください。
 
-### [五反田.rb(gotanda.rb)](http://gotanda-rb.connpass.com/event/37583/)
+### [五反田.rb(gotanda.rb)](http://gotanda-rb.connpass.com/)
 
 五反田.rbは、五反田近辺で働くRubyが好きなエンジニアが集う地域Rubyistコミュニティです。
 
