@@ -1,6 +1,7 @@
 [一般社団法人日本Rubyの会](http://ruby-no-kai.org/)の公式Wikiです。
 
 ## 最新情報
+* 2016-08-21 [Rubyist Magazine 第54号](http://magazine.rubyist.net/?0054)を公開しました。
 * 2016-04-03 [Rubyist Magazine 第53号](http://magazine.rubyist.net/?0053)を公開しました。
 * 2015-12-06 [Rubyist Magazine 第52号](http://magazine.rubyist.net/?0052)を公開しました。
 * 2015-09-06 [Rubyist Magazine 第51号](http://magazine.rubyist.net/?0051)を公開しました。
