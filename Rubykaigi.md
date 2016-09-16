@@ -4,6 +4,8 @@
 
 ## 開催規模の推移
 
+* RubyKaigi 2016: 970名
+* RubyKaigi 2015:
 * RubyKaigi 2014: 751名
 * RubyKaigi 2013: 563名(うち非日本人参加者: 約120名)
 
