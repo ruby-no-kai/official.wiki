@@ -9,7 +9,7 @@
 * RubyKaigi 2014: 751名
 * RubyKaigi 2013: 563名(うち非日本人参加者: 約120名)
 
-## 関連ページ
+## 公式サイト
 
-* http://rubykaigi.org/2014
-* http://rubykaigi.org/2013
+* http://rubykaigi.org
+
