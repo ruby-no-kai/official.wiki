@@ -1,5 +1,15 @@
 # 過去のニュース
 
+* 2015-05-10 [Rubyist Magazine 第50号](http://magazine.rubyist.net/?0050)を公開しました。
+* 2014-12-14 [Rubyist Magazine 第49号](http://magazine.rubyist.net/?0049)を公開しました。
+* 2014-09-19 [Rubyist Magazine 第48号](http://magazine.rubyist.net/?0048)を公開しました。
+* 2014-06-30 [Rubyist Magazine 第47号](http://magazine.rubyist.net/?0047)を公開しました。
+* 2014-04-05 [Rubyist Magazine 第46号](http://magazine.rubyist.net/?0046)を公開しました。
+* 2013-12-21 [Rubyist Magazine 第45号](http://magazine.rubyist.net/?0045)を公開しました。
+* 2013-09-30 [Rubyist Magazine 第44号](http://magazine.rubyist.net/?0044)を公開しました。
+* 2013-08-10 [RailsGirls Sapporo](http://railsgirls.com/sapporo)の開催を支援しました。
+* 2013-07-31 [Rubyist Magazine 第43号](http://magazine.rubyist.net/?0043)を公開しました。
+* 2013-07-01 [RubyKaigi 2013](http://rubykaigi.org/2013)の全日程を終了しました。
 * 2013-05-29 [Rubyist Magazine 第42号](http://magazine.rubyist.net/?0042)を公開しました。
 * 2013-03-12 [RubyKaigi 2013](http://rubykaigi.org/2013)のSuper Early Birdチケットの販売を開始しました
 * 2013-03-02 3/1-2に開催された[RailsGirls Tokyo](http://railsgirls.com/tokyo)を支援しました。
