@@ -5,6 +5,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 ### 2016年
 
+* 11/2-3: RubyWorld Conference 2016(参考)
 * 12/17(土): 松江Ruby会議08
 
 ### 2017年
