@@ -7,7 +7,6 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 ### 2016年
 
-* 12/2(金) - 3(土): RubyConf Taiwan(参考)
 * 12/17(土): 松江Ruby会議08
 
 ### 2017年
