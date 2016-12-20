@@ -5,10 +5,6 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 英語readyなカンファレンスの一覧は、[Ruby Conferences](http://rubyconferences.org/)を参考にするとよさそう(2016年11月現在)。
 
-### 2016年
-
-* 12/17(土): 松江Ruby会議08
-
 ### 2017年
 
 * 02/11(土): 名古屋Ruby会議03
