@@ -3,7 +3,7 @@
 http://regional.rubykaigi.org には「ここらへんでやるかも」みたいなのは載せづらいので、
 ひとまずはここに。(本来はregional.rubykaigi.orgでこれに対応できたほうがよい)
 
-英語readyなカンファレンスの一覧は、[Ruby Conferences](http://rubyconferences.org/)を参考にするとよさそう(2016年11月現在)。
+英語なRubyカンファレンスの一覧は、[Ruby Conferences](http://rubyconferences.org/)を参考にするとよさそう(2016年11月現在)。
 
 ### 2017年
 
