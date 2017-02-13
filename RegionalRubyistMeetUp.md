@@ -176,6 +176,15 @@ RubyやRailsに興味があるけれど「大阪まではちょっと遠くて�
 大体、週に１度（連休期間などを除く）開催予定です。
 これからRubyを始めたい人、Railsを仕事で使うことになりそうな人などご参加下さい。
 
+### [Rails Follow-up Kobe](http://rails-followup-kobe.doorkeeper.jp)
+神戸で Rails 初心者向けに有志でフォローする勉強会です。
+講義形式ではなく、知らない人が知ってる人に質問して教えあう会です。
+完全にフォローできるかどうかわかりませんので、あそこに行けば詳しい人がいるくらいに思って来ていただければ幸いです。
+
+### [Rails Follow-up Osaka](http://rails-follow-up-osaka.doorkeeper.jp)
+大阪で Ruby、 Rails 初心者・初級者向けに有志でフォローする勉強会です。
+知らない人が知ってる人に質問して教えあったり、相談したりできるコミュニティ。
+
 ## 中国地方
 
 ### [岡山Ruby、Ruby on Rails勉強会](https://sites.google.com/site/okayamaruby/)
