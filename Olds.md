@@ -1,5 +1,7 @@
 # 過去のニュース
 
+* 2015-12-06 [Rubyist Magazine 第52号](http://magazine.rubyist.net/?0052)を公開しました。
+* 2015-09-06 [Rubyist Magazine 第51号](http://magazine.rubyist.net/?0051)を公開しました。
 * 2015-05-10 [Rubyist Magazine 第50号](http://magazine.rubyist.net/?0050)を公開しました。
 * 2014-12-14 [Rubyist Magazine 第49号](http://magazine.rubyist.net/?0049)を公開しました。
 * 2014-09-19 [Rubyist Magazine 第48号](http://magazine.rubyist.net/?0048)を公開しました。
