@@ -51,6 +51,6 @@
 ## :love_letter: 応募方法
 
 [Googleフォーム](https://docs.google.com/forms/d/e/1FAIpQLSc56a4bAd9Or6Az4SqF882JeuKz7KuHo2JEhOv8mVSwplCu0Q/viewform)から応募ください。
-応募についての質問があれば、 info at rubykaigi dot org までお気軽にお問い合わせくだい。
+応募についての質問があれば、 info at ruby-no-kai dot org までお気軽にお問い合わせくだい。
 
 それでは、はりきって、どうぞ!!!
