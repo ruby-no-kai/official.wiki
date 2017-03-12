@@ -17,7 +17,7 @@
     * [[RubyKaigi2013RelatedEvents]]
 * [Rubyist Magazine](http://magazine.rubyist.net/)
 
-### 日本国外のRubyカンファレンスへの参加するための渡航費を支援します!!
+### 日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!
 
 * [2017年版](RegionalRubyConfTravelGrant2017)
 
