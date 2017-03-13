@@ -1,4 +1,4 @@
-([指摘を受けて](https://github.com/ruby-no-kai/official/issues/238#issuecomment-285991945)WikiNameを変更しました)
+([フィードバックに基づき](https://github.com/ruby-no-kai/official/issues/238#issuecomment-285991945)WikiNameを変更しました)
 # :loudspeaker: 日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017
 
 日本Rubyの会では、日本国外のRubyカンファレンスに参加して日頃の成果を英語で発表してみたいが費用的に難しい、という意欲のある日本のRubyistを資金面で支援します。
