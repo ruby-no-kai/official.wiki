@@ -7,7 +7,7 @@
 
 状況をみて随時追加されます(2017/03/13現在)。基本的には次の通りです:
 
-* [RailsConf 2017](http://rubyconf.com/2017): 4/25-27, アメリカ合衆国
+* [RailsConf 2017](http://railsconf.com/): 4/25-27, アメリカ合衆国
 * [RedDotRubyConf 2017](http://www.reddotrubyconf.com/): 6/22-23, シンガポール
 * [EuRuKo 2017](https://www.euruko2017.org/): 9/29-30, ハンガリー
 
