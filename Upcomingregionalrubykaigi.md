@@ -8,6 +8,7 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 ### 2017年
 
 * 04/25(火)..27(木): RailsConf 2017(参考)
+* 05/27(土): 関西Ruby会議2017
 * 06/22(木)..23(金): RedDotRubyConf(参考)
 * 07/29(土): TokyuRuby会議11
 * 08/26(土): とちぎRuby会議07
