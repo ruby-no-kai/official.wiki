@@ -11,8 +11,8 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 * 05/27(土): 関西Ruby会議2017
 * 06/22(木)..23(金): RedDotRubyConf(参考)
 * 07/29(土): TokyuRuby会議11
-* 08/26(土): とちぎRuby会議07
 * 08/05(土): 銀座Ruby会議01
+* 08/26(土): とちぎRuby会議07
 * 09/18(月祝)..20(水): RubyKaigi 2017
 * 09/29(金)..30(土): EuRuKo 2017(参考)
 * 11/1(水)..2(木): RubyWorld Conference 2017(参考)
