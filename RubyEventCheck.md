@@ -7,17 +7,19 @@
 
 ## 今後の Ruby 関連イベント
 
-### RailsConf 2017
+### [RailsConf 2017](https://railsconf.com/)
 
 * 日時
     * 2017/04/25（火）〜27（木）
 
-### 関西Ruby会議2017 
+### [関西Ruby会議2017](http://regional.rubykaigi.org/kansai2017/) 
 
 * 日時
     * 2017/05/27（土）
+* 場所
+    * 大阪産業創造館 4F イベントホール
 
-### RedDotRubyConf
+### [RedDotRubyConf 2017](https://www.reddotrubyconf.com/)
 
 * 日時
     * 2017/06/22（木）〜23（金）
@@ -44,7 +46,7 @@
 * 場所
     * 広島国際会議場
 
-### EuRuKo 2017
+### [EuRuKo 2017](https://euruko2017.org/)
 
 * 日時
     * 2017/09/29(金)～30(土)
