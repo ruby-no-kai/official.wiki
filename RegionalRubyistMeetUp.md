@@ -66,6 +66,12 @@ meetupは毎月第三水曜日に定期開催して互いにコミュニケー�
 
 meetup情報の告知、Webでのコミュニケーションは[facebookグループ](http://www.facebook.com/groups/shibuya.rb/)を使っていますので是非ご参加ください。
 
+### [Meguro.rb](https://megurorb.connpass.com/)
+
+Meguro.rbは、目黒在住または目黒勤務など目黒近辺で活動するRubyやRuby周辺の技術好きのための地域コミュニティーです。
+
+[Site](http://megurorb.github.io/) / [Twitter](https://twitter.com/megurorb) / [Facebook](https://www.facebook.com/megurorb)
+
 ### [五反田.rb(gotanda.rb)](http://gotanda-rb.connpass.com/)
 
 五反田.rbは、五反田近辺で働くRubyが好きなエンジニアが集う地域Rubyistコミュニティです。
