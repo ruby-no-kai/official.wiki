@@ -131,6 +131,8 @@ http://regional.rubykaigi.org/
 
 ## コミュニケーションチャンネル
 
+「これ」と定まったものがありません…以下は日本Rubyの会の理事が比較的反応しやすいチャネルです。どれでも使いやすいものを選んでください。
+
 ### idobata
 
 Regional RubyKaigi Organizersの room があります:
