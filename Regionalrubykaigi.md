@@ -34,7 +34,7 @@ http://regional.rubykaigi.org/
 
 地域Ruby会議オーガナイザーの[各種コミュニケーションチャンネル](https://github.com/ruby-no-kai/official/wiki/Regionalrubykaigi#%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)で早めに情報を共有してもらえると、告知に協力できると思うのでご協力をお願いします。
 
-また、https://github.com/ruby-no-kai/official/wiki/Upcomingregionalrubykaigi も編集してもらえると助かります。
+**地域Ruby会議開催の日程の予定が決まったら、早めに[[RubyEventCheck]]に追記してください。** 他の地域Ruby会議とのあいだで開催日程が完全に重複してしまうのは避けたいと考えています。ご協力をよろしくお願いします。
 
 ### 一般社団法人日本Rubyの会からの補助について
 
