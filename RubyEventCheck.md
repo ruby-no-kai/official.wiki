@@ -7,61 +7,22 @@
 
 ## 今後の Ruby 関連イベント
 
-### [RailsConf 2017](https://railsconf.com/)
+### 2017年
 
-* 日時
-    * 2017/04/25（火）〜27（木）
+* 04/25(火)..27(木), [RailsConf 2017] (https://railsconf.com/)(アリゾナ州フェニックス)
+* 05/27(土), [関西Ruby会議2017](http://regional.rubykaigi.org/kansai2017/) (大阪産業創造館 4F イベントホール)
+* 06/22(木)..23(金), [RedDotRubyConf 2017](https://www.reddotrubyconf.com/) (シンガポール, シンガポール)
+* 07/29(土), TokyuRuby会議11
+* 08/05(土), 銀座Ruby会議01
+* 08/26(土), とちぎRuby会議07
+* 09/18(月祝)..20(水) [RubyKaigi 2017](http://rubykaigi.org/2017) (広島国際会議場)
+* 09/29(金)..30(土), [EuRuKo 2017](https://euruko2017.org/) (ブダペスト, ハンガリー)
+* 11/01(水)..2(木), [RubyWorld Conference 2017](http://www.rubyworld-conf.org/ja/) (島根県立産業交流会館 「くにびきメッセ」)
+* 11/15(水)..17(金), RubyConf 2017 (ルイジアナ州ニューオーリンズ)
 
-### [関西Ruby会議2017](http://regional.rubykaigi.org/kansai2017/) 
+日本Rubyの会では「[日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017](https://github.com/ruby-no-kai/official/wiki/OverseasRubyConfTravelGrant2017)」というプログラムを実施しています。こちらもご活用ください。
 
-* 日時
-    * 2017/05/27（土）
-* 場所
-    * 大阪産業創造館 4F イベントホール
-
-### [RedDotRubyConf 2017](https://www.reddotrubyconf.com/)
-
-* 日時
-    * 2017/06/22（木）〜23（金）
-
-### TokyuRuby会議11
-
-* 日時
-    * 2017/07/29（土）
-
-### 銀座Ruby会議01
-
-* 日時
-    * 2017/08/05（土）
-
-### とちぎRuby会議07
-
-* 日時
-    * 2017/08/26（土）
-
-### [RubyKaigi 2017](http://rubykaigi.org/2017)
-
-* 日時
-    * 2017/09/18(月)～20(水)
-* 場所
-    * 広島国際会議場
-
-### [EuRuKo 2017](https://euruko2017.org/)
-
-* 日時
-    * 2017/09/29(金)～30(土)
-
-### [RubyWorld Conference 2017](http://www.rubyworld-conf.org/ja/)
-
-* 日時
-    * 2016/11/1(水)～2(木)
-* 場所
-    * 島根県立産業交流会館 「くにびきメッセ」( http://www.rubyworld-conf.org/ja/venue/ )
-
-### RubyConf 2017
-
-* 日時
-    * 2017/11/15(水)～17(金)
+日本国外のRubyカンファレンスの開催を知るには [http://rubyconferences.org/](http://rubyconferences.org/)も便利です(すべてが網羅されているわけではありません)。
 
 ## 定期的な Ruby 関連イベント
 
