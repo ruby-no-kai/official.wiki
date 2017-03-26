@@ -15,7 +15,7 @@
 * 07/29(土), TokyuRuby会議11
 * 08/05(土), 銀座Ruby会議01
 * 08/26(土), とちぎRuby会議07
-* 09/18(月祝)..20(水) [RubyKaigi 2017](http://rubykaigi.org/2017) (広島国際会議場)
+* 09/18(月祝)..20(水), [RubyKaigi 2017](http://rubykaigi.org/2017) (広島国際会議場)
 * 09/29(金)..30(土), [EuRuKo 2017](https://euruko2017.org/) (ブダペスト, ハンガリー)
 * 10/12(木)..13(金), [RubyConf MY 2017](http://rubyconf.my/) (サイバージャヤ, マレーシア)
 * 11/01(水)..2(木), [RubyWorld Conference 2017](http://www.rubyworld-conf.org/ja/) (島根県立産業交流会館 「くにびきメッセ」)
