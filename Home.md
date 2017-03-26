@@ -11,7 +11,7 @@
 ## プロジェクト
 
 * [RubyKaja](http://kaja.rubyist.net/)
-* [[RegionalRubyKaigi]] ... 地域Ruby会議
+* [[RegionalRubyKaigi]] ... 地域Ruby会議の説明と、これから地域Ruby会議を開催したいRubyistに向けての簡単なガイド
     * [[UpcomingRegionalRubyKaigi]] ... これから開催される地域Ruby会議
 * [Rubyリファレンスマニュアル刷新計画(通称るりま)](http://bugs.ruby-lang.org/projects/rurema/wiki)
 * [[RubyKaigi]]
