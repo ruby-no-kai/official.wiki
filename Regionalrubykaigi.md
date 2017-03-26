@@ -102,6 +102,16 @@ http://regional.rubykaigi.org/
 
 (もっと補足すること)
 
+### Q. 地域Ruby会議なの? 地域RubyKaigiなの?
+
+[ruby-no-kai/official#247](https://github.com/ruby-no-kai/official/issues/247#issuecomment-280645189)から抜粋・修正:
+
+基本的に正式名称は日本語表記では「どこそこRuby会議」、英語表記では「Where RubyKaigi」です(関西Ruby会議2017, Kansai RubyKaigi 2017)。
+
+ちなみに、2013以降のrubykaigi.org でやってるルビーカイギの表記は RubyKaigi です。日本語名称はありません(2011までと2013以降で正式名称が異なる)。
+
+これはRubyKaigiと地域Ruby会議の歴史的経緯と開催の位置づけの変遷による混乱なので、参加者が混同するのは構わないけれど、運営側としては揃えてもらえるとうれしいです。
+
 ## 日本Rubyの会からの財政支援についてkwsk
 
 過去のRubyKaigi開催の余剰金から財政的な支援が可能です(もちろん限度はあります)。
