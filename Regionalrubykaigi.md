@@ -1,6 +1,6 @@
 # RegionalRubyKaigi
 
-**これから開催される予定のRegional RubyKaigi の速報を知りたいかたは、[[UpcomingRegionalRubyKaigi]] のページをご覧ください**
+**これから開催される予定のRegional RubyKaigi の速報を知りたいかたは、[[RubyEventCheck]] のページをご覧ください**
 
 RegionalRubyKaigi(リージョナルるびーカイギ)、または地域Ruby会議は、[[RubyKaigi]] とは別に開催される、RubyKaigiのようなものです。RegionalRubyKaigiとはどのようなものかについては、[高橋さんによる日本Rubyの会MLへの投稿](http://www.fdiary.net/ml/ruby/msg/1929) を参照してください。
 
