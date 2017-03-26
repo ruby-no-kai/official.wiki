@@ -1,6 +1,7 @@
 [一般社団法人日本Rubyの会](http://ruby-no-kai.org/)の公式Wikiです。
 
 ## 最新情報
+* 2017-03-26 [Rubyist Magazine 第55号](http://magazine.rubyist.net/?0055)を公開しました。
 * 2017-03-13 [日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017](OverseasRubyConfTravelGrant2017)を開始しました。
 * 2016-09-10 [RubyKaigi 2016](http://rubykaigi.org/2016)の全日程を終了しました。
 * 2016-08-21 [Rubyist Magazine 第54号](http://magazine.rubyist.net/?0054)を公開しました。
