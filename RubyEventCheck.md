@@ -2,7 +2,6 @@
 
 * 今後の Ruby 関連イベント
 * 定期的な Ruby 関連イベント
-* 地域の Ruby 関連イベント
 * 過去の Ruby 関連イベント
 
 ## 今後の Ruby 関連イベント
@@ -25,6 +24,8 @@
 
 日本国外のRubyカンファレンスの開催を知るには [http://rubyconferences.org/](http://rubyconferences.org/)も便利です(すべてが網羅されているわけではありません)。
 
+過去のものを含めた地域 Ruby 会議は[公式サイト](http://regional.rubykaigi.org/) で一覧できます。
+
 ## 定期的な Ruby 関連イベント
 
 定期的に開催されている Ruby 関連イベントです。詳しい開催予定などは各イベントのサイトを確認してください。
@@ -42,11 +43,9 @@
 * [Kanazawa.rb](http://kanazawarb.github.io/meetup/) だいたい毎月第3土曜 13:00〜
 * [Yokohama.rb](https://yokohamarb.doorkeeper.jp/) 毎月第2土曜 17:30〜
 
-## 地域の Ruby 関連イベント
+[地域 Ruby の会](RegionalRubyistMeetUp) というページもあるので、そちらも参照したり更新したりしてください。
 
-各地域でも不定期に Ruby 関連イベントが開催されています。[地域 Ruby 会議のサイト](http://regional.rubykaigi.org/) で告知されます。また[地域 Ruby の会](RegionalRubyistMeetUp) の各サイトにも告知があるかもしれません。
-
-海外の Ruby 関連イベントを調べるには [Lanyrd の Ruby conferences and events](http://lanyrd.com/topics/ruby/) が便利です。また海外の Ruby コミュニティを見つけるには [Ruby User Groups](http://rubyusergroups.org/) を参照されると良いでしょう。
+海外の Ruby コミュニティを見つけるには [Ruby User Groups](http://rubyusergroups.org/) を参照されると良いでしょう。
 
 ## 過去の Ruby 関連イベント
 
