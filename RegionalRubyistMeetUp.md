@@ -38,7 +38,7 @@ Ruby勉強会＠札幌や開発集会@札幌、RubySapporoNight など、札幌�
 
 都内で毎月Railsを中心としたRubyについて勉強会を開催しています。
 
-### [Asakusa.rb](https://asakusarb.esa.io/)
+### [Asakusa.rb](http://asakusa.rubyist.net/)
 
 東京の下町あたりで集まって何かをハックする地域Rubyistコミュニティです。[Seattle.rb](http://seattlerb.rubyforge.org/)がモデルです。
 
