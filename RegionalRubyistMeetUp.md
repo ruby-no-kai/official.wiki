@@ -46,17 +46,9 @@ Ruby勉強会＠札幌や開発集会@札幌、RubySapporoNight など、札幌�
 
 Tokyu沿線のRuby技術者がオフラインで集まって、お酒やご飯を楽しもう！というイベントとなっています。
 
-### [Mitaka.rb](http://groups.google.co.jp/group/mitakarb)
-
-「Mitaka.rb」は東京都三鷹周辺で不定期開催されているRuby/Railsの地域コミュニティです。参加者はRuby/Rails関係者、WEBサービス関係者などで毎回20-40人の参加があります。「たのしいRuby、おいしいMitaka」をコンセプトに周辺の飲食店を会場に開催し懇親会の後LT(Lightning Talk)をするのが通例です。
-
 ### [Tokyo Rubyist Meetup](http://www.tokyorubyistmeetup.org/)
 
 Tokyo Rubyist Meetupは、日本のRubyistと世界のRubyistとをつなげるための場になることを目指して設立されました。定例会には、東京近郊に住んでいる海外出身のRubyistたちと日本人Rubyistたちが参加します。例会の公用語は英語になりますが、英語が苦手な方も、一緒に英語の練習をするくらいのつもりでお気軽にご参加ください。
-
-### [Chiyoda.rb](http://chiyodarb.jp)
-
-千代田区の地域Rubyコミュニティです。Rubyに関する最新情報のシェアを目的と しています。 
 
 ### [Shibuya.rb](http://shibuyarb.doorkeeper.jp/)
 
