@@ -9,6 +9,3 @@ http://regional.rubykaigi.org には「ここらへんでやるかも」みた�
 
 東京では「東京Ruby会議」「TokyuRuby会議」「大江戸Ruby会議」等が開催されていますが、番号についてはそれぞれ独自にカウントしていくようになりました。
 
-### 地域Ruby会議を開催するには
-
-[[RegionalRubyKaigi]] のページを参照してください。
