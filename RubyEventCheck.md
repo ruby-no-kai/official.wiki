@@ -12,7 +12,7 @@
 * 05/27(土), [関西Ruby会議2017](http://regional.rubykaigi.org/kansai2017/) (大阪産業創造館 4F イベントホール)
 * 06/22(木)..23(金), [RedDotRubyConf 2017](https://www.reddotrubyconf.com/) (シンガポール, シンガポール)
 * 07/29(土), TokyuRuby会議11
-* 08/05(土), 銀座Ruby会議01
+* 08/05(土), ぎんざRuby会議01
 * 08/26(土), とちぎRuby会議07
 * 09/18(月祝)..20(水), [RubyKaigi 2017](http://rubykaigi.org/2017) (広島国際会議場)
 * 09/29(金)..30(土), [EuRuKo 2017](https://euruko2017.org/) (ブダペスト, ハンガリー)
