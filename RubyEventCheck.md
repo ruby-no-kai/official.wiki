@@ -45,6 +45,10 @@
 
 [地域 Ruby の会](RegionalRubyistMeetUp) というページもあるので、そちらも参照したり更新したりしてください。
 
+### 地域Ruby会議を開催したくなったら
+
+[[RegionalRubyKaigi]] のページを参照してください。いつでも歓迎しています。
+
 海外の Ruby コミュニティを見つけるには [Ruby User Groups](http://rubyusergroups.org/) を参照されると良いでしょう。
 
 ## 過去の Ruby 関連イベント
