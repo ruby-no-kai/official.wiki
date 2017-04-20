@@ -42,13 +42,21 @@ http://regional.rubykaigi.org/
 
 ## RegionalRubyKaigiの命名規約
 
-「RegionalRubyKaigi(地域Ruby会議)」は総称表現です。個別の開催には下記の命名規約にしたがって名前をつけてください。
+「RegionalRubyKaigi(地域Ruby会議)」は総称表現です。個別の開催には基本的に下記の命名規約にしたがって名前をつけてください。
 
 * 日本語表記は、「開催都市または地域名」 + 「Ruby会議」(例:東京Ruby会議)
 * 英語表記は、「RegionName」 + 「RubyKaigi) (例:TokyoRubyKaigi)
 * 開催回数は、"%02d" % count (例:01)。countは1オリジン
 * 公式タグは、"RegionName" + "RubyKaigi" + count の lowcase。例: tokyorubykaigi01
 * 公式ハッシュタグは公式タグよりも短いものがよいでしょう。例: tkrk01
+
+### 札幌Ruby会議2012とか、関西Ruby会議2017っていうのがあるけど?
+
+開催年をイベント名につけることを強制的に止めさせることはできませんが、日本のRubyコミュニティについて一定の知識と経験が無い参加者が、RubyKaigi(開催に西暦年が振られる)と地域Ruby会議とを混同しないように配慮をお願いします。
+
+### 東京での地域Ruby会議のカウントについて
+
+東京では「東京Ruby会議」「TokyuRuby会議」「大江戸Ruby会議」等が開催されていますが、番号については東京Ruby会議10以降はそれぞれ独自にカウントしていくようになりました。
 
 ## 開催が決定したら
 
