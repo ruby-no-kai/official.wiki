@@ -18,6 +18,10 @@ Ruby勉強会＠札幌や開発集会@札幌、RubySapporoNight など、札幌�
 
 2016年12月から活動を開始した函館・道南地域のRubyコミュニティです。少しづつ活動を開始しています。
 
+### [Asahikawa.rb](https://asahikawarb.connpass.com/)
+
+旭川市周辺地域で活動する日本最北の地域Rubyコミュニティです。
+
 ## 東北のほう
 
 ### [Rails勉強会@東北](http://wiki.fdiary.net/rails/?RailsMeetingTohoku)
