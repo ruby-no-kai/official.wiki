@@ -8,6 +8,7 @@
 
 ### 2017年
 
+* 08/19(土), [RejectKaigi 2017](https://connpass.com/event/63398/) (株式会社Speee)
 * 08/26(土), [とちぎRuby会議07](http://regional.rubykaigi.org/tochigi07/) （那須野が原ハーモニーホール）
 * 09/18(月祝)..20(水), [RubyKaigi 2017](http://rubykaigi.org/2017) (広島国際会議場)
 * 09/29(金)..30(土), [EuRuKo 2017](https://euruko2017.org/) (ブダペスト, ハンガリー)
