@@ -15,6 +15,10 @@
 * 11/15(水)..17(金), RubyConf 2017 (ルイジアナ州ニューオーリンズ)
 * 11/25(土), [福岡Ruby会議02](http://regional.rubykaigi.org/fukuoka02/) (Fukuoka growth next aka 大名小跡地,　福岡市中央区)
 
+### 2018年
+
+* 02/24(土), Ruby25 (東京・品川)
+
 日本Rubyの会では「[日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017](https://github.com/ruby-no-kai/official/wiki/OverseasRubyConfTravelGrant2017)」というプログラムを実施しています。こちらもご活用ください。
 
 日本国外のRubyカンファレンスの開催を知るには [http://rubyconferences.org/](http://rubyconferences.org/)も便利です(すべてが網羅されているわけではありません)。
