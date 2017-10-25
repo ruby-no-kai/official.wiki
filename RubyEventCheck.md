@@ -17,7 +17,8 @@
 
 ### 2018年
 
-* 02/24(土), Ruby25 (東京・品川)
+* 02/24(土),[Ruby25](http://25.ruby.or.jp/) (東京・品川)
+* 03/10(土),[沖縄Ruby会議02](http://ruby.okinawa/okrk02/)
 
 日本Rubyの会では「[日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017](https://github.com/ruby-no-kai/official/wiki/OverseasRubyConfTravelGrant2017)」というプログラムを実施しています。こちらもご活用ください。
 
