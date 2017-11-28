@@ -10,7 +10,7 @@
 
 * [RailsConf 2018](http://railsconf.com/): 4/17-19, アメリカ合衆国
 * [Ruby x Elixir Conf Taiwan 2018](https://2018.rubyconf.tw/):4/28-28, 台湾
-* RubyConf 2018: 11/13-15, アメリカ合衆国
+* **TBD** - RubyConf 2018: 11/13-15, アメリカ合衆国
 * [EuRuKo 2018](https://www.euruko2018.org/): 日程不明, オーストリア
 
 上記以外のカンファレンスでも支援対象にできるかもしれないので、後述の応募フォームにてご相談くだい。
