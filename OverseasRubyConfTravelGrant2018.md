@@ -20,9 +20,9 @@
 
 2017はRubyアソシエーションのgrantはなかったっぽいので、2018は我々でやりますかねえ (kakutani)
 
-### これまでのあらすじ
+### これまでのあらすじ(To Be Edited)
 
-過去に日本Rubyの会ではRubyConfへの参加渡航費支援を[実施していました](https://github.com/ruby-no-kai/official/wiki/Rubyconf2013supportprogram)が、2016には[RubyアソシエーションによるRubyConf 2016への渡航費支援が実施されました](http://www.ruby.or.jp/ja/news/20160810.html)。2017年も実施されることに期待しています <3
+過去に日本Rubyの会ではRubyConfへの参加渡航費支援を[実施していました](https://github.com/ruby-no-kai/official/wiki/Rubyconf2013supportprogram)が、2016には[RubyアソシエーションによるRubyConf 2016への渡航費支援が実施されました](http://www.ruby.or.jp/ja/news/20160810.html)。~~2017年も実施されることに期待しています <3~~2017はありませんでした
 
 ## :moneybag: 参加渡航費支援の概要
 
