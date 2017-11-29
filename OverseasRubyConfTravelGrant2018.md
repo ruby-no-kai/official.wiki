@@ -9,7 +9,7 @@
 状況をみて随時追加予定です。2017/11/28現在では以下のカンファレンスを想定しています:
 
 * [RailsConf 2018](http://railsconf.com/): 4/17-19, アメリカ合衆国
-* [Ruby x Elixir Conf Taiwan 2018](https://2018.rubyconf.tw/):4/28-28, 台湾
+* [Ruby x Elixir Conf Taiwan 2018](https://2018.rubyconf.tw/):4/27-28, 台湾
 * **TBD** - RubyConf 2018: 11/13-15, アメリカ合衆国
 * [EuRuKo 2018](https://www.euruko2018.org/): 日程不明, オーストリア
 
