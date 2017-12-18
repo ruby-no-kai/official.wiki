@@ -6,22 +6,13 @@
 
 ## 今後の Ruby 関連イベント
 
-### 2017年
-
-* 09/18(月祝)..20(水), [RubyKaigi 2017](http://rubykaigi.org/2017) (広島国際会議場)
-* 09/29(金)..30(土), [EuRuKo 2017](https://euruko2017.org/) (ブダペスト, ハンガリー)
-* 10/12(木)..13(金), [RubyConf MY 2017](http://rubyconf.my/) (サイバージャヤ, マレーシア)
-* 11/01(水)..2(木), [RubyWorld Conference 2017](http://www.rubyworld-conf.org/ja/) (島根県立産業交流会館 「くにびきメッセ」)
-* 11/15(水)..17(金), RubyConf 2017 (ルイジアナ州ニューオーリンズ)
-* 11/25(土), [福岡Ruby会議02](http://regional.rubykaigi.org/fukuoka02/) (Fukuoka growth next aka 大名小跡地,　福岡市中央区)
-
 ### 2018年
 
 * 02/24(土),[Ruby25](http://25.ruby.or.jp/) (東京・品川)
 * 03/10(土),[沖縄Ruby会議02](http://ruby.okinawa/okrk02/)
 * 05/31(木)...06/02(土), [RubyKaigi 2018](http://rubykaigi.org/2018) (仙台国際センター)
 
-日本Rubyの会では「[日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017](https://github.com/ruby-no-kai/official/wiki/OverseasRubyConfTravelGrant2017)」というプログラムを実施しています。こちらもご活用ください。
+日本Rubyの会では「日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2018」というプログラムを実施予定です。こちらもご活用ください。
 
 日本国外のRubyカンファレンスの開催を知るには [http://rubyconferences.org/](http://rubyconferences.org/)も便利です(すべてが網羅されているわけではありません)。
 
