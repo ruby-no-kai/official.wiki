@@ -11,6 +11,7 @@
 * 02/24(土),[Ruby25](http://25.ruby.or.jp/) (東京・品川)
 * 03/10(土),[沖縄Ruby会議02](http://ruby.okinawa/okrk02/)
 * 04/17(火)...04/19(木),[RailsConf 2018](https://railsconf.com/)（ピッツバーグ）
+* 04/27()...04/28(),[Ruby X Elixir Conf Taiwan 2018](https://2018.rubyconf.tw/)（台湾・台北）
 * 05/31(木)...06/02(土),[RubyKaigi 2018](http://rubykaigi.org/2018) (仙台国際センター)
 
 日本Rubyの会では「日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2018」というプログラムを実施予定です。こちらもご活用ください。
