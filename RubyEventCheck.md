@@ -8,6 +8,7 @@
 
 ### 2018年
 
+* 02/23(金),[Ruby Business Users Conference 2018](http://www.ruby.or.jp/rbuc2018/)（品川シーズンテラスカンファレンス）
 * 02/24(土),[Ruby25](http://25.ruby.or.jp/) (東京・品川)
 * 03/10(土),[沖縄Ruby会議02](http://ruby.okinawa/okrk02/)
 * 04/17(火)...04/19(木),[RailsConf 2018](https://railsconf.com/)（ピッツバーグ）
