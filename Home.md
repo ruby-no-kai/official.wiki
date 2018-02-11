@@ -2,6 +2,7 @@
 
 ## 最新情報
 
+* 2018-02-11 [Rubyist Magazine 第57号](http://magazine.rubyist.net/?0057)を公開しました。
 * 2017-08-27 [Rubyist Magazine 第56号](http://magazine.rubyist.net/?0056)を公開しました。
 * 2017-03-26 [Rubyist Magazine 第55号](http://magazine.rubyist.net/?0055)を公開しました。
 * 2017-03-13 [日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017](OverseasRubyConfTravelGrant2017)を開始しました。
