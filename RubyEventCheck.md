@@ -55,6 +55,7 @@
 
 ## 過去の Ruby 関連イベント
 
+* 2018年のRuby関連イベント：[[RubyEventCheck2018]]
 * 2017年のRuby関連イベント：[[RubyEventCheck2017]]
 * 2016年のRuby関連イベント：[[RubyEventCheck2016]]
 * 2014年のRuby関連イベント：[[RubyEventCheck2014]]
