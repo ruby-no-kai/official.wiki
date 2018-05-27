@@ -133,19 +133,6 @@ Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語につ�
 
 [Ruby/Rails 勉強会＠関西](http://github.com/rubykansai/workshops/wiki/KansaiWorkshop) を開催しています。
 
-### [minami.rb](http://qwik.jp/minamirb/)
-
-Ruby on Rails(Ruby)を中心に、初心者向け（今のところ）の勉強会とかをしようというコミュニティーです。
-主にRuby on Railsの勉強をしています。月イチで勉強会を開いたり、隔週大阪ミナミ（大阪市内）で活動予定です。
-バリバリRuby/Railsを書かれる方は先生としてご参加していただけると嬉しいです。
-
-### [amagasakirb](http://kokucheese.com/main/tag/amagasakirb/)
-
-JR尼崎駅を拠点とする地域 Ruby コミュニティです。
-
-Ruby に限らず、コンピュータサイエンス、プログラミング関連の
-読書会を中心に活動しています。
-
 ### [Kyoto.rb](http://kyotorb.doorkeeper.jp/)
 
 京都市周辺のRuby技術者が集まって刺激しあえる場を作っていこうとするコミュニティです。
@@ -166,11 +153,6 @@ Ruby, Railsなどで困ってる事を相談しあったりしたい人。他の
 
 和歌山でRubyやRailsに興味のある方を対象に勉強会を行うコミュニティです。
 RubyやRailsに興味があるけれど「大阪まではちょっと遠くてなかなか出て行けないよ」という思いを持っている方が多いのではないでしょうか。「それじゃ和歌山でRubyの勉強会を始めましょう」というノリで作りました。Wakayama.rbではRubyとmrubyの両方を勉強していきたいと思っています。
-
-### [Medaka.rb](http://medakarb.doorkeeper.jp/)
-
-阪神地区やその周辺の初心者Rubyistが中心に集まる勉強会です。  
-勉強会の内容は主にもくもく会中心になります。
 
 ### [Cherry.rb](http://cherryrb.doorkeeper.jp)
 
