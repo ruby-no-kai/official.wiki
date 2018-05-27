@@ -129,7 +129,7 @@ Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語につ�
 
 ### [Ruby 関西](http://github.com/rubykansai/workshops/wiki)
 
-京都・大阪・神戸など関西圏にて Ruby に関する活動を行っているコミュニティです。
+主に大阪で Ruby に関する活動を行っているコミュニティです。
 
 [Ruby/Rails 勉強会＠関西](http://github.com/rubykansai/workshops/wiki/KansaiWorkshop) を開催しています。
 
@@ -142,8 +142,6 @@ Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語につ�
 ### [Kobe.rb](http://koberb.doorkeeper.jp/)
 神戸やその周辺のRubyistが集まる会です。もちろん他地域からの交流も大歓迎です。隔週平日開催しています。
 Ruby, Railsなどで困ってる事を相談しあったりしたい人。他のRubyistと情報交換したい人。Ruby初級者で勉強したい人などなど。Rubyであればなんでもどうぞ。ぜひこの場を活用してください。
-
-また、2〜3ヶ月に1回 西脇.rbと合同イベントを開催してます。[西脇.rb & 神戸.rb](https://nishiwaki-koberb.doorkeeper.jp/)
 
 ### [Nishiwaki.rb](https://nishiwaki-koberb.doorkeeper.jp/)
 
