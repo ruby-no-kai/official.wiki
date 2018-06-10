@@ -83,6 +83,14 @@ Sendagaya.rb は千駄ケ谷付近でRubyエンジニアたちがrubyに関す�
 Ginza.rbは、銀座周辺のRuby技術者たちが集まってRubyに関する何かをする地域Rubyistコミュニティです。
 当面はrails4のソースコードリーディングを行います。
 
+### [Tama.rb](https://tamarb.connpass.com/)
+
+Tama.rbは、八王子〜吉祥寺付近のRubyが大好きだったり、プログラミングそのものが大好きな人々のための地域コミュニティです。
+
+meetupは毎月開催しており、その月によって、もくもく会やLT、OSS読書会など様々な活動をしています。
+
+[slack](https://tamarb.slack.com)のチャンネルにも是非ご参加下さい。
+
 ## 東のほう。首都圏かな。
 
 ### [toRuby](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=toRuby)
