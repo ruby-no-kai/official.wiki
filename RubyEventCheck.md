@@ -12,6 +12,7 @@
 * 04/17(火)..04/19(木),[RailsConf 2018](https://railsconf.com/)（ペンシルバニア州ピッツバーグ）
 * 04/27(金)..04/28(土),[Ruby X Elixir Conf Taiwan 2018](https://2018.rubyconf.tw/)（台北）
 * 05/31(木)..06/02(土),[RubyKaigi 2018](http://rubykaigi.org/2018) (仙台国際センター)
+* 07/14(土), Rails Developers Meetup 2018 Day3 (東京)
 * 07/21(土), [大阪Ruby会議01](https://rubykansai.github.io/osaka01/) (大阪科学技術センター)
 * 07/29(日), [TokyuRuby会議12](https://tokyurubykaigi.github.io/tokyu12/) (東京)
 * 08/24(金)..08/25(土),[EuRuKo 2018](https://euruko2018.org/) (ウィーン, オーストリア)
