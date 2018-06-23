@@ -89,7 +89,7 @@ Tama.rbは、八王子〜吉祥寺付近のRubyが大好きだったり、プロ
 
 meetupは毎月開催しており、その月によって、もくもく会やLT、OSS読書会など様々な活動をしています。
 
-[slack](https://tamarb.slack.com)のチャンネルにも是非ご参加下さい。
+[slack](https://join.slack.com/t/tamarb/shared_invite/enQtMzg2NTg4NjI3Njg0LTUyNGU3YzE2MGM4YjE4MzJiMGYzMjYyZjRkZTA4YzM5MzJiMWU1YWZmYThhNTdkNjc5NDk0NTllOWEyYWQxZmM)のチャンネルにも是非ご参加下さい。
 
 ## 東のほう。首都圏かな。
 
