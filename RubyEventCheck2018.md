@@ -10,5 +10,5 @@
 
 * * *
 
-新しい情報は [RubyEventCheck] をご覧ください。
+新しい情報は [[RubyEventCheck]] をご覧ください。
  
