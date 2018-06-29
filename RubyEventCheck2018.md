@@ -8,3 +8,7 @@
 * 04/27(金)..04/28(土),[Ruby X Elixir Conf Taiwan 2018](https://2018.rubyconf.tw/)（台北）
 * 05/31(木)..06/02(土),[RubyKaigi 2018](http://rubykaigi.org/2018) (仙台国際センター)
 
+* * *
+
+新しい情報は [RubyEventCheck] をご覧ください。
+ 
