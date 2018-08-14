@@ -43,6 +43,7 @@
 * [Okayama.rb](https://okaruby.doorkeeper.jp/) 毎週木曜 19:00〜
 * [Kanazawa.rb](http://kanazawarb.github.io/meetup/) だいたい毎月第3土曜 13:00〜
 * [Yokohama.rb](https://yokohamarb.doorkeeper.jp/) 毎月第3土曜 17:30〜
+* [Saitama.rb](https://saitamarb.connpass.com/) 毎月第3土曜 13:00〜
 
 [地域 Ruby の会](RegionalRubyistMeetUp) というページもあるので、そちらも参照したり更新したりしてください。
 
