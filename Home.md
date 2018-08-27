@@ -2,6 +2,7 @@
 
 ## 最新情報
 
+* 2018-08-26 [Rubyist Magazine 第58号](https://magazine.rubyist.net/articles/0058/0058-index.html)を公開しました。
 * 2018-02-11 [Rubyist Magazine 第57号](http://magazine.rubyist.net/?0057)を公開しました。
 * 2017-08-27 [Rubyist Magazine 第56号](http://magazine.rubyist.net/?0056)を公開しました。
 * 2017-03-26 [Rubyist Magazine 第55号](http://magazine.rubyist.net/?0055)を公開しました。
