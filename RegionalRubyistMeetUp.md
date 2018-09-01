@@ -91,6 +91,10 @@ meetupは毎月開催しており、その月によって、もくもく会やLT
 
 [slack](https://join.slack.com/t/tamarb/shared_invite/enQtMzg2NTg4NjI3Njg0LTUyNGU3YzE2MGM4YjE4MzJiMGYzMjYyZjRkZTA4YzM5MzJiMWU1YWZmYThhNTdkNjc5NDk0NTllOWEyYWQxZmM)のチャンネルにも是非ご参加下さい。
 
+### [Omotesando.rb](https://omotesandorb.connpass.com/)
+
+表参道.rb は表参道周辺のエンジニアが集まって Ruby の周辺技術に関する何かを行う地域Rubyistコミュニティです。毎月第一木曜日の開催を予定しています。 
+
 ## 東のほう。首都圏かな。
 
 ### [toRuby](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=toRuby)
