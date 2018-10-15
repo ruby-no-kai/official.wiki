@@ -199,7 +199,7 @@ RubyやRailsに興味があるけれど「大阪まではちょっと遠くて�
 
 ### [Matsue.rb](http://matsue.rubyist.net/)
 
-島根県松江市周辺の技術者が集まって何かをハックするイベントです。[Seattle.rb](http://seattlerb.rubyforge.org/)や[Asakusa.rb](http://qwik.jp/asakusarb/) がモデルです。
+島根県松江市周辺の技術者が集まって何かをハックするイベントです。[Seattle.rb](http://seattlerb.rubyforge.org/)や[Asakusa.rb](http://asakusa.rubyist.net/) がモデルです。
 
 ### 鳥取Ruby会|とっとるびー
 
@@ -226,7 +226,7 @@ Rubyの名前を冠していますがRuby以外も扱います。Ruby関連の�
 
 ### [Okinawa.rb](http://ruby.okinawa/)
 
-RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://qwik.jp/asakusarb/) に倣って、水曜日の夜に定期的に那覇付近の会場で Meetup を開催しています (なお、会場にはレーザーカッターや3Dプリンタなども常備されています)。もし沖縄の那覇付近を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
+RubyやRails, Herokuを使ったウェブサービス開発関連の情報交換を目的としたコミュニュティです。[Seattle.rb](http://www.seattlerb.org/) や [Asakusa.rb](http://asakusa.rubyist.net/) に倣って、水曜日の夜に定期的に那覇付近の会場で Meetup を開催しています (なお、会場にはレーザーカッターや3Dプリンタなども常備されています)。もし沖縄の那覇付近を訪れる機会があれば、是非 Okinawa.rb に遊びに来てください！
 
 
 ### [Ryukyu.rb](https://www.facebook.com/groups/ruby.okinawa/)
