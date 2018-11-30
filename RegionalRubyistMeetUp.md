@@ -170,6 +170,10 @@ RubyやRailsに興味があるけれど「大阪まではちょっと遠くて�
 大体、週に１度（連休期間などを除く）開催予定です。
 これからRubyを始めたい人、Railsを仕事で使うことになりそうな人などご参加下さい。
 
+### [naniwa.rb](https://naniwarb.doorkeeper.jp/)
+
+大阪の`なにわ`のものづくりコミュニティーです。電子工作やアクセサリーも作ります。
+
 ### [Rails Follow-up Kobe](http://rails-followup-kobe.doorkeeper.jp)
 神戸で Rails 初心者向けに有志でフォローする勉強会です。
 講義形式ではなく、知らない人が知ってる人に質問して教えあう会です。
