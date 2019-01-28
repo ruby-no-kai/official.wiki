@@ -97,7 +97,7 @@ meetupは毎月開催しており、その月によって、もくもく会やLT
 
 ## 東のほう。首都圏かな。
 
-### [toRuby](http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=toRuby)
+### [toRuby](https://toruby.doorkeeper.jp)
 
 栃木でのRubyユーザーの集まりです。
 
