@@ -101,7 +101,7 @@ meetupは毎月開催しており、その月によって、もくもく会やLT
 
 栃木でのRubyユーザーの集まりです。
 
-### [guRuby](http://qwik.jp/guruby/)
+### [guRuby](https://guruby.doorkeeper.jp)
 
 ぐんまRubyの勉強会
 
