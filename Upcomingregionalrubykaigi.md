@@ -2,7 +2,7 @@
 
 [[RubyEventCheck]]や[issueでのシャウト状況](https://github.com/ruby-no-kai/official/issues?q=is%3Aissue+is%3Aopen+label%3Aregional-rubykaigi)をご確認ください。
 
-また、シャウトしているけれど[[RubyEventCheck]]に載っていない地域Ruby会議があることに気付いた場合には、[[RubyEventCheck]]に追記しておいていただけると助かります。
+また、もしシャウトしているけれど[[RubyEventCheck]]に載っていない地域Ruby会議を見つけた場合には、[[RubyEventCheck]]にも追記しておいていただけると助かります。
 
 ## 地域Ruby会議を開催しようとお考えの方へ
 
