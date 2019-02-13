@@ -1,0 +1,1 @@
+[るびま 0051号 巻頭言](https://magazine.rubyist.net/articles/0051/0051-ForeWord.html) 参照
