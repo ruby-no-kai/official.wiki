@@ -270,3 +270,4 @@ Rubyソースコード完全解説 (RubyHackingGuide) をテキストにRubyの�
 ### [Rubyビジネス・コモンズ](http://rubybizcommons.jp/)
 
 Rubyを利用したビジネスのノウハウを共有することを目的とする、九州発のコミュニティです。
+
