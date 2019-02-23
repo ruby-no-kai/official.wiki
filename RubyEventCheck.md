@@ -10,6 +10,7 @@
 
 * 04/18(木)..04/20(土), [RubyKaigi 2019](https://rubykaigi.org/2019) (福岡コンベンションセンター)
 * 04/30(火)..05/02(木), [RailsConf 2019](https://railsconf.com) (ミネソタ州ミネアポリス)
+* 06/08(土), [名古屋Ruby会議04](https://github.com/ruby-no-kai/official/issues/348)
 * 06/29(土), [TokyuRuby 会議 13](https://github.com/ruby-no-kai/official/issues/335)
 * 07/06(土), [Tama Ruby会議01](https://github.com/ruby-no-kai/official/issues/344)
 
