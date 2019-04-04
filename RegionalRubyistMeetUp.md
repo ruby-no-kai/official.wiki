@@ -137,7 +137,7 @@ Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語につ�
 将来は、Tokai.rbやNagoya.rbのようなRuby言語でハックを行う集いも予定しています。
 お気軽に参加して下さい。
 
-## 近畿
+## 近畿/関西
 
 ### [Ruby 関西](http://github.com/rubykansai/workshops/wiki)
 
@@ -157,7 +157,7 @@ Ruby, Railsなどで困ってる事を相談しあったりしたい人。他の
 
 ### [Nishiwaki.rb](https://nishiwaki-koberb.doorkeeper.jp/)
 
-兵庫県西脇市の地域Rubyコミュニティです。2〜3ヶ月に1回 神戸.rbと合同イベントを開催しています。
+兵庫県西脇市の地域Rubyコミュニティです。年1回 神戸.rbと合同合宿イベントを開催しています。
 
 ### [Wakayama.rb](http://wakayamarb.doorkeeper.jp/)
 
@@ -174,14 +174,15 @@ RubyやRailsに興味があるけれど「大阪まではちょっと遠くて�
 
 大阪の`なにわ`のものづくりコミュニティーです。電子工作やアクセサリーも作ります。
 
-### [Rails Follow-up Kobe](http://rails-followup-kobe.doorkeeper.jp)
-神戸で Rails 初心者向けに有志でフォローする勉強会です。
+### Rails Follow-up Kobe, Osaka, Kyoto
+
+- [Rails Follow-up Kobe](http://rails-followup-kobe.doorkeeper.jp)
+- [Rails Follow-up Osaka](http://rails-follow-up-osaka.doorkeeper.jp)
+- [Rails Follow-up Kyoto](http://rails-follow-up-kyoto.doorkeeper.jp)
+
+神戸、大阪、京都の各地で Rails初心者向けに有志でフォローする勉強会です。女性も大歓迎で[Rails Girls](http://railsgirls.com/)を体験した人がその後の継続学習する場としてもご活用いただいてます。
 講義形式ではなく、知らない人が知ってる人に質問して教えあう会です。
 完全にフォローできるかどうかわかりませんので、あそこに行けば詳しい人がいるくらいに思って来ていただければ幸いです。
-
-### [Rails Follow-up Osaka](http://rails-follow-up-osaka.doorkeeper.jp)
-大阪で Ruby、 Rails 初心者・初級者向けに有志でフォローする勉強会です。
-知らない人が知ってる人に質問して教えあったり、相談したりできるコミュニティ。
 
 ## 中国地方
 
