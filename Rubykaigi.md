@@ -4,6 +4,8 @@
 
 ## 開催規模の推移
 
+* RubyKaigi 2018: 1,035名
+* RubyKaigi 2017: 886名
 * RubyKaigi 2016: 970名
 * RubyKaigi 2015: 823名
 * RubyKaigi 2014: 751名
