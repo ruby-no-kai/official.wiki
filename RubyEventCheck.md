@@ -8,10 +8,10 @@
 
 ### 2019年
 
-* 04/18(木)..04/20(土), [RubyKaigi 2019](https://rubykaigi.org/2019) (福岡コンベンションセンター)
 * 04/30(火)..05/02(木), [RailsConf 2019](https://railsconf.com) (ミネソタ州ミネアポリス)
 * 06/08(土), [名古屋Ruby会議04](https://github.com/ruby-no-kai/official/issues/348)
-* 06/29(土), [TokyuRuby 会議 13](https://tokyurubykaigi.github.io/tokyu13/)
+* 06/29(土), [TokyuRuby会議13](https://tokyurubykaigi.github.io/tokyu13/)
+* 06/29(土), [とちぎRuby会議08](https://regional.rubykaigi.org/tochigi08/)
 * 07/06(土), [Tama Ruby会議01](https://github.com/ruby-no-kai/official/issues/344)
 
 日本Rubyの会では「日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2018」というプログラムを実施予定です。こちらもご活用ください。
