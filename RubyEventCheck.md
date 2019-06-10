@@ -47,6 +47,13 @@
 
 [地域 Ruby の会](RegionalRubyistMeetUp) というページもあるので、そちらも参照したり更新したりしてください。
 
+## 非定期的な Ruby 関連イベント
+
+### 日本各地での Rails Girls イベント
+
+Rails Girlsはより多くの女性がプログラミングに親しみ、アイデアを形にできる技術を身につける手助けをするコミュニティです。
+コミュニティの詳細や、開催予定などは、 [railsgirls.jp](http://railsgirls.jp/)(日本語) や [railsgirls.com](http://railsgirls.com/)(英語) を参照してください。
+
 ## 地域 Ruby 会議を開催したくなったら
 
 [[RegionalRubyKaigi]] のページを参照してください。
