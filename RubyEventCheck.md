@@ -8,8 +8,6 @@
 
 ### 2019年
 
-* 04/30(火)..05/02(木), [RailsConf 2019](https://railsconf.com) (ミネソタ州ミネアポリス)
-* 06/08(土), [名古屋Ruby会議04](http://regional.rubykaigi.org/nagoya04/)
 * 06/29(土), [TokyuRuby会議13](https://tokyurubykaigi.github.io/tokyu13/)
 * 06/29(土), [とちぎRuby会議08](https://regional.rubykaigi.org/tochigi08/)
 * 07/06(土), [Tama Ruby会議01](https://github.com/ruby-no-kai/official/issues/344)
