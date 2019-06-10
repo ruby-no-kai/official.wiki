@@ -13,6 +13,8 @@
 * 06/29(土), [TokyuRuby会議13](https://tokyurubykaigi.github.io/tokyu13/)
 * 06/29(土), [とちぎRuby会議08](https://regional.rubykaigi.org/tochigi08/)
 * 07/06(土), [Tama Ruby会議01](https://github.com/ruby-no-kai/official/issues/344)
+* 09/15(日), [大阪Ruby会議02](https://regional.rubykaigi.org/osaka02/)
+* 11/03(日), 富山Ruby会議01 [📢 ](https://github.com/ruby-no-kai/official/issues/362)
 * 11/07(木)..11/08(金), [RubyWorld Conference 2019](https://2018.rubyworld-conf.org/news/2019/04/rwc2019/) (島根県松江市)
 * 11/18(月)..11/20(水), [RubyConf 2019](https://rubyconf.org/) (テネシー州ナッシュビル)
  
