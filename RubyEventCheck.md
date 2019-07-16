@@ -8,6 +8,9 @@
 
 ### 2019年
 
+* 07/25(木)..07/27(土), [RubyConf Kenya 2019](http://rubyconf.nairuby.org/2019)
+* 07/26(金)..07/27(土), [Ruby Conf Taiwan 2019](https://2019.rubyconf.tw/)
+* 09/06(金)..09/07(土), [RubyConf TH](https://rubyconfth.com/)
 * 09/15(日), [大阪Ruby会議02](https://regional.rubykaigi.org/osaka02/)
 * 11/03(日), 富山Ruby会議01 [📢 ](https://github.com/ruby-no-kai/official/issues/362)
 * 11/07(木)..11/08(金), [RubyWorld Conference 2019](https://2018.rubyworld-conf.org/news/2019/04/rwc2019/) (島根県松江市)
