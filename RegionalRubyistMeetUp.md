@@ -235,6 +235,13 @@ Rubyの名前を冠していますがRuby以外も扱います。Ruby関連の�
 
 福岡県のほぼ中央に位置する飯塚市及びその近郊にお住まいの方で、Ruby On Railsを使ってWebアプリケーションの開発ができるようになりたい、Railsについてディスカッションしたいといった方のためのグループです。
 
+### [K-Ruby](https://www.facebook.com/groups/kagoruby/)
+
+鹿児島Rubyコミュニティ（K-Ruby: Kagoshima Ruby Community）
+
+2011/05/26 鹿児島でRubyのコミュニティを立ち上げました。
+プログラミング好きの集まりです。Rubyが中心ですが、Rubyに限らず、Python、PHP、JavaScriptなど、Lightweight Languageでの開発に興味をお持ちの方、情報共有の場として、どうぞご参加ください！
+
 ## 沖縄
 
 ### [Okinawa.rb](http://ruby.okinawa/)
