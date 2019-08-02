@@ -27,23 +27,7 @@
 
 ## 定期的な Ruby 関連イベント
 
-定期的に開催されている Ruby 関連イベントです。詳しい開催予定などは各イベントのサイトを確認してください。
-
-* [Asakusa.rb](http://asakusa.rubyist.net/) 毎週火曜開催
-* [Rails 勉強会＠東京](http://wiki.fdiary.net/rails/?RailsMeetingTokyo) 毎月(だいたい)第三土曜に開催
-    * 開催予告は[@railstokyo](http://twitter.com/#!/railstokyo) で確認ください
-    * facebookのグループもあるよ [Rails勉強会@東京](http://www.facebook.com/groups/133320066732707/)
-* [Ruby関西 勉強会](https://rubykansai.doorkeeper.jp/)
-* [Kobe.rb](http://koberb.doorkeeper.jp) 隔週平日夜に開催
-* [Tokyu.rb](http://qwik.jp/tokyurb/) 1〜2ヶ月に1回開催（不定期） 
-* [Hiroshima.rb](http://hiroshimarb.github.com/) 毎月第一土曜日 (1月と5月は除く)
-* [Matsue.rb](http://matsue.rubyist.net/) 毎月1回 主に土曜
-* [Okayama.rb](https://okaruby.doorkeeper.jp/) 毎週木曜 19:00〜
-* [Kanazawa.rb](http://kanazawarb.github.io/meetup/) だいたい毎月第3土曜 13:00〜
-* [Yokohama.rb](https://yokohamarb.doorkeeper.jp/) 毎月第3土曜 17:30〜
-* [Saitama.rb](https://saitamarb.connpass.com/) 毎月第3土曜 13:00〜
-
-[地域 Ruby の会](RegionalRubyistMeetUp) というページもあるので、そちらも参照したり更新したりしてください。
+[地域 Ruby の会](RegionalRubyistMeetUp) のページを参照したり更新したりしてください。
 
 ## 非定期的な Ruby 関連イベント
 
