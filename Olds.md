@@ -1,5 +1,14 @@
 # 過去のニュース
 
+* 2019-01-27 [Rubyist Magazine 第59号](https://magazine.rubyist.net/articles/0059/0059-index.html)を公開しました。
+* 2018-08-26 [Rubyist Magazine 第58号](https://magazine.rubyist.net/articles/0058/0058-index.html)を公開しました。
+* 2018-02-11 [Rubyist Magazine 第57号](http://magazine.rubyist.net/?0057)を公開しました。
+* 2017-08-27 [Rubyist Magazine 第56号](http://magazine.rubyist.net/?0056)を公開しました。
+* 2017-03-26 [Rubyist Magazine 第55号](http://magazine.rubyist.net/?0055)を公開しました。
+* 2017-03-13 [日本国外のRubyカンファレンスへ参加するための渡航費を支援します!! 2017](OverseasRubyConfTravelGrant2017)を開始しました。
+* 2016-09-10 [RubyKaigi 2016](http://rubykaigi.org/2016)の全日程を終了しました。
+* 2016-08-21 [Rubyist Magazine 第54号](http://magazine.rubyist.net/?0054)を公開しました。
+* 2016-04-03 [Rubyist Magazine 第53号](http://magazine.rubyist.net/?0053)を公開しました。
 * 2015-12-06 [Rubyist Magazine 第52号](http://magazine.rubyist.net/?0052)を公開しました。
 * 2015-09-06 [Rubyist Magazine 第51号](http://magazine.rubyist.net/?0051)を公開しました。
 * 2015-05-10 [Rubyist Magazine 第50号](http://magazine.rubyist.net/?0050)を公開しました。
