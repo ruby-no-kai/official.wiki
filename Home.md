@@ -22,7 +22,7 @@ Rubyや日本Rubyの会に関連しそうな催し物の情報は[[RubyEventChec
 
 ## 日本各地でのRubyistの集まり
 
-* [RegionalRubyistMeetUp] ... お近くの地域にRubyistの集まりがあるかもしれません
+* [[RegionalRubyistMeetUp]] ... お近くの地域にRubyistの集まりがあるかもしれません
 
 
 ### 日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!
