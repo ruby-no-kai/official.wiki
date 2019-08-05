@@ -227,9 +227,9 @@ Rubyの名前を冠していますがRuby以外も扱います。Ruby関連の�
 
 ## 九州
 
-### [Fukuoka.rb](https://fukuokarb.doorkeeper.jp/)
+### [Fukuoka.rb](https://fukuokarb.connpass.com/)
 
-福岡のRubyist地域コミュニティです。だいたい週に1度(木曜日)集まってRuby関連書籍の読書会などを行なっています。
+福岡のRubyist地域コミュニティです。だいたい週に1度(水曜日)集まってもくもく会や、質問会、Ruby関連書籍の読書会などを行なっています。
 
 ### [e-ZUKA Ruby on Rails Group](http://www.meetup.com/ja-JP/ezuka_rails/)
 
