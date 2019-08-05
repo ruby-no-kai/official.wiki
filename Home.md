@@ -10,13 +10,20 @@ Rubyや日本Rubyの会に関連しそうな催し物の情報は[[RubyEventChec
 
 ## プロジェクト
 
-* [RubyKaja](http://kaja.rubyist.net/)
-* [[RegionalRubyKaigi]] ... 地域Ruby会議の説明と、これから地域Ruby会議を開催したいRubyistに向けての簡単なガイド
-    * [[UpcomingRegionalRubyKaigi]] ... これから開催される地域Ruby会議
 * [Rubyリファレンスマニュアル刷新計画(通称るりま)](http://bugs.ruby-lang.org/projects/rurema/wiki)
+* [Rubyist Magazine](http://magazine.rubyist.net/)
+
 * [[RubyKaigi]]
     * [[RubyKaigi2013RelatedEvents]]
-* [Rubyist Magazine](http://magazine.rubyist.net/)
+* [[RegionalRubyKaigi]] ... 地域Ruby会議の説明と、これから地域Ruby会議を開催したいRubyistに向けての簡単なガイド
+    * [[UpcomingRegionalRubyKaigi]] ... これから開催される地域Ruby会議
+
+* [RubyKaja](http://kaja.rubyist.net/)
+
+## 日本各地でのRubyistの集まり
+
+* [RegionalRubyistMeetUp] ... お近くの地域にRubyistの集まりがあるかもしれません
+
 
 ### 日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!
 
