@@ -23,6 +23,7 @@
 ### 2020年
 
 * 04/09(木)..04/11(土), [RubyKaigi 2020](https://rubykaigi.org/2020) (長野県松本市)
+* 08/21(金)..08/22(土), [EuRuKo 2020](https://euruko2020.org) (ヘルシンキ)
 * 11/29(日), TokyuRuby会議14  [📢](https://github.com/ruby-no-kai/official/issues/378)
 
 日本Rubyの会では「日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!」というプログラムを実施予定です。こちらもご活用ください。
