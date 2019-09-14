@@ -133,6 +133,10 @@ Kawasaki.rbは川崎周辺のRuby技術者たちが集まり、Rubyに関する�
 
 新潟周辺のRuby技術者による地域Rubyistコミュニティです。
 
+### [Toyama.rb](https://toyamarb.github.io/)
+
+富山県周辺のRubyコミュニティです。Rubyに限らず、ジャンル問わずプログラミング全般に関して好きな人が集まっています。
+
 ## 東海・名古屋あたり
 
 ### [Hamamatsu.rb](http://hamamatsu-rb.github.com/)
