@@ -32,10 +32,6 @@ Ruby勉強会＠札幌や開発集会@札幌、RubySapporoNight など、札幌�
 
 青森県(と北東北)のRubyに興味がある人が集まって月1回ペース(第4土曜が基本)で開催しています。
 
-### [Sendai.rb](http://d.hatena.ne.jp/xibbar/archive?word=%2A%5B%C4%AB%B3%E8%5D)
-
-仙台で毎週水曜日の朝に1時間だけRuby関係の朝活をしています。黙々と作業する会です。公式サイトはないので、xibbarのブログをウォッチしてください。
-
 ## 東京都内
 
 ### [Rails勉強会@東京](http://railsmeetingtokyo.doorkeeper.jp)
