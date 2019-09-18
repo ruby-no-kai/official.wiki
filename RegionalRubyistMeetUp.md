@@ -214,6 +214,9 @@ RubyやRailsに興味があるけれど「大阪まではちょっと遠くて�
 
 島根県松江市周辺の技術者が集まって何かをハックするイベントです。[Seattle.rb](http://seattlerb.rubyforge.org/)や[Asakusa.rb](http://asakusa.rubyist.net/) がモデルです。
 
+### [Hamada.rb](https://hamadarb.connpass.com/)
+島根県浜田市周辺で開催される地域.rbです。定期的に集まってRubyでもくもくハックしたり、おすすめの本を輪読します。
+
 ### 鳥取Ruby会|とっとるびー
 
 鳥取市周辺の技術者が集まって勉強会をしています。
