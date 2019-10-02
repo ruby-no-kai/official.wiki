@@ -17,6 +17,8 @@
 ### 2020年
 
 * 04/09(木)..04/11(土), [RubyKaigi 2020](https://rubykaigi.org/2020) (長野県松本市)
+* 05/05(火)..05/07(木), [RailsConf 2020)(https://railsconf.com) (オレゴン州ポートランド)
+* 05/15(金)..05/16(土), [Balkan Ruby 2020](https://balkanruby.com) (ソフィア, ブルガリア)
 * 08/21(金)..08/22(土), [EuRuKo 2020](https://euruko2020.org) (ヘルシンキ, フィンランド)
 * 11/29(日), TokyuRuby会議14  [📢](https://github.com/ruby-no-kai/official/issues/378)
 
