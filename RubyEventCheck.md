@@ -12,7 +12,7 @@
 * 11/07(木)..11/08(金), [RubyWorld Conference 2019](https://2018.rubyworld-conf.org/news/2019/04/rwc2019/) (島根県松江市)
 * 11/18(月)..11/20(水), [RubyConf 2019](https://rubyconf.org/) (テネシー州ナッシュビル)
 * 11/30(土), [鹿児島Ruby会議01](https://k-ruby.github.io/kagoshima-rubykaigi01/)
-* 12/14(土), 平成Ruby会議01 [📢](https://github.com/ruby-no-kai/official/issues/375)
+* 12/14(土), [平成Ruby会議01](https://heiseirb.github.io/kaigi01/)
  
 ### 2020年
 
