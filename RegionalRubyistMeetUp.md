@@ -99,6 +99,10 @@ meetupは毎月開催しており、その月によって、もくもく会やLT
 
 毎月第三木曜日に開催。場所は不定。
 
+### [Nikotama.rb](https://nikotamarb.connpass.com)
+Nikotama.rbは初心者からギークまでみんなの知見をみんなでシェアすることを目的に生まれたコミュニティです。
+毎月実施しています。
+
 ## 東のほう。首都圏かな。
 
 ### [toRuby](https://toruby.doorkeeper.jp)
