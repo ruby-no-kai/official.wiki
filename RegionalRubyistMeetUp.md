@@ -103,6 +103,10 @@ meetupは毎月開催しており、その月によって、もくもく会やLT
 Nikotama.rbは初心者からギークまでみんなの知見をみんなでシェアすることを目的に生まれたコミュニティです。
 毎月実施しています。
 
+### [TokyoGirls.rb](https://techplay.jp/community/tokyogirlsrb)
+
+女性も参加しやすい（でも女性限定ではない）Rubyコミュニティです。
+
 ## 東のほう。首都圏かな。
 
 ### [toRuby](https://toruby.doorkeeper.jp)
