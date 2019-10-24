@@ -42,6 +42,7 @@
 ## :love_letter: 応募方法
 
 Googleフォームから応募ください。:construction_worker:準備中です
+
 応募についての質問があれば、 info at ruby-no-kai dot org までお気軽にお問い合わせくだい。
 
 それでは、はりきって、どうぞ!!!
