@@ -6,6 +6,10 @@
 
 日本国外の Ruby カンファレンスの開催を知るには [http://rubyconferences.org/](http://rubyconferences.org/)も便利です(すべてが網羅されているわけではありません)。過去のものを含めた地域 Ruby 会議は[公式サイト](http://regional.rubykaigi.org/) で一覧できます。
 
+一般財団法人Rubyアソシーエションも不定期にRuby関連イベントを開催しています。都度ここにリストアップはしませんが、財団の[NEWS](https://www.ruby.or.jp/ja/)のページもチェックしてみるとよさそうです。
+
+また、日本Rubyの会では「[[日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!|OverseasRubyConfTravelGrant]]」というプログラムを実施しています。こちらもご活用ください。
+
 ### 2019年
 
 * 11/03(日), [富山Ruby会議01](https://toyamarb.github.io/toyama-rubykaigi01/)
@@ -22,10 +26,6 @@
 * 08/21(金)..08/22(土), [EuRuKo 2020](https://euruko2020.org) (ヘルシンキ, フィンランド)
 * 11/29(日), TokyuRuby会議14  [📢](https://github.com/ruby-no-kai/official/issues/378)
 
-一般財団法人Rubyアソシーエションも不定期にRuby関連イベントを開催しています。都度ここにリストアップはしませんが、財団の[NEWS](https://www.ruby.or.jp/ja/)のページもチェックしてみるとよさそうです。
-
-日本Rubyの会では「日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!」というプログラムを実施予定です。こちらもご活用ください。
-
 ## 定期的な Ruby 関連イベント
 
 [地域 Ruby の会](RegionalRubyistMeetUp) のページを参照したり更新したりしてください。
@@ -34,7 +34,7 @@
 
 ### 日本各地での Rails Girls イベント
 
-Rails Girlsはより多くの女性がプログラミングに親しみ、アイデアを形にできる技術を身につける手助けをするコミュニティです。
+Rails Girlsはより多くの女性がプログラミングに親しみ、アイデアを形にできる技術を身につける手助けをするコミュニティです。日本Rubyの会は日本国内でのRails Girlsイベントの開催を支援しています。Rails Girls 
 コミュニティの詳細や、開催予定などは、 [railsgirls.jp](http://railsgirls.jp/)(日本語) や [railsgirls.com](http://railsgirls.com/)(英語) を参照してください。
 
 ## 地域 Ruby 会議を開催したくなったら
