@@ -1,6 +1,6 @@
 # :loudspeaker: 日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!
 
-日本Rubyの会では、日本国外のRubyカンファレンスに参加して日頃の成果を英語で発表してみたいが費用的に難しい、という意欲のある日本のRubyistを資金面で支援します。2019年からは通年の事業となりました([[2017年|OverseasRubyConfTravelGrant2017]], [[2018年|OverseasRubyConfTravelGrant2018]]は個別年度ごとの事業でした)
+日本Rubyの会では、日本国外のRubyカンファレンスに参加して日頃の成果を英語で発表してみたいが費用的に難しい、という意欲のある日本のRubyistを資金面で支援します。2019年からは通年の事業となりました([[2017年|OverseasRubyConfTravelGrant2017]], [[2018年|OverseasRubyConfTravelGrant2018]]は個別年度ごとの事業でした)。
 
 ## :dart: 参加渡航費支援対象カンファレンス
 
@@ -41,7 +41,7 @@
 
 ## :love_letter: 応募方法
 
-Googleフォームから応募ください。:construction_worker:準備中です
+[Googleフォーム](https://forms.gle/vGHEPC4mPgnejgyp7)から応募ください。→ https://forms.gle/vGHEPC4mPgnejgyp7
 
 応募についての質問があれば、 info at ruby-no-kai dot org までお気軽にお問い合わせくだい。
 
