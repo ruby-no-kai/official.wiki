@@ -20,6 +20,7 @@
  
 ### 2020年
 
+* 02/11(火), [大江戸Ruby会議08](https://regional.rubykaigi.org/oedo08/)
 * 04/09(木)..04/11(土), [RubyKaigi 2020](https://rubykaigi.org/2020) (長野県松本市)
 * 05/05(火)..05/07(木), [RailsConf 2020](https://railsconf.com) (オレゴン州ポートランド)
 * 05/15(金)..05/16(土), [Balkan Ruby 2020](https://balkanruby.com) (ソフィア, ブルガリア)
