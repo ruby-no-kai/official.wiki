@@ -25,6 +25,7 @@
 * 05/05(火)..05/07(木), [RailsConf 2020](https://railsconf.com) (オレゴン州ポートランド)
 * 05/15(金)..05/16(土), [Balkan Ruby 2020](https://balkanruby.com) (ソフィア, ブルガリア)
 * 08/21(金)..08/22(土), [EuRuKo 2020](https://euruko2020.org) (ヘルシンキ, フィンランド)
+* 09/28(月)..09/29(火), [Kaigi on Rails](https://kaigionrails.org) (板橋区文化会館で予定)
 * 11/29(日), TokyuRuby会議14  [📢](https://github.com/ruby-no-kai/official/issues/378)
 
 ## 定期的な Ruby 関連イベント
