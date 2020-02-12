@@ -147,11 +147,9 @@ Kawasaki.rbは川崎周辺のRuby技術者たちが集まり、Rubyに関する�
 
 Hamamatsu.rbは、うなぎのくに静岡県浜松市周辺のRuby技術者やRubyに関心がある人が集まって、Rubyに関する何か(兼飲み会)をする予定の地域コミュニティです。
 
-### [Ruby東海](http://groups.google.co.jp/group/ruby-tokai)
+### [Ruby東海](https://rubytokai.doorkeeper.jp/)
 
-Ruby東海は、主に東海地方のRubyistが集まって、Ruby言語について情報交換や勉強会を行うグループです。
-将来は、Tokai.rbやNagoya.rbのようなRuby言語でハックを行う集いも予定しています。
-お気軽に参加して下さい。
+Ruby東海は、名古屋近辺にて Ruby に関する活動を行っているコミュニティです。主な活動としては月に約1回の勉強会の開催です。
 
 ## 近畿/関西
 
