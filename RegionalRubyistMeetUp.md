@@ -151,6 +151,11 @@ Hamamatsu.rbは、うなぎのくに静岡県浜松市周辺のRuby技術者やR
 
 Ruby東海は、名古屋近辺にて Ruby に関する活動を行っているコミュニティです。主な活動としては月に約1回の勉強会の開催です。
 
+### [Toyohashi.rb](https://toyohashirb.connpass.com/)
+
+愛知県の東三河を中心としたRubyコミュニティです。Rubyはもちろん、言語・ジャンル問わず技術好きな人が集まる勉強会です。
+不定期で開催していきます。技術好き、初学者、学生問わず大歓迎です。
+
 ## 近畿/関西
 
 ### [Ruby 関西](http://github.com/rubykansai/workshops/wiki)
