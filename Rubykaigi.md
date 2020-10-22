@@ -4,6 +4,9 @@
 
 ## 開催規模の推移
 
+* RubyKaigi Takeout 2020: 最大同時視聴者数が約900名(精査できれば更新)
+* RubyKaigi 2020: 開催中止
+* RubyKaigi 2019: To Be Filled
 * RubyKaigi 2018: 1,035名
 * RubyKaigi 2017: 886名
 * RubyKaigi 2016: 970名
@@ -13,5 +16,4 @@
 
 ## 公式サイト
 
-* http://rubykaigi.org
-
+* https://rubykaigi.org
