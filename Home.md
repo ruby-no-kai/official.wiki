@@ -22,6 +22,10 @@ Rubyや日本Rubyの会に関連しそうな催し物の情報は[[RubyEventChec
 
 * [[RegionalRubyistMeetUp]] ... お近くの地域にRubyistの集まりがあるかもしれません
 
+### 日本国内の地域Ruby会議へ参加するための渡航費を支援します!!
+
+* [[RegionalRubyKaigiTravelGrant]]
+
 ### 日本国外のRubyカンファレンスへ参加するための渡航費を支援します!!
 
 * [[OverseasRubyConfTravelGrant]]
