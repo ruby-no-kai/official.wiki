@@ -53,7 +53,7 @@
 
 ## :love_letter: 応募方法
 
-所定の Googleフォーム に必要事項を記入のうえ、応募ください。(準備中)
+所定の [Googleフォーム](https://forms.gle/vdTnxYwXX45gzp127) に必要事項を記入のうえ、応募ください。→ https://forms.gle/vdTnxYwXX45gzp127
 
 応募についての質問があれば、 info at ruby-no-kai dot org までお気軽にお問い合わせくだい。
 
