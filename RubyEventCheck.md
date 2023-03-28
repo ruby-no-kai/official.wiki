@@ -30,7 +30,7 @@
 
 ### 2023年
 
-* 09/09(土), [大阪Ruby会議０３](https://regional.rubykaigi.org/osaka03/)
+* 09/09(土), [大阪Ruby会議03](https://regional.rubykaigi.org/osaka03/)
 
 
 ## 定期的な Ruby 関連イベント
