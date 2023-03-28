@@ -28,6 +28,11 @@
 * 09/28(月)..09/29(火), [Kaigi on Rails](https://kaigionrails.org) (板橋区文化会館で予定)
 * 11/29(日), TokyuRuby会議14  [📢](https://github.com/ruby-no-kai/official/issues/378)
 
+### 2023年
+
+* 09/09(土), [大阪Ruby会議０３](https://regional.rubykaigi.org/osaka03/)
+
+
 ## 定期的な Ruby 関連イベント
 
 [地域 Ruby の会](RegionalRubyistMeetUp) のページを参照したり更新したりしてください。
