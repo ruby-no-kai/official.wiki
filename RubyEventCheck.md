@@ -1,6 +1,6 @@
 # Ruby関連イベント
 
-# ⚠️  このページは更新を停止しています!!
+# ⚠️  このページは更新を停止しています ⚠️ 
 **2023年ぶんから、日本Rubyの会のScrapboxを更新するようにしています。**
 
 **https://scrapbox.io/ruby-no-kai/RubyEventCheck**
