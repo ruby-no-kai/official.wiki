@@ -149,16 +149,23 @@ http://regional.rubykaigi.org/
 
 「これ」と定まったものがありません…以下は日本Rubyの会の理事が比較的反応しやすいチャネルです。どれでも使いやすいものを選んでください。
 
+### Discord
+
+#regional-rubykaigi-orgz があります:
+
+https://discord.com/channels/749160855496818738/1078297815878467734
+
+### Facebook Group
+
+Regional RubyKaigi Organizersのグループがあります:
+
+https://www.facebook.com/groups/228604847319429/
+
 ### idobata
 
 Regional RubyKaigi Organizersの room があります:
 
 https://idobata.io/organizations/ruby-no-kai/rooms/regional-rubykaigi-orgz/join_request/8eefccbb-3d4c-4a3b-b0a5-61ba4071df7f
-
-### Facebook Group
-
-Regional RubyKaigi Organizersのグループがあります:
-https://www.facebook.com/groups/228604847319429/
 
 ## Webサイトと関連リソース
 
