@@ -35,9 +35,8 @@
 * 09/28(月)..09/29(火), [Kaigi on Rails](https://kaigionrails.org) (板橋区文化会館で予定)
 * 11/29(日), TokyuRuby会議14  [📢](https://github.com/ruby-no-kai/official/issues/378)
 
-### 2023年
+**⚠️ 2021..2022年は更新していませんでした。2023年以降は https://scrapbox.io/ruby-no-kai/RubyEventCheck で更新しています**
 
-* 09/09(土), [大阪Ruby会議03](https://regional.rubykaigi.org/osaka03/)
 
 
 ## 定期的な Ruby 関連イベント
